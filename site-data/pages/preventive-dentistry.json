@@ -1,0 +1,655 @@
+{
+  "url": "https://foreversmiles.in/preventive-dentistry",
+  "finalUrl": "https://foreversmiles.in/preventive-dentistry",
+  "route": "/preventive-dentistry",
+  "slug": "preventive-dentistry",
+  "status": 200,
+  "inSitemap": false,
+  "rawHtmlPath": "raw-html/preventive-dentistry.html",
+  "seo": {
+    "lang": "en",
+    "title": "Kids Dentist in Ludhiana | Preventive Dentistry for Children",
+    "description": "Looking for a kids dentist in Mullanpur, Ludhiana? Forever Smiles Clinic offers preventive dental care for children, dental cleaning, fluoride treatment and more.",
+    "keywords": null,
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/preventive-dentistry",
+    "openGraph": {
+      "og:title": "Preventive Dentistry for Kids | Forever Smiles Dental Clinic Ludhiana",
+      "og:description": "Gentle preventive dentistry for children in Mullanpur Dakha, Ludhiana. Routine dental checkups, cleanings, and cavity prevention."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Looking for a kids dentist in Mullanpur, Ludhiana? Forever Smiles Clinic offers preventive dental care for children, dental cleaning, fluoride treatment and more."
+      },
+      {
+        "property": "og:title",
+        "content": "Preventive Dentistry for Kids | Forever Smiles Dental Clinic Ludhiana"
+      },
+      {
+        "property": "og:description",
+        "content": "Gentle preventive dentistry for children in Mullanpur Dakha, Ludhiana. Routine dental checkups, cleanings, and cavity prevention."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/about.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/services.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/service-detail.css?v=2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/preventive-dentistry"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should I visit a dental clinic for regular dental cleaning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, regular cleaning is important because it helps prevent oral issues by removing plaque and tartar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many times in a year should I get my teeth professionally cleaned?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is recommended to clean your teeth every 6 months, but some people may require more frequent dental cleaning visits based on their oral health."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it possible to prevent cavities only by following the cleaning process at home?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is not possible without dental help, but brushing twice a day, flossing once daily and eating a healthy diet can help protect overall dental health."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I floss my teeth daily?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you should floss at least once a day because it removes debris and plaque between teeth, which may not be removed with a brush alone."
+            }
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "Preventive Dentistry for Kids",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "Preventive Dentistry for Kids"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why Is Preventive Dentistry Important?"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "What Procedure Is Done Under Preventive Dentistry?"
+      },
+      {
+        "level": 4,
+        "tag": "h4",
+        "text": "Why is cleaning and prevention important for your oral health?"
+      },
+      {
+        "level": 5,
+        "tag": "h5",
+        "text": "What Dentists Do During Professional Cleaning?"
+      },
+      {
+        "level": 6,
+        "tag": "h6",
+        "text": "What Would Be The Experience After Professional Cleaning?"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Who Benefits From Preventive Dentistry?"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why Choose Forever Smile Clinic?"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "FAQs"
+      }
+    ],
+    "wordCount": 840,
+    "mainText": "Preventive Dentistry for Kids Preventive dentistry is the dental care action taken prior to the beginning of dental disease that eliminates the possibility that the disease will ever occur. Book An Appointment Why Is Preventive Dentistry Important? Regular cleaning and preventive dental care are crucial for maintaining your oral health, and it also helps to avoid more serious oral illness. There are many ways to practice preventive dentistry, and the basic ones are brushing your teeth daily and dental cleanings regularly. The American Dental Association suggests visiting dental clinics to maintain optimal oral health. Children should be taught proper hygiene at an early age and practices to ensure teeth are clean, white and strong. Book an Appointment Call us now What Procedure Is Done Under Preventive Dentistry? Our primary focus is on offering comprehensive cleaning and prevention services, which help our patients maintain healthy teeth and gums. Whether you are looking to maintain proper oral health or need to evaluate concerns such as a medium or large amount of calculus buildup on your teeth. Apart from that, you may want to know more about our treatments, as our experienced team is here to help you always. Along with that, you can explore the doctor's profile and view our treatments before visiting us. Why is cleaning and prevention important for your oral health? While routine cleaning is mandatory to maintain your oral health, brushing and flossing are the first steps you can teach your children at home. However, calculus below the gum line is not removed with regular brushing or cleaning; therefore, only professional cleaning can remove it below the gum line. Another important benefit of professional cleaning is preventing tooth decay; decay at the gum line can lead to gum disease and tooth loss if not treated properly in time. At Forever Smile, our skilled and professional team performs a proper examination to treat any oral health issues What Dentists Do During Professional Cleaning? During the exam and cleaning process, our dental team hygienically assesses your oral health and checks for moderate tartar buildup. Our professional team carefully removes it and cleans all areas of your teeth, including the space below the gum line. This deep cleaning helps you remove hardened tartar on teeth, which may be responsible for plaque accumulation and tooth decay at the gum line. In preventive dentistry, our goal is to prevent oral health problems before they start, and people associate shiny teeth with good oral health. However, it is important to note that shiny teeth do not always indicate healthy teeth; therefore, regular checkups and cleaning help to remove harmful minerals that can cause decay and gum disease. What Would Be The Experience After Professional Cleaning? After cleaning at the dental clinic, you may feel some mild discomfort if you had calculus buildup below the gum line. But you don't have to worry about it because it may remain for one or two days after cleaning. After cleaning, it is crucial to follow a consistent home care routine, including brushing twice a day and flossing. Along with that, you should use mouthwash to maintain good oral health. If you clean your teeth regularly and maintain oral hygiene habits, that would help prevent tooth decay at the gum line, and it also helps control the harmful minerals that may lead to cavities. Who Benefits From Preventive Dentistry? This can be beneficial for anyone, especially children, because it allows their newly coming adult teeth to develop strong and healthy. Treatments such as sealants and topical fluoride can help to prevent decay in your children' s teeth. Good dental health can eliminate the risk of dental problems such as activities and periodontitis and other secondary oral problems can be caused by poor oral health and some of them are including: Diabetes Heart disease Osteoporosis respiratory diseases Cancer Why Choose Forever Smile Clinic? Committed to providing top-tier preventive care A tailored approach is provided according to individuals' oral health. Every treatment is designed to prevent future issues and keep your smile shining. Advanced techniques are used for customer satisfaction. Painless injection system Fix teeth within 72 hours Clean and calm environment in the clinic. Treatment rooms are equipped with advanced dental technology. FAQs Should I visit a dental clinic for regular dental cleaning? Yes, regular cleaning is important because it helps prevent oral issues by removing plaque and tartar. How many times in a year should I get my teeth professionally cleaned? It is recommended to clean your teeth every 6 months, but some people may require more frequent dental cleaning visits based on their oral health. Is it possible to prevent cavities only by following the cleaning process at home? It is not possible without dental help, but brushing twice a day, flossing once daily and eating a healthy diet can help protect overall dental health. Do I floss my teeth daily? Yes, you should floss at least once a day because it removes debris and plaque between teeth, which may not be removed with a brush alone.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment Preventive Dentistry for Kids Preventive dentistry is the dental care action taken prior to the beginning of dental disease that eliminates the possibility that the disease will ever occur. Book An Appointment Why Is Preventive Dentistry Important? Regular cleaning and preventive dental care are crucial for maintaining your oral health, and it also helps to avoid more serious oral illness. There are many ways to practice preventive dentistry, and the basic ones are brushing your teeth daily and dental cleanings regularly. The American Dental Association suggests visiting dental clinics to maintain optimal oral health. Children should be taught proper hygiene at an early age and practices to ensure teeth are clean, white and strong. Book an Appointment Call us now What Procedure Is Done Under Preventive Dentistry? Our primary focus is on offering comprehensive cleaning and prevention services, which help our patients maintain healthy teeth and gums. Whether you are looking to maintain proper oral health or need to evaluate concerns such as a medium or large amount of calculus buildup on your teeth. Apart from that, you may want to know more about our treatments, as our experienced team is here to help you always. Along with that, you can explore the doctor's profile and view our treatments before visiting us. Why is cleaning and prevention important for your oral health? While routine cleaning is mandatory to maintain your oral health, brushing and flossing are the first steps you can teach your children at home. However, calculus below the gum line is not removed with regular brushing or cleaning; therefore, only professional cleaning can remove it below the gum line. Another important benefit of professional cleaning is preventing tooth decay; decay at the gum line can lead to gum disease and tooth loss if not treated properly in time. At Forever Smile, our skilled and professional team performs a proper examination to treat any oral health issues What Dentists Do During Professional Cleaning? During the exam and cleaning process, our dental team hygienically assesses your oral health and checks for moderate tartar buildup. Our professional team carefully removes it and cleans all areas of your teeth, including the space below the gum line. This deep cleaning helps you remove hardened tartar on teeth, which may be responsible for plaque accumulation and tooth decay at the gum line. In preventive dentistry, our goal is to prevent oral health problems before they start, and people associate shiny teeth with good oral health. However, it is important to note that shiny teeth do not always indicate healthy teeth; therefore, regular checkups and cleaning help to remove harmful minerals that can cause decay and gum disease. What Would Be The Experience After Professional Cleaning? After cleaning at the dental clinic, you may feel some mild discomfort if you had calculus buildup below the gum line. But you don't have to worry about it because it may remain for one or two days after cleaning. After cleaning, it is crucial to follow a consistent home care routine, including brushing twice a day and flossing. Along with that, you should use mouthwash to maintain good oral health. If you clean your teeth regularly and maintain oral hygiene habits, that would help prevent tooth decay at the gum line, and it also helps control the harmful minerals that may lead to cavities. Who Benefits From Preventive Dentistry? This can be beneficial for anyone, especially children, because it allows their newly coming adult teeth to develop strong and healthy. Treatments such as sealants and topical fluoride can help to prevent decay in your children' s teeth. Good dental health can eliminate the risk of dental problems such as activities and periodontitis and other secondary oral problems can be caused by poor oral health and some of them are including: Diabetes Heart disease Osteoporosis respiratory diseases Cancer Why Choose Forever Smile Clinic? Committed to providing top-tier preventive care A tailored approach is provided according to individuals' oral health. Every treatment is designed to prevent future issues and keep your smile shining. Advanced techniques are used for customer satisfaction. Painless injection system Fix teeth within 72 hours Clean and calm environment in the clinic. Treatment rooms are equipped with advanced dental technology. FAQs Should I visit a dental clinic for regular dental cleaning? Yes, regular cleaning is important because it helps prevent oral issues by removing plaque and tartar. How many times in a year should I get my teeth professionally cleaned? It is recommended to clean your teeth every 6 months, but some people may require more frequent dental cleaning visits based on their oral health. Is it possible to prevent cavities only by following the cleaning process at home? It is not possible without dental help, but brushing twice a day, flossing once daily and eating a healthy diet can help protect overall dental health. Do I floss my teeth daily? Yes, you should floss at least once a day because it removes debris and plaque between teeth, which may not be removed with a brush alone. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "sd-intro-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why Is Preventive Dentistry Important?"
+          }
+        ],
+        "paragraphs": [
+          "Regular cleaning and preventive dental care are crucial for maintaining your oral health, and it also helps to avoid more serious oral illness. There are many ways to practice preventive dentistry, and the basic ones are brushing your teeth daily and dental cleanings regularly. The American Dental Association suggests visiting dental clinics to maintain optimal oral health. Children should be taught proper hygiene at an early age and practices to ensure teeth are clean, white and strong."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/services/service1-kids.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/services/service1-kids.png",
+            "alt": "Preventive Dentistry"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Book an Appointment"
+          },
+          {
+            "href": "tel:+919888855333",
+            "text": "Call us now"
+          }
+        ],
+        "text": "Why Is Preventive Dentistry Important? Regular cleaning and preventive dental care are crucial for maintaining your oral health, and it also helps to avoid more serious oral illness. There are many ways to practice preventive dentistry, and the basic ones are brushing your teeth daily and dental cleanings regularly. The American Dental Association suggests visiting dental clinics to maintain optimal oral health. Children should be taught proper hygiene at an early age and practices to ensure teeth are clean, white and strong. Book an Appointment Call us now",
+        "html": "<section class=\"sd-intro-section\">\n      <div class=\"container\">\n        <div class=\"sd-intro-grid\">\n          <div class=\"sd-intro-media\">\n            <img src=\"/assets/images/services/service1-kids.png\" alt=\"Preventive Dentistry\" class=\"sd-intro-img\">\n          </div>\n\n          <div class=\"sd-intro-content\">\n            <h2 class=\"heading\" style=\"text-align: left; margin-bottom: 14px; font-size: clamp(26px, 2.8vw, 36px);\">\n              Why Is Preventive Dentistry Important?\n            </h2>\n            <p>\n              Regular cleaning and preventive dental care are crucial for maintaining your oral health, and it also\n              helps to avoid more serious oral illness. There are many ways to practice preventive dentistry, and the\n              basic ones are brushing your teeth daily and dental cleanings regularly. The American Dental Association\n              suggests visiting dental clinics to maintain optimal oral health. Children should be taught proper\n              hygiene at an early age and practices to ensure teeth are clean, white and strong.\n            </p>\n\n            <div class=\"sd-cta-row\">\n              <a href=\"/contact-us\" class=\"btn btn-primary\">Book an Appointment</a>\n              <a href=\"tel:+919888855333\" class=\"sd-btn-secondary\">\n                <i class=\"fas fa-phone\"></i> Call us now\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "What Procedure Is Done Under Preventive Dentistry?"
+          },
+          {
+            "tag": "h4",
+            "text": "Why is cleaning and prevention important for your oral health?"
+          },
+          {
+            "tag": "h5",
+            "text": "What Dentists Do During Professional Cleaning?"
+          },
+          {
+            "tag": "h6",
+            "text": "What Would Be The Experience After Professional Cleaning?"
+          }
+        ],
+        "paragraphs": [
+          "Our primary focus is on offering comprehensive cleaning and prevention services, which help our patients maintain healthy teeth and gums. Whether you are looking to maintain proper oral health or need to evaluate concerns such as a medium or large amount of calculus buildup on your teeth. Apart from that, you may want to know more about our treatments, as our experienced team is here to help you always. Along with that, you can explore the doctor's profile and view our treatments before visiting us.",
+          "While routine cleaning is mandatory to maintain your oral health, brushing and flossing are the first steps you can teach your children at home. However, calculus below the gum line is not removed with regular brushing or cleaning; therefore, only professional cleaning can remove it below the gum line. Another important benefit of professional cleaning is preventing tooth decay; decay at the gum line can lead to gum disease and tooth loss if not treated properly in time. At Forever Smile, our skilled and professional team performs a proper examination to treat any oral health issues",
+          "During the exam and cleaning process, our dental team hygienically assesses your oral health and checks for moderate tartar buildup. Our professional team carefully removes it and cleans all areas of your teeth, including the space below the gum line. This deep cleaning helps you remove hardened tartar on teeth, which may be responsible for plaque accumulation and tooth decay at the gum line. In preventive dentistry, our goal is to prevent oral health problems before they start, and people associate shiny teeth with good oral health. However, it is important to note that shiny teeth do not always indicate healthy teeth; therefore, regular checkups and cleaning help to remove harmful minerals that can cause decay and gum disease.",
+          "After cleaning at the dental clinic, you may feel some mild discomfort if you had calculus buildup below the gum line. But you don't have to worry about it because it may remain for one or two days after cleaning. After cleaning, it is crucial to follow a consistent home care routine, including brushing twice a day and flossing. Along with that, you should use mouthwash to maintain good oral health. If you clean your teeth regularly and maintain oral hygiene habits, that would help prevent tooth decay at the gum line, and it also helps control the harmful minerals that may lead to cavities."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "What Procedure Is Done Under Preventive Dentistry? Our primary focus is on offering comprehensive cleaning and prevention services, which help our patients maintain healthy teeth and gums. Whether you are looking to maintain proper oral health or need to evaluate concerns such as a medium or large amount of calculus buildup on your teeth. Apart from that, you may want to know more about our treatments, as our experienced team is here to help you always. Along with that, you can explore the doctor's profile and view our treatments before visiting us. Why is cleaning and prevention important for your oral health? While routine cleaning is mandatory to maintain your oral health, brushing and flossing are the first steps you can teach your children at home. However, calculus below the gum line is not removed with regular brushing or cleaning; therefore, only professional cleaning can remove it below the gum line. Another important benefit of professional cleaning is preventing tooth decay; decay at the gum line can lead to gum disease and tooth loss if not treated properly in time. At Forever Smile, our skilled and professional team performs a proper examination to treat any oral health issues What Dentists Do During Professional Cleaning? During the exam and cleaning process, our dental team hygienically assesses your oral health and checks for moderate tartar buildup. Our professional team carefully removes it and cleans all areas of your teeth, including the space below the gum line. This deep cleaning helps you remove hardened tartar on teeth, which may be responsible for plaque accumulation and tooth decay at the gum line. In preventive dentistry, our goal is to prevent oral health problems before they start, and people associate shiny teeth with good oral health. However, it is important to note that shiny teeth do not always indicate healthy teeth; therefore, regular checkups and cleaning help to remove harmful minerals that can cause decay and gum disease. What Would Be The Experience After Professional Cleaning? After cleaning at the dental clinic, you may feel some mild discomfort if you had calculus buildup below the gum line. But you don't have to worry about it because it may remain for one or two days after cleaning. After cleaning, it is crucial to follow a consistent home care routine, including brushing twice a day and flossing. Along with that, you should use mouthwash to maintain good oral health. If you clean your teeth regularly and maintain oral hygiene habits, that would help prevent tooth decay at the gum line, and it also helps control the harmful minerals that may lead to cavities.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h3 class=\"heading\">What Procedure Is Done Under Preventive Dentistry?</h3>\n          <p class=\"sd-section-sub\">\n            Our primary focus is on offering comprehensive cleaning and prevention services, which help our patients\n            maintain healthy teeth and gums. Whether you are looking to maintain proper oral health or need to\n            evaluate concerns such as a medium or large amount of calculus buildup on your teeth. Apart from that, you\n            may want to know more about our treatments, as our experienced team is here to help you always. Along\n            with that, you can explore the doctor's profile and view our treatments before visiting us.\n          </p>\n        </div>\n\n        <div style=\"display: flex; flex-direction: column; gap: 22px; max-width: 980px; margin: 0 auto;\">\n          <article class=\"sd-card\" style=\"display: flex; align-items: flex-start; gap: 22px; padding: 30px 32px;\">\n            <div class=\"sd-card-icon\" style=\"flex-shrink: 0; margin-bottom: 0;\">\n              <i class=\"fas fa-shield-halved\"></i>\n            </div>\n            <div>\n              <h4 class=\"sd-card-title\" style=\"margin-bottom: 10px;\">Why is cleaning and prevention important for your oral health?</h4>\n              <p class=\"sd-card-text\" style=\"margin-bottom: 0;\">\n                While routine cleaning is mandatory to maintain your oral health, brushing and flossing are the first\n                steps you can teach your children at home. However, calculus below the gum line is not removed with\n                regular brushing or cleaning; therefore, only professional cleaning can remove it below the gum line.\n                Another important benefit of professional cleaning is preventing tooth decay; decay at the gum line can\n                lead to gum disease and tooth loss if not treated properly in time. At Forever Smile, our skilled and\n                professional team performs a proper examination to treat any oral health issues\n              </p>\n            </div>\n          </article>\n\n          <article class=\"sd-card\" style=\"display: flex; align-items: flex-start; gap: 22px; padding: 30px 32px;\">\n            <div class=\"sd-card-icon\" style=\"flex-shrink: 0; margin-bottom: 0;\">\n              <i class=\"fas fa-tooth\"></i>\n            </div>\n            <div>\n              <h5 class=\"sd-card-title\" style=\"margin-bottom: 10px;\">What Dentists Do During Professional Cleaning?</h5>\n              <p class=\"sd-card-text\" style=\"margin-bottom: 0;\">\n                During the exam and cleaning process, our dental team hygienically assesses your oral health and checks\n                for moderate tartar buildup. Our professional team carefully removes it and cleans all areas of your\n                teeth, including the space below the gum line. This deep cleaning helps you remove hardened tartar on\n                teeth, which may be responsible for plaque accumulation and tooth decay at the gum line. In preventive\n                dentistry, our goal is to prevent oral health problems before they start, and people associate shiny\n                teeth with good oral health. However, it is important to note that shiny teeth do not always indicate\n                healthy teeth; therefore, regular checkups and cleaning help to remove harmful minerals that can cause\n                decay and gum disease.\n              </p>\n            </div>\n          </article>\n\n          <article class=\"sd-card\" style=\"display: flex; align-items: flex-start; gap: 22px; padding: 30px 32px;\">\n            <div class=\"sd-card-icon\" style=\"flex-shrink: 0; margin-bottom: 0;\">\n              <i class=\"fas fa-smile-beam\"></i>\n            </div>\n            <div>\n              <h6 class=\"sd-card-title\" style=\"margin-bottom: 10px;\">What Would Be The Experience After Professional Cleaning?</h6>\n              <p class=\"sd-card-text\" style=\"margin-bottom: 0;\">\n                After cleaning at the dental clinic, you may feel some mild discomfort if you had calculus buildup below\n                the gum line. But you don't have to worry about it because it may remain for one or two days after\n                cleaning. After cleaning, it is crucial to follow a consistent home care routine, including brushing\n                twice a day and flossing. Along with that, you should use mouthwash to maintain good oral health. If you\n                clean your teeth regularly and maintain oral hygiene habits, that would help prevent tooth decay at the\n                gum line, and it also helps control the harmful minerals that may lead to cavities.\n              </p>\n            </div>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": null,
+        "className": "about-results-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Who Benefits From Preventive Dentistry?"
+          }
+        ],
+        "paragraphs": [
+          "This can be beneficial for anyone, especially children, because it allows their newly coming adult teeth to develop strong and healthy. Treatments such as sealants and topical fluoride can help to prevent decay in your children' s teeth. Good dental health can eliminate the risk of dental problems such as activities and periodontitis and other secondary oral problems can be caused by poor oral health and some of them are including:"
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "Diabetes",
+              "Heart disease",
+              "Osteoporosis respiratory diseases",
+              "Cancer"
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "Who Benefits From Preventive Dentistry? This can be beneficial for anyone, especially children, because it allows their newly coming adult teeth to develop strong and healthy. Treatments such as sealants and topical fluoride can help to prevent decay in your children' s teeth. Good dental health can eliminate the risk of dental problems such as activities and periodontitis and other secondary oral problems can be caused by poor oral health and some of them are including: Diabetes Heart disease Osteoporosis respiratory diseases Cancer",
+        "html": "<section class=\"about-results-section\" style=\"background: #fff;\">\n      <div class=\"container about-results-wrap\">\n        <div class=\"about-results-grid\">\n          <div class=\"about-results-col\">\n            <h2 class=\"heading\" style=\"text-align: left; margin-bottom: 18px;\">Who Benefits From Preventive Dentistry?</h2>\n            <p class=\"about-results-text about-results-text-dropcap\">\n              This can be beneficial for anyone, especially children, because it allows their newly coming adult teeth\n              to develop strong and healthy. Treatments such as sealants and topical fluoride can help to prevent\n              decay in your children' s teeth. Good dental health can eliminate the risk of dental problems such as\n              activities and periodontitis and other secondary oral problems can be caused by poor oral health and\n              some of them are including:\n            </p>\n          </div>\n\n          <div class=\"about-results-col\">\n            <div class=\"sd-highlight-box\">\n              <ul class=\"sd-highlight-list\">\n                <li><i class=\"fas fa-check-circle\"></i><span>Diabetes</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Heart disease</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Osteoporosis respiratory diseases</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Cancer</span></li>\n              </ul>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why Choose Forever Smile Clinic?"
+          }
+        ],
+        "paragraphs": [
+          "Committed to providing top-tier preventive care",
+          "A tailored approach is provided according to individuals' oral health.",
+          "Every treatment is designed to prevent future issues and keep your smile shining.",
+          "Advanced techniques are used for customer satisfaction.",
+          "Painless injection system",
+          "Fix teeth within 72 hours",
+          "Clean and calm environment in the clinic.",
+          "Treatment rooms are equipped with advanced dental technology."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Why Choose Forever Smile Clinic? Committed to providing top-tier preventive care A tailored approach is provided according to individuals' oral health. Every treatment is designed to prevent future issues and keep your smile shining. Advanced techniques are used for customer satisfaction. Painless injection system Fix teeth within 72 hours Clean and calm environment in the clinic. Treatment rooms are equipped with advanced dental technology.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h2 class=\"heading white\">Why Choose Forever Smile Clinic?</h2>\n        </div>\n\n        <div class=\"sd-why-grid\">\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-shield-halved\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Committed to providing top-tier preventive care\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-clipboard-check\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              A tailored approach is provided according to individuals' oral health.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Every treatment is designed to prevent future issues and keep your smile shining.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-award\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Advanced techniques are used for customer satisfaction.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-syringe\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Painless injection system\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-clock\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Fix teeth within 72 hours\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-spa\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Clean and calm environment in the clinic.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-microchip\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.92); margin: 0;\">\n              Treatment rooms are equipped with advanced dental technology.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section about",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "FAQs"
+          }
+        ],
+        "paragraphs": [
+          "Yes, regular cleaning is important because it helps prevent oral issues by removing plaque and tartar.",
+          "It is recommended to clean your teeth every 6 months, but some people may require more frequent dental cleaning visits based on their oral health.",
+          "It is not possible without dental help, but brushing twice a day, flossing once daily and eating a healthy diet can help protect overall dental health.",
+          "Yes, you should floss at least once a day because it removes debris and plaque between teeth, which may not be removed with a brush alone."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "FAQs Should I visit a dental clinic for regular dental cleaning? Yes, regular cleaning is important because it helps prevent oral issues by removing plaque and tartar. How many times in a year should I get my teeth professionally cleaned? It is recommended to clean your teeth every 6 months, but some people may require more frequent dental cleaning visits based on their oral health. Is it possible to prevent cavities only by following the cleaning process at home? It is not possible without dental help, but brushing twice a day, flossing once daily and eating a healthy diet can help protect overall dental health. Do I floss my teeth daily? Yes, you should floss at least once a day because it removes debris and plaque between teeth, which may not be removed with a brush alone.",
+        "html": "<section class=\"faq-section about\" id=\"faq\">\n      <div class=\"container\">\n        <div class=\"faq-header\" style=\"text-align: center; margin-bottom: 36px;\">\n          <h2 class=\"heading\" style=\"margin-bottom: 12px;\">FAQs</h2>\n        </div>\n\n        <div class=\"faq-accordion\">\n          <div class=\"faq-item faq-item-active\">\n            <button class=\"faq-question\" aria-expanded=\"true\">\n              <span>Should I visit a dental clinic for regular dental cleaning?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Yes, regular cleaning is important because it helps prevent oral issues by removing plaque and tartar.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>How many times in a year should I get my teeth professionally cleaned?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                It is recommended to clean your teeth every 6 months, but some people may require more frequent dental\n                cleaning visits based on their oral health.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Is it possible to prevent cavities only by following the cleaning process at home?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                It is not possible without dental help, but brushing twice a day, flossing once daily and eating a\n                healthy diet can help protect overall dental health.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Do I floss my teeth daily?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Yes, you should floss at least once a day because it removes debris and plaque between teeth, which may\n                not be removed with a brush alone.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book an Appointment"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "Call us now"
+        },
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/banners/preventive-dentistry.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/banners/preventive-dentistry.jpg",
+          "srcset": [],
+          "alt": "What Is A Preventive Dentistry Treatment And For What Purpose Is It Performed?",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "service-hero-img",
+          "loading": "eager",
+          "localPath": "public/assets/images/banners/preventive-dentistry.jpg",
+          "publicUrl": "/assets/images/banners/preventive-dentistry.jpg"
+        },
+        {
+          "src": "/assets/images/services/service1-kids.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/services/service1-kids.png",
+          "srcset": [],
+          "alt": "Preventive Dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sd-intro-img",
+          "loading": null,
+          "localPath": "public/assets/images/services/service1-kids.png",
+          "publicUrl": "/assets/images/services/service1-kids.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 0
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ]
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "url": "https://foreversmiles.in/fluoride-application",
+  "finalUrl": "https://foreversmiles.in/fluoride-application",
+  "route": "/fluoride-application",
+  "slug": "fluoride-application",
+  "status": 200,
+  "inSitemap": false,
+  "rawHtmlPath": "raw-html/fluoride-application.html",
+  "seo": {
+    "lang": "en",
+    "title": "Fluoride Application for Kids | Forever Smiles Dental Clinic Ludhiana",
+    "description": "Safe, painless topical fluoride varnish application for children in Ludhiana. Strengthens tooth enamel and reduces childhood cavities.",
+    "keywords": null,
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/fluoride-application",
+    "openGraph": {
+      "og:title": "Fluoride Application for Kids | Forever Smiles Dental Clinic Ludhiana",
+      "og:description": "Safe, painless topical fluoride varnish application for children in Ludhiana. Strengthens tooth enamel and reduces childhood cavities."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Safe, painless topical fluoride varnish application for children in Ludhiana. Strengthens tooth enamel and reduces childhood cavities."
+      },
+      {
+        "property": "og:title",
+        "content": "Fluoride Application for Kids | Forever Smiles Dental Clinic Ludhiana"
+      },
+      {
+        "property": "og:description",
+        "content": "Safe, painless topical fluoride varnish application for children in Ludhiana. Strengthens tooth enamel and reduces childhood cavities."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/about.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/services.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/service-detail.css?v=2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/fluoride-application"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are the guidelines that should be followed when giving fluoride to kids?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As soon as they get their first tooth, you need to start giving them fluoride and mix it with fluoride water to prevent cavities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the most comfortable way to apply fluoride without scarring kids or making them cry?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You have to let the child watch a favorite cartoon, listen to music, or hold a comfort toy during the application. Counting down out loud from ten while painting each side helps kids know the process will be over very quickly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the things that should be avoided after fluoride treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They should not eat food that is difficult to bite or play with dangerous toys that could hurt their teeth while playing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to complete the fluoride treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The process does take time because there are no surgeries involved and no use of anesthesia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many times per year should I take my child for fluoride treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Normally, parents take their kids for this treatment twice a year, and those who have frequent cavities can have it after 3-4 months, especially with braces and dry mouth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How to tell if your child has consumed too much fluoride?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your child will experience stomach problems because large portions of fluoride irritate the digestive tract, which can cause your child to vomit and feel a burning sensation in the mouth."
+            }
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "Fluoride Application for Kids",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "Fluoride Application for Kids"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Discover how fluoride application helps keep your smile strong."
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Reasons why kids benefit the most"
+      },
+      {
+        "level": 4,
+        "tag": "h4",
+        "text": "Key advantages of fluoride application in kids"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Everything You Need to Know About Getting a Fluoride Treatment"
+      },
+      {
+        "level": 5,
+        "tag": "h5",
+        "text": "Why do patients choose Forever Smiles?"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "FAQ's"
+      }
+    ],
+    "wordCount": 1018,
+    "mainText": "Fluoride Application for Kids It is a pain-free dental treatment where your dentist puts strong, protective minerals onto your teeth to fight cavities, and it doesn't require a lot of time or numbing shots. Book An Appointment Discover how fluoride application helps keep your smile strong. Use of fluoride treatment helps protect your child's teeth from being attacked by bacteria, which can eat the outer layer of their teeth. Taking this treatment makes your teeth' outer shell stronger, which can make it harder for bacteria to bore through. This treatment helps children with higher risks, such as those with braces, dry mouth, or decayed areas in their teeth. Book an Appointment Call Now Reasons why kids benefit the most They need fluoride application because baby teeth and newly erupted adult teeth have thinner enamel than mature teeth, making them more prone to decay. Brushing skills are still developing-young children will still be learning to brush thoroughly and often miss the important parts. Kids eat a lot of snacks that increase sugar exposure, so the application of fluoride can stop early weak spots before they turn into full cavities. Parents should start fluoride toothpaste as soon as the first tooth appears because tooth decay can start the moment a tooth breaks through the gums. Initiating an early brushing routine like twice-daily brushing supports healthier teeth long term. Key advantages of fluoride application in kids Putting fluoride on a child's tooth, through toothpaste, varnish, gel, or foam, helps rebuild weakened tooth surfaces, makes them strong so acid can not penetrate inside and slows down the chances of having cavities. 1. Prevents painful dental problems Protecting their teeth early stops small spots of decay from turning into painful, expensive, and disruptive health problems. By keeping cavities away through daily brushing and routine checkups, you avoid a chain reaction of dental complications. 2. Guards kids' and permanent teeth Fluoride helps with the development of new teeth and gums that lead to healthier teeth into adulthood. 3. Lowers chances of tooth decay Through regular exposure, it strengthens tooth enamel and protects both baby (primary) and permanent teeth against decay. Everything You Need to Know About Getting a Fluoride Treatment 01 Preparations and positioning Prepare your materials You need some disposable gloves, clean cotton gauze sponges and a single-dose packet of fluoride varnish with a small applicator brush. Open the packet and stir the varnish with a small brush before starting. Have the child sit on the caregiver's lap facing them, then gently lay the child's head back onto your lap while the caregiver holds the child's hands; older children can sit on an Osstem K3 dental chair. 02 Clean and dry the teeth You have to use gentle finger pressure to open the child's mouth and keep the tongue and cheeks out of the way. Use a cotton gauze sponge to wipe away saliva and plaque from a small section of teeth. Do not dry the teeth completely because the varnish needs a tiny bit of saliva to set. 03 Apply the fluoride varnish. You have to dip the small brush into the varnish and apply a very thin coat onto all surfaces of the dried teeth. It has to be applied in sections, starting with the back teeth and moving forward, drying and painting each at a time. Once the fluoride coating sets on the surface, it slowly releases into the enamel, which prevents decay. 04 Follow aftercare steps. The child should eat soft, warm foods and drinks for the rest of the day. As for hard food they might disturb the movements of teeth and cause severe pain. After fluoride application, you should skip brushing until the next morning to give the fluoride coating time to stay on your teeth to prevent cavities. You should expect some temporary changes on the teeth, like a yellowish tint, that can be brushed off the next morning. Why do patients choose Forever Smiles? We provide a wide range of dental treatments such as teeth whitening, fixing teeth within 72 hours, kids' treatments with N20 inhalation and a pain-free injection system. We prioritise your comfort and oral health, and we help restore the confidence affected by different dental problems. We make sure to examine your issue thoroughly and create a treatment plan that makes your dental problems disappear. All the dental scans, theories, and treatments are done under one roof, which saves time and money. When you visit our clinic, you receive a warm welcome, a clean environment and the best treatment services. Our waiting area allows you to feel relaxed, and the treatment wards are well furnished to ensure successful results. FAQ's 1. What are the guidelines that should be followed when giving fluoride to kids? As soon as they get their first tooth, you need to start giving them fluoride and mix it with fluoride water to prevent cavities. 2. What is the most comfortable way to apply fluoride without scarring kids or making them cry? You have to let the child watch a favorite cartoon, listen to music, or hold a comfort toy during the application. Counting down out loud from ten while painting each side helps kids know the process will be over very quickly. 3. What are the things that should be avoided after fluoride treatment? They should not eat food that is difficult to bite or play with dangerous toys that could hurt their teeth while playing. 4. How long does it take to complete the fluoride treatment? The process does take time because there are no surgeries involved and no use of anesthesia. 5. How many times per year should I take my child for fluoride treatment? Normally, parents take their kids for this treatment twice a year, and those who have frequent cavities can have it after 3-4 months, especially with braces and dry mouth. 6. How to tell if your child has consumed too much fluoride? Your child will experience stomach problems because large portions of fluoride irritate the digestive tract, which can cause your child to vomit and feel a burning sensation in the mouth.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment Fluoride Application for Kids It is a pain-free dental treatment where your dentist puts strong, protective minerals onto your teeth to fight cavities, and it doesn't require a lot of time or numbing shots. Book An Appointment Discover how fluoride application helps keep your smile strong. Use of fluoride treatment helps protect your child's teeth from being attacked by bacteria, which can eat the outer layer of their teeth. Taking this treatment makes your teeth' outer shell stronger, which can make it harder for bacteria to bore through. This treatment helps children with higher risks, such as those with braces, dry mouth, or decayed areas in their teeth. Book an Appointment Call Now Reasons why kids benefit the most They need fluoride application because baby teeth and newly erupted adult teeth have thinner enamel than mature teeth, making them more prone to decay. Brushing skills are still developing-young children will still be learning to brush thoroughly and often miss the important parts. Kids eat a lot of snacks that increase sugar exposure, so the application of fluoride can stop early weak spots before they turn into full cavities. Parents should start fluoride toothpaste as soon as the first tooth appears because tooth decay can start the moment a tooth breaks through the gums. Initiating an early brushing routine like twice-daily brushing supports healthier teeth long term. Key advantages of fluoride application in kids Putting fluoride on a child's tooth, through toothpaste, varnish, gel, or foam, helps rebuild weakened tooth surfaces, makes them strong so acid can not penetrate inside and slows down the chances of having cavities. 1. Prevents painful dental problems Protecting their teeth early stops small spots of decay from turning into painful, expensive, and disruptive health problems. By keeping cavities away through daily brushing and routine checkups, you avoid a chain reaction of dental complications. 2. Guards kids' and permanent teeth Fluoride helps with the development of new teeth and gums that lead to healthier teeth into adulthood. 3. Lowers chances of tooth decay Through regular exposure, it strengthens tooth enamel and protects both baby (primary) and permanent teeth against decay. Everything You Need to Know About Getting a Fluoride Treatment 01 Preparations and positioning Prepare your materials You need some disposable gloves, clean cotton gauze sponges and a single-dose packet of fluoride varnish with a small applicator brush. Open the packet and stir the varnish with a small brush before starting. Have the child sit on the caregiver's lap facing them, then gently lay the child's head back onto your lap while the caregiver holds the child's hands; older children can sit on an Osstem K3 dental chair. 02 Clean and dry the teeth You have to use gentle finger pressure to open the child's mouth and keep the tongue and cheeks out of the way. Use a cotton gauze sponge to wipe away saliva and plaque from a small section of teeth. Do not dry the teeth completely because the varnish needs a tiny bit of saliva to set. 03 Apply the fluoride varnish. You have to dip the small brush into the varnish and apply a very thin coat onto all surfaces of the dried teeth. It has to be applied in sections, starting with the back teeth and moving forward, drying and painting each at a time. Once the fluoride coating sets on the surface, it slowly releases into the enamel, which prevents decay. 04 Follow aftercare steps. The child should eat soft, warm foods and drinks for the rest of the day. As for hard food they might disturb the movements of teeth and cause severe pain. After fluoride application, you should skip brushing until the next morning to give the fluoride coating time to stay on your teeth to prevent cavities. You should expect some temporary changes on the teeth, like a yellowish tint, that can be brushed off the next morning. Why do patients choose Forever Smiles? We provide a wide range of dental treatments such as teeth whitening, fixing teeth within 72 hours, kids' treatments with N20 inhalation and a pain-free injection system. We prioritise your comfort and oral health, and we help restore the confidence affected by different dental problems. We make sure to examine your issue thoroughly and create a treatment plan that makes your dental problems disappear. All the dental scans, theories, and treatments are done under one roof, which saves time and money. When you visit our clinic, you receive a warm welcome, a clean environment and the best treatment services. Our waiting area allows you to feel relaxed, and the treatment wards are well furnished to ensure successful results. FAQ's 1. What are the guidelines that should be followed when giving fluoride to kids? As soon as they get their first tooth, you need to start giving them fluoride and mix it with fluoride water to prevent cavities. 2. What is the most comfortable way to apply fluoride without scarring kids or making them cry? You have to let the child watch a favorite cartoon, listen to music, or hold a comfort toy during the application. Counting down out loud from ten while painting each side helps kids know the process will be over very quickly. 3. What are the things that should be avoided after fluoride treatment? They should not eat food that is difficult to bite or play with dangerous toys that could hurt their teeth while playing. 4. How long does it take to complete the fluoride treatment? The process does take time because there are no surgeries involved and no use of anesthesia. 5. How many times per year should I take my child for fluoride treatment? Normally, parents take their kids for this treatment twice a year, and those who have frequent cavities can have it after 3-4 months, especially with braces and dry mouth. 6. How to tell if your child has consumed too much fluoride? Your child will experience stomach problems because large portions of fluoride irritate the digestive tract, which can cause your child to vomit and feel a burning sensation in the mouth. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "sd-intro-section",
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "Discover how fluoride application helps keep your smile strong."
+          }
+        ],
+        "paragraphs": [
+          "Use of fluoride treatment helps protect your child's teeth from being attacked by bacteria, which can eat the outer layer of their teeth.",
+          "Taking this treatment makes your teeth' outer shell stronger, which can make it harder for bacteria to bore through.",
+          "This treatment helps children with higher risks, such as those with braces, dry mouth, or decayed areas in their teeth."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/services/service2-kids.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/services/service2-kids.png",
+            "alt": "Fluoride application"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Book an Appointment"
+          },
+          {
+            "href": "tel:+919888855333",
+            "text": "Call Now"
+          }
+        ],
+        "text": "Discover how fluoride application helps keep your smile strong. Use of fluoride treatment helps protect your child's teeth from being attacked by bacteria, which can eat the outer layer of their teeth. Taking this treatment makes your teeth' outer shell stronger, which can make it harder for bacteria to bore through. This treatment helps children with higher risks, such as those with braces, dry mouth, or decayed areas in their teeth. Book an Appointment Call Now",
+        "html": "<section class=\"sd-intro-section\">\n      <div class=\"container\">\n        <div class=\"sd-intro-grid\">\n          <div class=\"sd-intro-media\">\n            <img src=\"/assets/images/services/service2-kids.png\" alt=\"Fluoride application\" class=\"sd-intro-img\">\n          </div>\n\n          <div class=\"sd-intro-content\">\n            <h3 class=\"heading\" style=\"text-align: left; margin-bottom: 18px; font-size: clamp(26px, 2.8vw, 36px);\">\n              Discover how fluoride application helps keep your smile strong.\n            </h3>\n            <p>\n              Use of fluoride treatment helps protect your child's teeth from being attacked by bacteria, which can eat\n              the outer layer of their teeth.\n            </p>\n            <p>\n              Taking this treatment makes your teeth' outer shell stronger, which can make it harder for bacteria to\n              bore through.\n            </p>\n            <p>\n              This treatment helps children with higher risks, such as those with braces, dry mouth, or decayed areas in\n              their teeth.\n            </p>\n\n            <div class=\"sd-cta-row\">\n              <a href=\"/contact-us\" class=\"btn btn-primary\">Book an Appointment</a>\n              <a href=\"tel:+919888855333\" class=\"sd-btn-secondary\">\n                <i class=\"fas fa-phone\"></i> Call Now\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "about-results-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Reasons why kids benefit the most"
+          }
+        ],
+        "paragraphs": [],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "They need fluoride application because baby teeth and newly erupted adult teeth have thinner enamel than mature teeth, making them more prone to decay.",
+              "Brushing skills are still developing-young children will still be learning to brush thoroughly and often miss the important parts.",
+              "Kids eat a lot of snacks that increase sugar exposure, so the application of fluoride can stop early weak spots before they turn into full cavities.",
+              "Parents should start fluoride toothpaste as soon as the first tooth appears because tooth decay can start the moment a tooth breaks through the gums.",
+              "Initiating an early brushing routine like twice-daily brushing supports healthier teeth long term."
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "Reasons why kids benefit the most They need fluoride application because baby teeth and newly erupted adult teeth have thinner enamel than mature teeth, making them more prone to decay. Brushing skills are still developing-young children will still be learning to brush thoroughly and often miss the important parts. Kids eat a lot of snacks that increase sugar exposure, so the application of fluoride can stop early weak spots before they turn into full cavities. Parents should start fluoride toothpaste as soon as the first tooth appears because tooth decay can start the moment a tooth breaks through the gums. Initiating an early brushing routine like twice-daily brushing supports healthier teeth long term.",
+        "html": "<section class=\"about-results-section\">\n      <div class=\"container about-results-wrap\">\n        <h2 class=\"heading\">Reasons why kids benefit the most</h2>\n\n        <div class=\"sd-highlight-box\" style=\"max-width: 960px; margin: 28px auto 0;\">\n          <ul class=\"sd-highlight-list\">\n            <li>\n              <i class=\"fas fa-check-circle\"></i>\n              <span>They need fluoride application because baby teeth and newly erupted adult teeth have thinner enamel than mature teeth, making them more prone to decay.</span>\n            </li>\n            <li>\n              <i class=\"fas fa-check-circle\"></i>\n              <span>Brushing skills are still developing-young children will still be learning to brush thoroughly and often miss the important parts.</span>\n            </li>\n            <li>\n              <i class=\"fas fa-check-circle\"></i>\n              <span>Kids eat a lot of snacks that increase sugar exposure, so the application of fluoride can stop early weak spots before they turn into full cavities.</span>\n            </li>\n            <li>\n              <i class=\"fas fa-check-circle\"></i>\n              <span>Parents should start fluoride toothpaste as soon as the first tooth appears because tooth decay can start the moment a tooth breaks through the gums.</span>\n            </li>\n            <li>\n              <i class=\"fas fa-check-circle\"></i>\n              <span>Initiating an early brushing routine like twice-daily brushing supports healthier teeth long term.</span>\n            </li>\n          </ul>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": null,
+        "className": "sd-trust-section",
+        "headings": [
+          {
+            "tag": "h4",
+            "text": "Key advantages of fluoride application in kids"
+          }
+        ],
+        "paragraphs": [
+          "Putting fluoride on a child's tooth, through toothpaste, varnish, gel, or foam, helps rebuild weakened tooth surfaces, makes them strong so acid can not penetrate inside and slows down the chances of having cavities.",
+          "1. Prevents painful dental problems",
+          "Protecting their teeth early stops small spots of decay from turning into painful, expensive, and disruptive health problems. By keeping cavities away through daily brushing and routine checkups, you avoid a chain reaction of dental complications.",
+          "2. Guards kids' and permanent teeth",
+          "Fluoride helps with the development of new teeth and gums that lead to healthier teeth into adulthood.",
+          "3. Lowers chances of tooth decay",
+          "Through regular exposure, it strengthens tooth enamel and protects both baby (primary) and permanent teeth against decay."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Key advantages of fluoride application in kids Putting fluoride on a child's tooth, through toothpaste, varnish, gel, or foam, helps rebuild weakened tooth surfaces, makes them strong so acid can not penetrate inside and slows down the chances of having cavities. 1. Prevents painful dental problems Protecting their teeth early stops small spots of decay from turning into painful, expensive, and disruptive health problems. By keeping cavities away through daily brushing and routine checkups, you avoid a chain reaction of dental complications. 2. Guards kids' and permanent teeth Fluoride helps with the development of new teeth and gums that lead to healthier teeth into adulthood. 3. Lowers chances of tooth decay Through regular exposure, it strengthens tooth enamel and protects both baby (primary) and permanent teeth against decay.",
+        "html": "<section class=\"sd-trust-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h4 class=\"heading\">Key advantages of fluoride application in kids</h4>\n          <p class=\"sd-section-sub\">\n            Putting fluoride on a child's tooth, through toothpaste, varnish, gel, or foam, helps rebuild weakened\n            tooth surfaces, makes them strong so acid can not penetrate inside and slows down the chances of having\n            cavities.\n          </p>\n        </div>\n\n        <div class=\"sd-cards-3\">\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-shield-halved\"></i>\n            </div>\n            <p class=\"sd-card-title\">1. Prevents painful dental problems</p>\n            <p class=\"sd-card-text\">\n              Protecting their teeth early stops small spots of decay from turning into painful, expensive, and\n              disruptive health problems. By keeping cavities away through daily brushing and routine checkups, you\n              avoid a chain reaction of dental complications.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-tooth\"></i>\n            </div>\n            <p class=\"sd-card-title\">2. Guards kids' and permanent teeth</p>\n            <p class=\"sd-card-text\">\n              Fluoride helps with the development of new teeth and gums that lead to healthier teeth into adulthood.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-check-double\"></i>\n            </div>\n            <p class=\"sd-card-title\">3. Lowers chances of tooth decay</p>\n            <p class=\"sd-card-text\">\n              Through regular exposure, it strengthens tooth enamel and protects both baby (primary) and permanent teeth\n              against decay.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Everything You Need to Know About Getting a Fluoride Treatment"
+          }
+        ],
+        "paragraphs": [
+          "Preparations and positioning",
+          "Prepare your materials",
+          "You need some disposable gloves, clean cotton gauze sponges and a single-dose packet of fluoride varnish with a small applicator brush.",
+          "Open the packet and stir the varnish with a small brush before starting.",
+          "Have the child sit on the caregiver's lap facing them, then gently lay the child's head back onto your lap while the caregiver holds the child's hands; older children can sit on an Osstem K3 dental chair.",
+          "Clean and dry the teeth",
+          "You have to use gentle finger pressure to open the child's mouth and keep the tongue and cheeks out of the way.",
+          "Use a cotton gauze sponge to wipe away saliva and plaque from a small section of teeth. Do not dry the teeth completely because the varnish needs a tiny bit of saliva to set.",
+          "Apply the fluoride varnish.",
+          "You have to dip the small brush into the varnish and apply a very thin coat onto all surfaces of the dried teeth.",
+          "It has to be applied in sections, starting with the back teeth and moving forward, drying and painting each at a time.",
+          "Once the fluoride coating sets on the surface, it slowly releases into the enamel, which prevents decay.",
+          "Follow aftercare steps.",
+          "The child should eat soft, warm foods and drinks for the rest of the day. As for hard food they might disturb the movements of teeth and cause severe pain.",
+          "After fluoride application, you should skip brushing until the next morning to give the fluoride coating time to stay on your teeth to prevent cavities.",
+          "You should expect some temporary changes on the teeth, like a yellowish tint, that can be brushed off the next morning."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Everything You Need to Know About Getting a Fluoride Treatment 01 Preparations and positioning Prepare your materials You need some disposable gloves, clean cotton gauze sponges and a single-dose packet of fluoride varnish with a small applicator brush. Open the packet and stir the varnish with a small brush before starting. Have the child sit on the caregiver's lap facing them, then gently lay the child's head back onto your lap while the caregiver holds the child's hands; older children can sit on an Osstem K3 dental chair. 02 Clean and dry the teeth You have to use gentle finger pressure to open the child's mouth and keep the tongue and cheeks out of the way. Use a cotton gauze sponge to wipe away saliva and plaque from a small section of teeth. Do not dry the teeth completely because the varnish needs a tiny bit of saliva to set. 03 Apply the fluoride varnish. You have to dip the small brush into the varnish and apply a very thin coat onto all surfaces of the dried teeth. It has to be applied in sections, starting with the back teeth and moving forward, drying and painting each at a time. Once the fluoride coating sets on the surface, it slowly releases into the enamel, which prevents decay. 04 Follow aftercare steps. The child should eat soft, warm foods and drinks for the rest of the day. As for hard food they might disturb the movements of teeth and cause severe pain. After fluoride application, you should skip brushing until the next morning to give the fluoride coating time to stay on your teeth to prevent cavities. You should expect some temporary changes on the teeth, like a yellowish tint, that can be brushed off the next morning.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h2 class=\"heading\">Everything You Need to Know About Getting a Fluoride Treatment</h2>\n        </div>\n\n        <div class=\"sd-steps-grid\">\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">01</span>\n              <p class=\"sd-step-title\">Preparations and positioning</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"font-weight: 700; color: var(--color-text); margin-bottom: 8px;\">\n              Prepare your materials\n            </p>\n            <p class=\"sd-step-desc\">\n              You need some disposable gloves, clean cotton gauze sponges and a single-dose packet of fluoride varnish\n              with a small applicator brush.\n            </p>\n            <p class=\"sd-step-desc\">\n              Open the packet and stir the varnish with a small brush before starting.\n            </p>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Have the child sit on the caregiver's lap facing them, then gently lay the child's head back onto your\n              lap while the caregiver holds the child's hands; older children can sit on an Osstem K3 dental chair.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">02</span>\n              <p class=\"sd-step-title\">Clean and dry the teeth</p>\n            </div>\n            <p class=\"sd-step-desc\">\n              You have to use gentle finger pressure to open the child's mouth and keep the tongue and cheeks out of\n              the way.\n            </p>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Use a cotton gauze sponge to wipe away saliva and plaque from a small section of teeth. Do not dry the\n              teeth completely because the varnish needs a tiny bit of saliva to set.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">03</span>\n              <p class=\"sd-step-title\">Apply the fluoride varnish.</p>\n            </div>\n            <p class=\"sd-step-desc\">\n              You have to dip the small brush into the varnish and apply a very thin coat onto all surfaces of the\n              dried teeth.\n            </p>\n            <p class=\"sd-step-desc\">\n              It has to be applied in sections, starting with the back teeth and moving forward, drying and painting\n              each at a time.\n            </p>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Once the fluoride coating sets on the surface, it slowly releases into the enamel, which prevents decay.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">04</span>\n              <p class=\"sd-step-title\">Follow aftercare steps.</p>\n            </div>\n            <p class=\"sd-step-desc\">\n              The child should eat soft, warm foods and drinks for the rest of the day. As for hard food they might\n              disturb the movements of teeth and cause severe pain.\n            </p>\n            <p class=\"sd-step-desc\">\n              After fluoride application, you should skip brushing until the next morning to give the fluoride coating\n              time to stay on your teeth to prevent cavities.\n            </p>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              You should expect some temporary changes on the teeth, like a yellowish tint, that can be brushed off the\n              next morning.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h5",
+            "text": "Why do patients choose Forever Smiles?"
+          }
+        ],
+        "paragraphs": [
+          "We provide a wide range of dental treatments such as teeth whitening, fixing teeth within 72 hours, kids' treatments with N20 inhalation and a pain-free injection system.",
+          "We prioritise your comfort and oral health, and we help restore the confidence affected by different dental problems. We make sure to examine your issue thoroughly and create a treatment plan that makes your dental problems disappear.",
+          "All the dental scans, theories, and treatments are done under one roof, which saves time and money.",
+          "When you visit our clinic, you receive a warm welcome, a clean environment and the best treatment services.",
+          "Our waiting area allows you to feel relaxed, and the treatment wards are well furnished to ensure successful results."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Why do patients choose Forever Smiles? We provide a wide range of dental treatments such as teeth whitening, fixing teeth within 72 hours, kids' treatments with N20 inhalation and a pain-free injection system. We prioritise your comfort and oral health, and we help restore the confidence affected by different dental problems. We make sure to examine your issue thoroughly and create a treatment plan that makes your dental problems disappear. All the dental scans, theories, and treatments are done under one roof, which saves time and money. When you visit our clinic, you receive a warm welcome, a clean environment and the best treatment services. Our waiting area allows you to feel relaxed, and the treatment wards are well furnished to ensure successful results.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h5 class=\"heading white\">Why do patients choose Forever Smiles?</h5>\n        </div>\n\n        <div class=\"sd-why-grid sd-why-grid--3\">\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-child-reaching\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              We provide a wide range of dental treatments such as teeth whitening, fixing teeth within 72 hours, kids'\n              treatments with N20 inhalation and a pain-free injection system.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-heart-pulse\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              We prioritise your comfort and oral health, and we help restore the confidence affected by different dental\n              problems. We make sure to examine your issue thoroughly and create a treatment plan that makes your\n              dental problems disappear.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-hospital\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              All the dental scans, theories, and treatments are done under one roof, which saves time and money.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-spa\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              When you visit our clinic, you receive a warm welcome, a clean environment and the best treatment\n              services.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-smile-beam\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              Our waiting area allows you to feel relaxed, and the treatment wards are well furnished to ensure\n              successful results.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section about",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "FAQ's"
+          }
+        ],
+        "paragraphs": [
+          "As soon as they get their first tooth, you need to start giving them fluoride and mix it with fluoride water to prevent cavities.",
+          "You have to let the child watch a favorite cartoon, listen to music, or hold a comfort toy during the application. Counting down out loud from ten while painting each side helps kids know the process will be over very quickly.",
+          "They should not eat food that is difficult to bite or play with dangerous toys that could hurt their teeth while playing.",
+          "The process does take time because there are no surgeries involved and no use of anesthesia.",
+          "Normally, parents take their kids for this treatment twice a year, and those who have frequent cavities can have it after 3-4 months, especially with braces and dry mouth.",
+          "Your child will experience stomach problems because large portions of fluoride irritate the digestive tract, which can cause your child to vomit and feel a burning sensation in the mouth."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "FAQ's 1. What are the guidelines that should be followed when giving fluoride to kids? As soon as they get their first tooth, you need to start giving them fluoride and mix it with fluoride water to prevent cavities. 2. What is the most comfortable way to apply fluoride without scarring kids or making them cry? You have to let the child watch a favorite cartoon, listen to music, or hold a comfort toy during the application. Counting down out loud from ten while painting each side helps kids know the process will be over very quickly. 3. What are the things that should be avoided after fluoride treatment? They should not eat food that is difficult to bite or play with dangerous toys that could hurt their teeth while playing. 4. How long does it take to complete the fluoride treatment? The process does take time because there are no surgeries involved and no use of anesthesia. 5. How many times per year should I take my child for fluoride treatment? Normally, parents take their kids for this treatment twice a year, and those who have frequent cavities can have it after 3-4 months, especially with braces and dry mouth. 6. How to tell if your child has consumed too much fluoride? Your child will experience stomach problems because large portions of fluoride irritate the digestive tract, which can cause your child to vomit and feel a burning sensation in the mouth.",
+        "html": "<section class=\"faq-section about\" id=\"faq\">\n      <div class=\"container\">\n        <div class=\"faq-header\" style=\"text-align: center; margin-bottom: 36px;\">\n          <h2 class=\"heading\" style=\"margin-bottom: 12px;\">FAQ's</h2>\n        </div>\n\n        <div class=\"faq-accordion\">\n          <div class=\"faq-item faq-item-active\">\n            <button class=\"faq-question\" aria-expanded=\"true\">\n              <span>1. What are the guidelines that should be followed when giving fluoride to kids?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                As soon as they get their first tooth, you need to start giving them fluoride and mix it with fluoride\n                water to prevent cavities.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>2. What is the most comfortable way to apply fluoride without scarring kids or making them cry?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                You have to let the child watch a favorite cartoon, listen to music, or hold a comfort toy during the\n                application. Counting down out loud from ten while painting each side helps kids know the process will\n                be over very quickly.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>3. What are the things that should be avoided after fluoride treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                They should not eat food that is difficult to bite or play with dangerous toys that could hurt their\n                teeth while playing.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>4. How long does it take to complete the fluoride treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                The process does take time because there are no surgeries involved and no use of anesthesia.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>5. How many times per year should I take my child for fluoride treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Normally, parents take their kids for this treatment twice a year, and those who have frequent cavities\n                can have it after 3-4 months, especially with braces and dry mouth.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>6. How to tell if your child has consumed too much fluoride?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Your child will experience stomach problems because large portions of fluoride irritate the digestive\n                tract, which can cause your child to vomit and feel a burning sensation in the mouth.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book an Appointment"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "Call Now"
+        },
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/banners/fluoride-application.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/banners/fluoride-application.jpg",
+          "srcset": [],
+          "alt": "Fluoride application",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "service-hero-img",
+          "loading": "eager",
+          "localPath": "public/assets/images/banners/fluoride-application.jpg",
+          "publicUrl": "/assets/images/banners/fluoride-application.jpg"
+        },
+        {
+          "src": "/assets/images/services/service2-kids.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/services/service2-kids.png",
+          "srcset": [],
+          "alt": "Fluoride application",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sd-intro-img",
+          "loading": null,
+          "localPath": "public/assets/images/services/service2-kids.png",
+          "publicUrl": "/assets/images/services/service2-kids.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 0
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ]
+  }
+}

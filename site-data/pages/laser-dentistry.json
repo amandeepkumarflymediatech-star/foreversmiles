@@ -1,0 +1,745 @@
+{
+  "url": "https://foreversmiles.in/laser-dentistry",
+  "finalUrl": "https://foreversmiles.in/laser-dentistry",
+  "route": "/laser-dentistry",
+  "slug": "laser-dentistry",
+  "status": 200,
+  "inSitemap": false,
+  "rawHtmlPath": "raw-html/laser-dentistry.html",
+  "seo": {
+    "lang": "en",
+    "title": "Laser Dentistry in Ludhiana | Forever Smiles Dental Clinic",
+    "description": "Modern, painless soft-tissue laser treatments for gum sculpting, ulcer relief, and rapid healing with zero bleeding.",
+    "keywords": null,
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/laser-dentistry",
+    "openGraph": {
+      "og:title": "Laser Dentistry in Ludhiana | Forever Smiles Dental Clinic",
+      "og:description": "Modern, painless soft-tissue laser treatments for gum sculpting, ulcer relief, and rapid healing with zero bleeding."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Modern, painless soft-tissue laser treatments for gum sculpting, ulcer relief, and rapid healing with zero bleeding."
+      },
+      {
+        "property": "og:title",
+        "content": "Laser Dentistry in Ludhiana | Forever Smiles Dental Clinic"
+      },
+      {
+        "property": "og:description",
+        "content": "Modern, painless soft-tissue laser treatments for gum sculpting, ulcer relief, and rapid healing with zero bleeding."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/about.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/services.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/service-detail.css?v=2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/laser-dentistry"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the beam of light have effects on the patients during the treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, a beam of light can affect a patient during treatment. How it affects them depends on the type of light, its strength, and what the doctor is trying to treat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there any dress code for patients when they have to undergo laser dentistry treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no strict dress code for patients undergoing laser dentistry; clinics recommend comfortable, loose-fitting clothing and avoiding items that can affect equipment or laser safety."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the disadvantages of laser dentistry?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not all laser procedures can handle large holes, severe tooth decay, or difficult restorations like preparing teeth for crowns."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it possible for gums to grow back after laser treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Normally, trimmed excess does not grow back, but if there is poor oral hygiene, there is a higher chance for it to come back."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which type of people can benefit from laser dentistry?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "People with gum disease, dental anxiety, anyone looking for a quick recovery and individuals who want gum reshaping or soft tissue treatments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do people benefit from laser dentistry?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They benefit from laser dentistry through less pain, low levels of bleeding, a fast recovery time frame and less trauma to the surrounding areas."
+            }
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "Precision Soft-Tissue Laser Dentistry",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "Precision Soft-Tissue Laser Dentistry"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "An overview of Laser dentistry"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Tooth treatments"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Gum and soft tissues treatments."
+      },
+      {
+        "level": 4,
+        "tag": "h4",
+        "text": "Why dentists use lasers"
+      },
+      {
+        "level": 5,
+        "tag": "h5",
+        "text": "These are benefits for patients."
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why Dentistry Lasers Matter for Patients"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Step-by-step laser dentistry guide"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why Patients Make Forever Smiles Their First Choice"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "FAQ's"
+      }
+    ],
+    "wordCount": 1078,
+    "mainText": "Precision Soft-Tissue Laser Dentistry This is a dental procedure that uses a beam of light to treat teeth and gums, and it helps to ease pain and reduce bleeding. Book An Appointment An overview of Laser dentistry It treats tooth decay, gum diseases, tooth sensitivity, tongue ties and cosmetic gum issues using focused light energy. Book an Appointment Call Now Tooth treatments Cavities and decay Removes the decayed part, kills bacteria and prepares teeth for filling. Teeth sensitivity Laser dentistry uses light to block pain signals from reaching the inner nerve of the tooth. Treatment often takes just a few minutes per tooth and usually does not require needles or anesthesia for simple sensitivity. Teeth whitening Laser dentistry helps whiten teeth by using focused light energy to activate and speed up a bleaching gel applied to the teeth, breaking down stains faster than gel alone. Gum and soft tissues treatments. Gum diseases It kills the bacteria that survive near tooth roots, removes infected tissues and reduces the burning gum sensation. Gum reshaping and crown lengthening It focuses on reshaping uneven gums, excess gums and uncovering more of a tooth's natural surface above the gumline so a dentist can securely place a crown, filling, bridge, or veneer. Tongue tie Laser dentistry treats tongue tie by using focused light energy to remove the tight band of tissue that is found under the tongue, allowing it to move freely. Why dentists use lasers Because dental lasers clean or treat only the sick parts of your mouth while keeping the healthy parts safe. The beam of light doesn't accidentally scratch or damage the good teeth or any tissue around the gums. It causes less pain and anxiety Instead of using scary, noisy, or painful tools, doctors choose fewer methods to fix dental problems. These are benefits for patients. Less pain-these newest tools do not vibrate or put heavy pressure on your teeth and gums, unlike the old tools. No need for needles because the tools are so gentle; usually, with these patients, doctors will not give you shots to numb your mouth, and you are also free from loud noises coming from the drills. Less anxiety because there is no pain, scary noises, or needles, which encourages patients to come for appointments without fear or stress about needles. It requires light numbing because there is no need for strong medications to make you feel sleepy. Why Dentistry Lasers Matter for Patients More natural teeth preserved. Keeping more of your healthy tooth structure makes the remaining tooth stronger over time. Less pain and bleeding. Minimizing trauma to healthy gums leads to less swelling, reduced bleeding, and often removes the need for stitches or numbing shots. Faster healing. Because surrounding tissues stay intact, your mouth typically recovers much quicker after the appointment. Step-by-step laser dentistry guide 01 Examination & X-rays The first thing -your dentist will examine your teeth and gums and take some X-rays to plan a laser that provides successful results. 02 Treatment Plan They craft a treatment plan based on the X-ray results and the patient's gum type, which helps them choose the right tools for the procedure. 03 Pre-Laser Cleaning For gum or tooth decay procedures, your dentists will clean the areas with scaling tools and hand instruments to clear away soft bacterial residues before using a laser for gum or decay treatments. 04 Eye Protection Before turning on the laser, you, the dentist, and any assistants in the room put on special safety glasses. Dental lasers use a powerful beam of light that can harm your eyes, even if it just bounces off a shiny dental mirror. 05 Laser Treatment In gum disease, bacteria are trapped in spaces between your teeth and gums; the laser removes the infected tissues and kills bacteria so the gums can heal back against the tooth. 06 Finishing & Home Care After the laser step, the dentist finishes the tooth and checks how your teeth meet.Then they give you care steps for healing at home. These are steps you have to follow after laser dentistry. For home treatments: Do not put a lot of pressure when brushing your teeth to avoid damaging the gums and teeth, which can disturb the healing process. Follow-up visits: You have to go for regular checkups so your dentists can spot hidden dental problems and adjust medications to ensure the fastest healing process. Why Patients Make Forever Smiles Their First Choice We aim to make our patients happy with successful results and ensure their overall oral health is on point. All the dental treatments you find at our clinic include teeth whitening, surgical procedures with laser, Invisalign aligners and dental braces. Our dental procedures are performed under one roof; no need to look for another hospital for scans and treatments. Our main goal is to ensure every patient who uses our dental services gets long-term oral health. We provide dedicated customer support and are always ready to help you via text.We prioritize communication to ensure our patients feel free to ask whatever they want and to avoid confusion. Above all, we have well-experienced dentists and a healthcare team who provide treatments with maximum care. FAQ's 1. Does the beam of light have effects on the patients during the treatment? Yes, a beam of light can affect a patient during treatment. How it affects them depends on the type of light, its strength, and what the doctor is trying to treat. 2. Is there any dress code for patients when they have to undergo laser dentistry treatment? There is no strict dress code for patients undergoing laser dentistry; clinics recommend comfortable, loose-fitting clothing and avoiding items that can affect equipment or laser safety. 3. What are the disadvantages of laser dentistry? Not all laser procedures can handle large holes, severe tooth decay, or difficult restorations like preparing teeth for crowns. 4. Is it possible for gums to grow back after laser treatment? Normally, trimmed excess does not grow back, but if there is poor oral hygiene, there is a higher chance for it to come back. 5. Which type of people can benefit from laser dentistry? People with gum disease, dental anxiety, anyone looking for a quick recovery and individuals who want gum reshaping or soft tissue treatments. 6. What do people benefit from laser dentistry? They benefit from laser dentistry through less pain, low levels of bleeding, a fast recovery time frame and less trauma to the surrounding areas.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment Precision Soft-Tissue Laser Dentistry This is a dental procedure that uses a beam of light to treat teeth and gums, and it helps to ease pain and reduce bleeding. Book An Appointment An overview of Laser dentistry It treats tooth decay, gum diseases, tooth sensitivity, tongue ties and cosmetic gum issues using focused light energy. Book an Appointment Call Now Tooth treatments Cavities and decay Removes the decayed part, kills bacteria and prepares teeth for filling. Teeth sensitivity Laser dentistry uses light to block pain signals from reaching the inner nerve of the tooth. Treatment often takes just a few minutes per tooth and usually does not require needles or anesthesia for simple sensitivity. Teeth whitening Laser dentistry helps whiten teeth by using focused light energy to activate and speed up a bleaching gel applied to the teeth, breaking down stains faster than gel alone. Gum and soft tissues treatments. Gum diseases It kills the bacteria that survive near tooth roots, removes infected tissues and reduces the burning gum sensation. Gum reshaping and crown lengthening It focuses on reshaping uneven gums, excess gums and uncovering more of a tooth's natural surface above the gumline so a dentist can securely place a crown, filling, bridge, or veneer. Tongue tie Laser dentistry treats tongue tie by using focused light energy to remove the tight band of tissue that is found under the tongue, allowing it to move freely. Why dentists use lasers Because dental lasers clean or treat only the sick parts of your mouth while keeping the healthy parts safe. The beam of light doesn't accidentally scratch or damage the good teeth or any tissue around the gums. It causes less pain and anxiety Instead of using scary, noisy, or painful tools, doctors choose fewer methods to fix dental problems. These are benefits for patients. Less pain-these newest tools do not vibrate or put heavy pressure on your teeth and gums, unlike the old tools. No need for needles because the tools are so gentle; usually, with these patients, doctors will not give you shots to numb your mouth, and you are also free from loud noises coming from the drills. Less anxiety because there is no pain, scary noises, or needles, which encourages patients to come for appointments without fear or stress about needles. It requires light numbing because there is no need for strong medications to make you feel sleepy. Why Dentistry Lasers Matter for Patients More natural teeth preserved. Keeping more of your healthy tooth structure makes the remaining tooth stronger over time. Less pain and bleeding. Minimizing trauma to healthy gums leads to less swelling, reduced bleeding, and often removes the need for stitches or numbing shots. Faster healing. Because surrounding tissues stay intact, your mouth typically recovers much quicker after the appointment. Step-by-step laser dentistry guide 01 Examination & X-rays The first thing -your dentist will examine your teeth and gums and take some X-rays to plan a laser that provides successful results. 02 Treatment Plan They craft a treatment plan based on the X-ray results and the patient's gum type, which helps them choose the right tools for the procedure. 03 Pre-Laser Cleaning For gum or tooth decay procedures, your dentists will clean the areas with scaling tools and hand instruments to clear away soft bacterial residues before using a laser for gum or decay treatments. 04 Eye Protection Before turning on the laser, you, the dentist, and any assistants in the room put on special safety glasses. Dental lasers use a powerful beam of light that can harm your eyes, even if it just bounces off a shiny dental mirror. 05 Laser Treatment In gum disease, bacteria are trapped in spaces between your teeth and gums; the laser removes the infected tissues and kills bacteria so the gums can heal back against the tooth. 06 Finishing & Home Care After the laser step, the dentist finishes the tooth and checks how your teeth meet.Then they give you care steps for healing at home. These are steps you have to follow after laser dentistry. For home treatments: Do not put a lot of pressure when brushing your teeth to avoid damaging the gums and teeth, which can disturb the healing process. Follow-up visits: You have to go for regular checkups so your dentists can spot hidden dental problems and adjust medications to ensure the fastest healing process. Why Patients Make Forever Smiles Their First Choice We aim to make our patients happy with successful results and ensure their overall oral health is on point. All the dental treatments you find at our clinic include teeth whitening, surgical procedures with laser, Invisalign aligners and dental braces. Our dental procedures are performed under one roof; no need to look for another hospital for scans and treatments. Our main goal is to ensure every patient who uses our dental services gets long-term oral health. We provide dedicated customer support and are always ready to help you via text.We prioritize communication to ensure our patients feel free to ask whatever they want and to avoid confusion. Above all, we have well-experienced dentists and a healthcare team who provide treatments with maximum care. FAQ's 1. Does the beam of light have effects on the patients during the treatment? Yes, a beam of light can affect a patient during treatment. How it affects them depends on the type of light, its strength, and what the doctor is trying to treat. 2. Is there any dress code for patients when they have to undergo laser dentistry treatment? There is no strict dress code for patients undergoing laser dentistry; clinics recommend comfortable, loose-fitting clothing and avoiding items that can affect equipment or laser safety. 3. What are the disadvantages of laser dentistry? Not all laser procedures can handle large holes, severe tooth decay, or difficult restorations like preparing teeth for crowns. 4. Is it possible for gums to grow back after laser treatment? Normally, trimmed excess does not grow back, but if there is poor oral hygiene, there is a higher chance for it to come back. 5. Which type of people can benefit from laser dentistry? People with gum disease, dental anxiety, anyone looking for a quick recovery and individuals who want gum reshaping or soft tissue treatments. 6. What do people benefit from laser dentistry? They benefit from laser dentistry through less pain, low levels of bleeding, a fast recovery time frame and less trauma to the surrounding areas. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "sd-intro-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "An overview of Laser dentistry"
+          }
+        ],
+        "paragraphs": [
+          "It treats tooth decay, gum diseases, tooth sensitivity, tongue ties and cosmetic gum issues using focused light energy."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/services/service3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/services/service3.png",
+            "alt": "Laser Dentistry"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Book an Appointment"
+          },
+          {
+            "href": "tel:+919888855333",
+            "text": "Call Now"
+          }
+        ],
+        "text": "An overview of Laser dentistry It treats tooth decay, gum diseases, tooth sensitivity, tongue ties and cosmetic gum issues using focused light energy. Book an Appointment Call Now",
+        "html": "<section class=\"sd-intro-section\">\n      <div class=\"container\">\n        <div class=\"sd-intro-grid\">\n          <div class=\"sd-intro-media\">\n            <img src=\"/assets/images/services/service3.png\" alt=\"Laser Dentistry\" class=\"sd-intro-img\">\n          </div>\n\n          <div class=\"sd-intro-content\">\n            <h2 class=\"heading\" style=\"text-align: left; margin-bottom: 18px; font-size: clamp(28px, 3vw, 38px);\">\n              An overview of Laser dentistry\n            </h2>\n            <p>\n              It treats tooth decay, gum diseases, tooth sensitivity, tongue ties and cosmetic gum issues using focused\n              light energy.\n            </p>\n\n            <div class=\"sd-cta-row\">\n              <a href=\"/contact-us\" class=\"btn btn-primary\">Book an Appointment</a>\n              <a href=\"tel:+919888855333\" class=\"sd-btn-secondary\">\n                <i class=\"fas fa-phone\"></i> Call Now\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "Tooth treatments"
+          },
+          {
+            "tag": "h3",
+            "text": "Gum and soft tissues treatments."
+          }
+        ],
+        "paragraphs": [
+          "Cavities and decay",
+          "Removes the decayed part, kills bacteria and prepares teeth for filling.",
+          "Teeth sensitivity",
+          "Laser dentistry uses light to block pain signals from reaching the inner nerve of the tooth. Treatment often takes just a few minutes per tooth and usually does not require needles or anesthesia for simple sensitivity.",
+          "Teeth whitening",
+          "Laser dentistry helps whiten teeth by using focused light energy to activate and speed up a bleaching gel applied to the teeth, breaking down stains faster than gel alone.",
+          "Gum diseases",
+          "It kills the bacteria that survive near tooth roots, removes infected tissues and reduces the burning gum sensation.",
+          "Gum reshaping and crown lengthening",
+          "It focuses on reshaping uneven gums, excess gums and uncovering more of a tooth's natural surface above the gumline so a dentist can securely place a crown, filling, bridge, or veneer.",
+          "Tongue tie",
+          "Laser dentistry treats tongue tie by using focused light energy to remove the tight band of tissue that is found under the tongue, allowing it to move freely."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Tooth treatments Cavities and decay Removes the decayed part, kills bacteria and prepares teeth for filling. Teeth sensitivity Laser dentistry uses light to block pain signals from reaching the inner nerve of the tooth. Treatment often takes just a few minutes per tooth and usually does not require needles or anesthesia for simple sensitivity. Teeth whitening Laser dentistry helps whiten teeth by using focused light energy to activate and speed up a bleaching gel applied to the teeth, breaking down stains faster than gel alone. Gum and soft tissues treatments. Gum diseases It kills the bacteria that survive near tooth roots, removes infected tissues and reduces the burning gum sensation. Gum reshaping and crown lengthening It focuses on reshaping uneven gums, excess gums and uncovering more of a tooth's natural surface above the gumline so a dentist can securely place a crown, filling, bridge, or veneer. Tongue tie Laser dentistry treats tongue tie by using focused light energy to remove the tight band of tissue that is found under the tongue, allowing it to move freely.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h3 class=\"heading\">Tooth treatments</h3>\n        </div>\n\n        <div class=\"sd-cards-3\">\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-tooth\"></i>\n            </div>\n            <p class=\"sd-card-title\">Cavities and decay</p>\n            <p class=\"sd-card-text\">\n              Removes the decayed part, kills bacteria and prepares teeth for filling.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-bolt\"></i>\n            </div>\n            <p class=\"sd-card-title\">Teeth sensitivity</p>\n            <p class=\"sd-card-text\">\n              Laser dentistry uses light to block pain signals from reaching the inner nerve of the tooth. Treatment\n              often takes just a few minutes per tooth and usually does not require needles or anesthesia for simple\n              sensitivity.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <p class=\"sd-card-title\">Teeth whitening</p>\n            <p class=\"sd-card-text\">\n              Laser dentistry helps whiten teeth by using focused light energy to activate and speed up a bleaching gel\n              applied to the teeth, breaking down stains faster than gel alone.\n            </p>\n          </article>\n        </div>\n\n        <div class=\"sd-section-head\" style=\"margin-top: 64px;\">\n          <h3 class=\"heading\">Gum and soft tissues treatments.</h3>\n        </div>\n\n        <div class=\"sd-cards-3\">\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-shield-virus\"></i>\n            </div>\n            <p class=\"sd-card-title\">Gum diseases</p>\n            <p class=\"sd-card-text\">\n              It kills the bacteria that survive near tooth roots, removes infected tissues and reduces the burning gum\n              sensation.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-wand-magic-sparkles\"></i>\n            </div>\n            <p class=\"sd-card-title\">Gum reshaping and crown lengthening</p>\n            <p class=\"sd-card-text\">\n              It focuses on reshaping uneven gums, excess gums and uncovering more of a tooth's natural surface above\n              the gumline so a dentist can securely place a crown, filling, bridge, or veneer.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-comment-medical\"></i>\n            </div>\n            <p class=\"sd-card-title\">Tongue tie</p>\n            <p class=\"sd-card-text\">\n              Laser dentistry treats tongue tie by using focused light energy to remove the tight band of tissue that\n              is found under the tongue, allowing it to move freely.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": null,
+        "className": "about-results-section",
+        "headings": [
+          {
+            "tag": "h4",
+            "text": "Why dentists use lasers"
+          },
+          {
+            "tag": "h5",
+            "text": "These are benefits for patients."
+          }
+        ],
+        "paragraphs": [
+          "Because dental lasers clean or treat only the sick parts of your mouth while keeping the healthy parts safe. The beam of light doesn't accidentally scratch or damage the good teeth or any tissue around the gums."
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "Less pain-these newest tools do not vibrate or put heavy pressure on your teeth and gums, unlike the old tools.",
+              "No need for needles because the tools are so gentle; usually, with these patients, doctors will not give you shots to numb your mouth, and you are also free from loud noises coming from the drills.",
+              "Less anxiety because there is no pain, scary noises, or needles, which encourages patients to come for appointments without fear or stress about needles.",
+              "It requires light numbing because there is no need for strong medications to make you feel sleepy."
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "Why dentists use lasers Because dental lasers clean or treat only the sick parts of your mouth while keeping the healthy parts safe. The beam of light doesn't accidentally scratch or damage the good teeth or any tissue around the gums. It causes less pain and anxiety Instead of using scary, noisy, or painful tools, doctors choose fewer methods to fix dental problems. These are benefits for patients. Less pain-these newest tools do not vibrate or put heavy pressure on your teeth and gums, unlike the old tools. No need for needles because the tools are so gentle; usually, with these patients, doctors will not give you shots to numb your mouth, and you are also free from loud noises coming from the drills. Less anxiety because there is no pain, scary noises, or needles, which encourages patients to come for appointments without fear or stress about needles. It requires light numbing because there is no need for strong medications to make you feel sleepy.",
+        "html": "<section class=\"about-results-section\" style=\"background: #fff;\">\n      <div class=\"container about-results-wrap\">\n        <div class=\"about-results-grid\">\n          <div class=\"about-results-col\">\n            <h4 class=\"heading\" style=\"text-align: left; margin-bottom: 18px;\">Why dentists use lasers</h4>\n            <p class=\"about-results-text\">\n              Because dental lasers clean or treat only the sick parts of your mouth while keeping the healthy parts\n              safe. The beam of light doesn't accidentally scratch or damage the good teeth or any tissue around the\n              gums.\n            </p>\n            <div class=\"sd-intro-note\" style=\"margin-top: 22px;\">\n              <strong style=\"display: block; margin-bottom: 6px; font-size: 17px;\">It causes less pain and anxiety</strong>\n              Instead of using scary, noisy, or painful tools, doctors choose fewer methods to fix dental problems.\n            </div>\n          </div>\n\n          <div class=\"about-results-col\">\n            <div class=\"sd-highlight-box\">\n              <h5 class=\"sd-highlight-box-title\">These are benefits for patients.</h5>\n              <ul class=\"sd-highlight-list\">\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>Less pain-these newest tools do not vibrate or put heavy pressure on your teeth and gums, unlike the old tools.</span>\n                </li>\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>No need for needles because the tools are so gentle; usually, with these patients, doctors will not give you shots to numb your mouth, and you are also free from loud noises coming from the drills.</span>\n                </li>\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>Less anxiety because there is no pain, scary noises, or needles, which encourages patients to come for appointments without fear or stress about needles.</span>\n                </li>\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>It requires light numbing because there is no need for strong medications to make you feel sleepy.</span>\n                </li>\n              </ul>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why Dentistry Lasers Matter for Patients"
+          }
+        ],
+        "paragraphs": [
+          "More natural teeth preserved.",
+          "Keeping more of your healthy tooth structure makes the remaining tooth stronger over time.",
+          "Less pain and bleeding.",
+          "Minimizing trauma to healthy gums leads to less swelling, reduced bleeding, and often removes the need for stitches or numbing shots.",
+          "Faster healing.",
+          "Because surrounding tissues stay intact, your mouth typically recovers much quicker after the appointment."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Why Dentistry Lasers Matter for Patients More natural teeth preserved. Keeping more of your healthy tooth structure makes the remaining tooth stronger over time. Less pain and bleeding. Minimizing trauma to healthy gums leads to less swelling, reduced bleeding, and often removes the need for stitches or numbing shots. Faster healing. Because surrounding tissues stay intact, your mouth typically recovers much quicker after the appointment.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h2 class=\"heading white\">Why Dentistry Lasers Matter for Patients</h2>\n        </div>\n\n        <div class=\"sd-cards-3\" style=\"margin-top: 38px;\">\n          <article class=\"sd-dark-card\">\n            <div class=\"sd-dark-card-badge\">\n              <i class=\"fas fa-tooth\"></i>\n            </div>\n            <p class=\"sd-card-title\" style=\"color: #fff;\">More natural teeth preserved.</p>\n            <p>\n              Keeping more of your healthy tooth structure makes the remaining tooth stronger over time.\n            </p>\n          </article>\n\n          <article class=\"sd-dark-card\">\n            <div class=\"sd-dark-card-badge\">\n              <i class=\"fas fa-heart-pulse\"></i>\n            </div>\n            <p class=\"sd-card-title\" style=\"color: #fff;\">Less pain and bleeding.</p>\n            <p>\n              Minimizing trauma to healthy gums leads to less swelling, reduced bleeding, and often removes the need for\n              stitches or numbing shots.\n            </p>\n          </article>\n\n          <article class=\"sd-dark-card\">\n            <div class=\"sd-dark-card-badge\">\n              <i class=\"fas fa-bolt-lightning\"></i>\n            </div>\n            <p class=\"sd-card-title\" style=\"color: #fff;\">Faster healing.</p>\n            <p>\n              Because surrounding tissues stay intact, your mouth typically recovers much quicker after the appointment.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Step-by-step laser dentistry guide"
+          }
+        ],
+        "paragraphs": [
+          "Examination & X-rays",
+          "The first thing -your dentist will examine your teeth and gums and take some X-rays to plan a laser that provides successful results.",
+          "Treatment Plan",
+          "They craft a treatment plan based on the X-ray results and the patient's gum type, which helps them choose the right tools for the procedure.",
+          "Pre-Laser Cleaning",
+          "For gum or tooth decay procedures, your dentists will clean the areas with scaling tools and hand instruments to clear away soft bacterial residues before using a laser for gum or decay treatments.",
+          "Eye Protection",
+          "Before turning on the laser, you, the dentist, and any assistants in the room put on special safety glasses. Dental lasers use a powerful beam of light that can harm your eyes, even if it just bounces off a shiny dental mirror.",
+          "Laser Treatment",
+          "In gum disease, bacteria are trapped in spaces between your teeth and gums; the laser removes the infected tissues and kills bacteria so the gums can heal back against the tooth.",
+          "Finishing & Home Care",
+          "After the laser step, the dentist finishes the tooth and checks how your teeth meet.Then they give you care steps for healing at home.",
+          "These are steps you have to follow after laser dentistry."
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "For home treatments: Do not put a lot of pressure when brushing your teeth to avoid damaging the gums and teeth, which can disturb the healing process.",
+              "Follow-up visits: You have to go for regular checkups so your dentists can spot hidden dental problems and adjust medications to ensure the fastest healing process."
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "Step-by-step laser dentistry guide 01 Examination & X-rays The first thing -your dentist will examine your teeth and gums and take some X-rays to plan a laser that provides successful results. 02 Treatment Plan They craft a treatment plan based on the X-ray results and the patient's gum type, which helps them choose the right tools for the procedure. 03 Pre-Laser Cleaning For gum or tooth decay procedures, your dentists will clean the areas with scaling tools and hand instruments to clear away soft bacterial residues before using a laser for gum or decay treatments. 04 Eye Protection Before turning on the laser, you, the dentist, and any assistants in the room put on special safety glasses. Dental lasers use a powerful beam of light that can harm your eyes, even if it just bounces off a shiny dental mirror. 05 Laser Treatment In gum disease, bacteria are trapped in spaces between your teeth and gums; the laser removes the infected tissues and kills bacteria so the gums can heal back against the tooth. 06 Finishing & Home Care After the laser step, the dentist finishes the tooth and checks how your teeth meet.Then they give you care steps for healing at home. These are steps you have to follow after laser dentistry. For home treatments: Do not put a lot of pressure when brushing your teeth to avoid damaging the gums and teeth, which can disturb the healing process. Follow-up visits: You have to go for regular checkups so your dentists can spot hidden dental problems and adjust medications to ensure the fastest healing process.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h2 class=\"heading\">Step-by-step laser dentistry guide</h2>\n        </div>\n\n        <div class=\"sd-steps-grid\">\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">01</span>\n              <p class=\"sd-step-title\">Examination &amp; X-rays</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              The first thing -your dentist will examine your teeth and gums and take some X-rays to plan a laser that\n              provides successful results.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">02</span>\n              <p class=\"sd-step-title\">Treatment Plan</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              They craft a treatment plan based on the X-ray results and the patient's gum type, which helps them choose\n              the right tools for the procedure.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">03</span>\n              <p class=\"sd-step-title\">Pre-Laser Cleaning</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              For gum or tooth decay procedures, your dentists will clean the areas with scaling tools and hand\n              instruments to clear away soft bacterial residues before using a laser for gum or decay treatments.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">04</span>\n              <p class=\"sd-step-title\">Eye Protection</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Before turning on the laser, you, the dentist, and any assistants in the room put on special safety\n              glasses. Dental lasers use a powerful beam of light that can harm your eyes, even if it just bounces off\n              a shiny dental mirror.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">05</span>\n              <p class=\"sd-step-title\">Laser Treatment</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              In gum disease, bacteria are trapped in spaces between your teeth and gums; the laser removes the infected\n              tissues and kills bacteria so the gums can heal back against the tooth.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">06</span>\n              <p class=\"sd-step-title\">Finishing &amp; Home Care</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              After the laser step, the dentist finishes the tooth and checks how your teeth meet.Then they give you\n              care steps for healing at home.\n            </p>\n          </article>\n        </div>\n\n        <div class=\"sd-step-card\" style=\"margin-top: 28px;\">\n          <div class=\"sd-step-head\">\n            <span class=\"sd-step-num\"><i class=\"fas fa-kit-medical\"></i></span>\n            <p class=\"sd-step-title\">These are steps you have to follow after laser dentistry.</p>\n          </div>\n          <ul class=\"sd-step-list\">\n            <li>\n              <i class=\"fas fa-check\"></i>\n              <span><strong>For home treatments:</strong> Do not put a lot of pressure when brushing your teeth to avoid damaging the gums and teeth, which can disturb the healing process.</span>\n            </li>\n            <li>\n              <i class=\"fas fa-check\"></i>\n              <span><strong>Follow-up visits:</strong> You have to go for regular checkups so your dentists can spot hidden dental problems and adjust medications to ensure the fastest healing process.</span>\n            </li>\n          </ul>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why Patients Make Forever Smiles Their First Choice"
+          }
+        ],
+        "paragraphs": [
+          "We aim to make our patients happy with successful results and ensure their overall oral health is on point.",
+          "All the dental treatments you find at our clinic include teeth whitening, surgical procedures with laser, Invisalign aligners and dental braces.",
+          "Our dental procedures are performed under one roof; no need to look for another hospital for scans and treatments.",
+          "Our main goal is to ensure every patient who uses our dental services gets long-term oral health.",
+          "We provide dedicated customer support and are always ready to help you via text.We prioritize communication to ensure our patients feel free to ask whatever they want and to avoid confusion.",
+          "Above all, we have well-experienced dentists and a healthcare team who provide treatments with maximum care."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Why Patients Make Forever Smiles Their First Choice We aim to make our patients happy with successful results and ensure their overall oral health is on point. All the dental treatments you find at our clinic include teeth whitening, surgical procedures with laser, Invisalign aligners and dental braces. Our dental procedures are performed under one roof; no need to look for another hospital for scans and treatments. Our main goal is to ensure every patient who uses our dental services gets long-term oral health. We provide dedicated customer support and are always ready to help you via text.We prioritize communication to ensure our patients feel free to ask whatever they want and to avoid confusion. Above all, we have well-experienced dentists and a healthcare team who provide treatments with maximum care.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h2 class=\"heading white\">Why Patients Make Forever Smiles Their First Choice</h2>\n        </div>\n\n        <div class=\"sd-why-grid sd-why-grid--3\">\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-face-smile\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              We aim to make our patients happy with successful results and ensure their overall oral health is on\n              point.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-teeth-open\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              All the dental treatments you find at our clinic include teeth whitening, surgical procedures with laser,\n              Invisalign aligners and dental braces.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-hospital\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              Our dental procedures are performed under one roof; no need to look for another hospital for scans and\n              treatments.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-shield-heart\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              Our main goal is to ensure every patient who uses our dental services gets long-term oral health.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-headset\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              We provide dedicated customer support and are always ready to help you via text.We prioritize\n              communication to ensure our patients feel free to ask whatever they want and to avoid confusion.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-user-doctor\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              Above all, we have well-experienced dentists and a healthcare team who provide treatments with maximum\n              care.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section about",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "FAQ's"
+          }
+        ],
+        "paragraphs": [
+          "Yes, a beam of light can affect a patient during treatment. How it affects them depends on the type of light, its strength, and what the doctor is trying to treat.",
+          "There is no strict dress code for patients undergoing laser dentistry; clinics recommend comfortable, loose-fitting clothing and avoiding items that can affect equipment or laser safety.",
+          "Not all laser procedures can handle large holes, severe tooth decay, or difficult restorations like preparing teeth for crowns.",
+          "Normally, trimmed excess does not grow back, but if there is poor oral hygiene, there is a higher chance for it to come back.",
+          "People with gum disease, dental anxiety, anyone looking for a quick recovery and individuals who want gum reshaping or soft tissue treatments.",
+          "They benefit from laser dentistry through less pain, low levels of bleeding, a fast recovery time frame and less trauma to the surrounding areas."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "FAQ's 1. Does the beam of light have effects on the patients during the treatment? Yes, a beam of light can affect a patient during treatment. How it affects them depends on the type of light, its strength, and what the doctor is trying to treat. 2. Is there any dress code for patients when they have to undergo laser dentistry treatment? There is no strict dress code for patients undergoing laser dentistry; clinics recommend comfortable, loose-fitting clothing and avoiding items that can affect equipment or laser safety. 3. What are the disadvantages of laser dentistry? Not all laser procedures can handle large holes, severe tooth decay, or difficult restorations like preparing teeth for crowns. 4. Is it possible for gums to grow back after laser treatment? Normally, trimmed excess does not grow back, but if there is poor oral hygiene, there is a higher chance for it to come back. 5. Which type of people can benefit from laser dentistry? People with gum disease, dental anxiety, anyone looking for a quick recovery and individuals who want gum reshaping or soft tissue treatments. 6. What do people benefit from laser dentistry? They benefit from laser dentistry through less pain, low levels of bleeding, a fast recovery time frame and less trauma to the surrounding areas.",
+        "html": "<section class=\"faq-section about\" id=\"faq\">\n      <div class=\"container\">\n        <div class=\"faq-header\" style=\"text-align: center; margin-bottom: 36px;\">\n          <h2 class=\"heading\" style=\"margin-bottom: 12px;\">FAQ's</h2>\n        </div>\n\n        <div class=\"faq-accordion\">\n          <div class=\"faq-item faq-item-active\">\n            <button class=\"faq-question\" aria-expanded=\"true\">\n              <span>1. Does the beam of light have effects on the patients during the treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Yes, a beam of light can affect a patient during treatment. How it affects them depends on the type of\n                light, its strength, and what the doctor is trying to treat.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>2. Is there any dress code for patients when they have to undergo laser dentistry treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                There is no strict dress code for patients undergoing laser dentistry; clinics recommend comfortable,\n                loose-fitting clothing and avoiding items that can affect equipment or laser safety.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>3. What are the disadvantages of laser dentistry?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Not all laser procedures can handle large holes, severe tooth decay, or difficult restorations like\n                preparing teeth for crowns.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>4. Is it possible for gums to grow back after laser treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Normally, trimmed excess does not grow back, but if there is poor oral hygiene, there is a higher\n                chance for it to come back.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>5. Which type of people can benefit from laser dentistry?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                People with gum disease, dental anxiety, anyone looking for a quick recovery and individuals who want\n                gum reshaping or soft tissue treatments.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>6. What do people benefit from laser dentistry?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                They benefit from laser dentistry through less pain, low levels of bleeding, a fast recovery time frame\n                and less trauma to the surrounding areas.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book an Appointment"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "Call Now"
+        },
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/banners/laser-dentistry.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/banners/laser-dentistry.jpg",
+          "srcset": [],
+          "alt": "Laser Dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "service-hero-img",
+          "loading": "eager",
+          "localPath": "public/assets/images/banners/laser-dentistry.jpg",
+          "publicUrl": "/assets/images/banners/laser-dentistry.jpg"
+        },
+        {
+          "src": "/assets/images/services/service3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/services/service3.png",
+          "srcset": [],
+          "alt": "Laser Dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sd-intro-img",
+          "loading": null,
+          "localPath": "public/assets/images/services/service3.png",
+          "publicUrl": "/assets/images/services/service3.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 0
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ]
+  }
+}

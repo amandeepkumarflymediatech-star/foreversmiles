@@ -1,0 +1,705 @@
+{
+  "url": "https://foreversmiles.in/root-canal-treatment",
+  "finalUrl": "https://foreversmiles.in/root-canal-treatment",
+  "route": "/root-canal-treatment",
+  "slug": "root-canal-treatment",
+  "status": 200,
+  "inSitemap": false,
+  "rawHtmlPath": "raw-html/root-canal-treatment.html",
+  "seo": {
+    "lang": "en",
+    "title": "Painless Single-Sitting Root Canal Treatment | Forever Smiles Ludhiana",
+    "description": "Single-sitting painless root canal therapy under high-powered surgical microscopes by Gold Medalist Endodontist Dr. Shifali Goel.",
+    "keywords": null,
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/root-canal-treatment",
+    "openGraph": {
+      "og:title": "Painless Single-Sitting Root Canal Treatment | Forever Smiles Ludhiana",
+      "og:description": "Single-sitting painless root canal therapy under high-powered surgical microscopes by Gold Medalist Endodontist Dr. Shifali Goel."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Single-sitting painless root canal therapy under high-powered surgical microscopes by Gold Medalist Endodontist Dr. Shifali Goel."
+      },
+      {
+        "property": "og:title",
+        "content": "Painless Single-Sitting Root Canal Treatment | Forever Smiles Ludhiana"
+      },
+      {
+        "property": "og:description",
+        "content": "Single-sitting painless root canal therapy under high-powered surgical microscopes by Gold Medalist Endodontist Dr. Shifali Goel."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/about.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/services.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/service-detail.css?v=2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/root-canal-treatment"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "In simple words, what is root canal treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A root canal treatment is a dental procedure used to treat damaged or infected pulp inside the tooth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How did I come to know that I need root canal treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The common signs that you need a root canal include severe or persistent toothache, sensitivity to cold or hot temperatures, tooth cracking, discoloration and a deep cavity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the root canal treatment painful?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During the root canal, the area gets numb before the procedure, and the procedure itself is comfortable, similar to getting a filling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long is the root canal treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The root canal treatment is done in 2 to 3 appointments, and each appointment takes 60 to 90 minutes."
+            }
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "Single-Sitting Microscopic Root Canal (RCT)",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "Single-Sitting Microscopic Root Canal (RCT)"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Overview of root canal treatment"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why do you need this treatment"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "In which situations is root canal treatment required"
+      },
+      {
+        "level": 4,
+        "tag": "h4",
+        "text": "How RCT is helpful to patients"
+      },
+      {
+        "level": 5,
+        "tag": "h5",
+        "text": "Benefits offered by root canal treatment"
+      },
+      {
+        "level": 6,
+        "tag": "h6",
+        "text": "How a root canal procedure is done: step by step"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why choose Forever Smile Clinic"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "FAQS"
+      }
+    ],
+    "wordCount": 1092,
+    "mainText": "Single-Sitting Microscopic Root Canal (RCT) A root canal helps to treat badly infected or damaged teeth. The dentist removes the diseased pulp and places a crown on the tooth. Book An Appointment Overview of root canal treatment Root canal treatment is a treatment to save and repair badly infected or damaged teeth rather than removing them. The term root canal comes from cleaning the canal inside the tooth's root. A few years ago, root canal treatment was painful. But advancements in dental treatment and numbing medicines such as local anaesthesia now give patients no or minimal pain during root canal treatment. But it’s more painful to live with the damaged tooth. Other options are also available, such as removing the damaged teeth or replacing the damaged teeth, but all these processes are more painful than the root canal, so patients may consider the other options. Request consultation Contact us Why do you need this treatment Teeth have a soft core, and that soft core is known as dental pulp. The pulp extends from the crown to the tooth root in the jawbone. The soft core contains blood vessels, nerves and connective tissue. When a tooth is cracked or has a cavity, bacteria may enter the pulp. Injury to the tooth may also cause pulp damage. If not treated, decaying material and cavities can cause the formation of pus or serious infection. Symptoms are swelling around the face, tooth pain, a hole in the tooth, gum swelling and sensitivity to cold and hot drinks or foods. In which situations is root canal treatment required Many patients are unsure when they need root canal treatment, but the signs are easy to notice when you pay attention. The tooth needs this treatment when the pulp becomes inflamed and infected. The following are the common reasons: Cavity that spreads to the pulp Chipped or cracked tooth Past injury that affects the nerves Repeated dental treatment on the same tooth How RCT is helpful to patients There are various clinical reasons to get root canal treatment, but there are also reasons why saving the natural teeth is a wise choice. Here are the key points on how this treatment is helpful to patients: Virtually pain-free Root canal treatment is virtually pain-free and leaves you with minimal discomfort during recovery compared to a natural tooth extraction. Thanks to effective anesthesia and modern techniques, patients who experience a root canal are six times more likely to describe it as painless than patients who have teeth extracted. Efficient and cost-effective Tooth extraction is a longer process than the root canal due to follow-up appointments required for dentures and implants. Many insurance plans cover dental treatment. Visually appealing results Crowns do not function like natural teeth; they look great, too. Improve your laugh and smile out loud again with root canal treatment. With a consultation, the dental expert gets to know about the complete RCT procedure and takes the first step towards a pain-free, healthy mouth by visiting our Forever Smile Clinic. Benefits offered by root canal treatment Pain relief The main benefit of the root canal is that it can ease the pain caused by damaged or infected pulp. Once the infected pulp is removed with root canal treatment, the tooth is no longer able to transmit pain signals to the brain. Reduce the spread of infection By removing the inflamed pulp, root canal treatment helps to reduce the spread of infection to other parts of the body or mouth. The removal of pulp helps to preserve the structure of the mouth, which helps to improve overall health. Regain the normal function Once the inflammation and pain associated with infected teeth are treated, you are able to speak and chew properly without any pain or discomfort. How a root canal procedure is done: step by step 01 Prepare the infected area The dentist starts this process by numbing the infected area and injecting it to make it fully numb. A dental dam is placed in the mouth to separate the tooth from the rest of the mouth to start the treatment. 02 Accessing and cleaning the roots Dentists will drill through the infected tooth to reach the root canals. With drilling, the dentist can reach the pulp chamber. For cleaning the tooth, special equipment is used; by cleaning the pulp and canal, your tooth is disinfected. Then the antibacterial solution is applied to sanitize the canals. 03 Shaping the canals The dentist shapes the canals with complete accuracy, and after shaping the canals, he cleans them again. The delicate and tiny tools are used to clean and shape the canals. 04 Filling the canals Now it’s time to fill the cleaned canal. For a tight seal, the heat will heat and compress the rubber-like material against the canal wall. This tight seal will prevent bacteria from entering. Sticky material is applied to secure the seal as best as possible. 05 Fill the hole At the start of the procedure, the dentist drilled the hole to access the canal; now it's time to fill that hole to keep bacteria and germs away. 06 Place the crown The teeth that go through damage need a crown, and that crown equips your teeth with strength so that you are able to chew and eat properly. A crown is designed with accuracy so that it fits perfectly with the existing teeth. Why choose Forever Smile Clinic Forever Smile Clinics provide you with a relaxing dental experience. Enjoy comfort with some small extras that are available at our clinic. Patients will feel pampered throughout the entire dental experience. We appreciate the financial and emotional investment that is required to go further with comprehensive dentistry. During the consultation, our team will review the treatment plan with you and provide a complete description of the proposed treatment. FAQS In simple words, what is root canal treatment? A root canal treatment is a dental procedure used to treat damaged or infected pulp inside the tooth. How did I come to know that I need root canal treatment? The common signs that you need a root canal include severe or persistent toothache, sensitivity to cold or hot temperatures, tooth cracking, discoloration and a deep cavity. Is the root canal treatment painful? During the root canal, the area gets numb before the procedure, and the procedure itself is comfortable, similar to getting a filling. How long is the root canal treatment? The root canal treatment is done in 2 to 3 appointments, and each appointment takes 60 to 90 minutes.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment Single-Sitting Microscopic Root Canal (RCT) A root canal helps to treat badly infected or damaged teeth. The dentist removes the diseased pulp and places a crown on the tooth. Book An Appointment Overview of root canal treatment Root canal treatment is a treatment to save and repair badly infected or damaged teeth rather than removing them. The term root canal comes from cleaning the canal inside the tooth's root. A few years ago, root canal treatment was painful. But advancements in dental treatment and numbing medicines such as local anaesthesia now give patients no or minimal pain during root canal treatment. But it’s more painful to live with the damaged tooth. Other options are also available, such as removing the damaged teeth or replacing the damaged teeth, but all these processes are more painful than the root canal, so patients may consider the other options. Request consultation Contact us Why do you need this treatment Teeth have a soft core, and that soft core is known as dental pulp. The pulp extends from the crown to the tooth root in the jawbone. The soft core contains blood vessels, nerves and connective tissue. When a tooth is cracked or has a cavity, bacteria may enter the pulp. Injury to the tooth may also cause pulp damage. If not treated, decaying material and cavities can cause the formation of pus or serious infection. Symptoms are swelling around the face, tooth pain, a hole in the tooth, gum swelling and sensitivity to cold and hot drinks or foods. In which situations is root canal treatment required Many patients are unsure when they need root canal treatment, but the signs are easy to notice when you pay attention. The tooth needs this treatment when the pulp becomes inflamed and infected. The following are the common reasons: Cavity that spreads to the pulp Chipped or cracked tooth Past injury that affects the nerves Repeated dental treatment on the same tooth How RCT is helpful to patients There are various clinical reasons to get root canal treatment, but there are also reasons why saving the natural teeth is a wise choice. Here are the key points on how this treatment is helpful to patients: Virtually pain-free Root canal treatment is virtually pain-free and leaves you with minimal discomfort during recovery compared to a natural tooth extraction. Thanks to effective anesthesia and modern techniques, patients who experience a root canal are six times more likely to describe it as painless than patients who have teeth extracted. Efficient and cost-effective Tooth extraction is a longer process than the root canal due to follow-up appointments required for dentures and implants. Many insurance plans cover dental treatment. Visually appealing results Crowns do not function like natural teeth; they look great, too. Improve your laugh and smile out loud again with root canal treatment. With a consultation, the dental expert gets to know about the complete RCT procedure and takes the first step towards a pain-free, healthy mouth by visiting our Forever Smile Clinic. Benefits offered by root canal treatment Pain relief The main benefit of the root canal is that it can ease the pain caused by damaged or infected pulp. Once the infected pulp is removed with root canal treatment, the tooth is no longer able to transmit pain signals to the brain. Reduce the spread of infection By removing the inflamed pulp, root canal treatment helps to reduce the spread of infection to other parts of the body or mouth. The removal of pulp helps to preserve the structure of the mouth, which helps to improve overall health. Regain the normal function Once the inflammation and pain associated with infected teeth are treated, you are able to speak and chew properly without any pain or discomfort. How a root canal procedure is done: step by step 01 Prepare the infected area The dentist starts this process by numbing the infected area and injecting it to make it fully numb. A dental dam is placed in the mouth to separate the tooth from the rest of the mouth to start the treatment. 02 Accessing and cleaning the roots Dentists will drill through the infected tooth to reach the root canals. With drilling, the dentist can reach the pulp chamber. For cleaning the tooth, special equipment is used; by cleaning the pulp and canal, your tooth is disinfected. Then the antibacterial solution is applied to sanitize the canals. 03 Shaping the canals The dentist shapes the canals with complete accuracy, and after shaping the canals, he cleans them again. The delicate and tiny tools are used to clean and shape the canals. 04 Filling the canals Now it’s time to fill the cleaned canal. For a tight seal, the heat will heat and compress the rubber-like material against the canal wall. This tight seal will prevent bacteria from entering. Sticky material is applied to secure the seal as best as possible. 05 Fill the hole At the start of the procedure, the dentist drilled the hole to access the canal; now it's time to fill that hole to keep bacteria and germs away. 06 Place the crown The teeth that go through damage need a crown, and that crown equips your teeth with strength so that you are able to chew and eat properly. A crown is designed with accuracy so that it fits perfectly with the existing teeth. Why choose Forever Smile Clinic Forever Smile Clinics provide you with a relaxing dental experience. Enjoy comfort with some small extras that are available at our clinic. Patients will feel pampered throughout the entire dental experience. We appreciate the financial and emotional investment that is required to go further with comprehensive dentistry. During the consultation, our team will review the treatment plan with you and provide a complete description of the proposed treatment. FAQS In simple words, what is root canal treatment? A root canal treatment is a dental procedure used to treat damaged or infected pulp inside the tooth. How did I come to know that I need root canal treatment? The common signs that you need a root canal include severe or persistent toothache, sensitivity to cold or hot temperatures, tooth cracking, discoloration and a deep cavity. Is the root canal treatment painful? During the root canal, the area gets numb before the procedure, and the procedure itself is comfortable, similar to getting a filling. How long is the root canal treatment? The root canal treatment is done in 2 to 3 appointments, and each appointment takes 60 to 90 minutes. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "sd-intro-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Overview of root canal treatment"
+          }
+        ],
+        "paragraphs": [
+          "Root canal treatment is a treatment to save and repair badly infected or damaged teeth rather than removing them. The term root canal comes from cleaning the canal inside the tooth's root. A few years ago, root canal treatment was painful. But advancements in dental treatment and numbing medicines such as local anaesthesia now give patients no or minimal pain during root canal treatment. But it’s more painful to live with the damaged tooth. Other options are also available, such as removing the damaged teeth or replacing the damaged teeth, but all these processes are more painful than the root canal, so patients may consider the other options."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/services/service5.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/services/service5.png",
+            "alt": "Root canal treatment"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Request consultation"
+          },
+          {
+            "href": "/contact-us",
+            "text": "Contact us"
+          }
+        ],
+        "text": "Overview of root canal treatment Root canal treatment is a treatment to save and repair badly infected or damaged teeth rather than removing them. The term root canal comes from cleaning the canal inside the tooth's root. A few years ago, root canal treatment was painful. But advancements in dental treatment and numbing medicines such as local anaesthesia now give patients no or minimal pain during root canal treatment. But it’s more painful to live with the damaged tooth. Other options are also available, such as removing the damaged teeth or replacing the damaged teeth, but all these processes are more painful than the root canal, so patients may consider the other options. Request consultation Contact us",
+        "html": "<section class=\"sd-intro-section\">\n      <div class=\"container\">\n        <div class=\"sd-intro-grid\">\n          <div class=\"sd-intro-media\">\n            <img src=\"/assets/images/services/service5.png\" alt=\"Root canal treatment\" class=\"sd-intro-img\">\n          </div>\n\n          <div class=\"sd-intro-content\">\n            <h2 class=\"heading\" style=\"text-align: left; margin-bottom: 18px; font-size: clamp(28px, 3vw, 38px);\">\n              Overview of root canal treatment\n            </h2>\n            <p>\n              Root canal treatment is a treatment to save and repair badly infected or damaged teeth rather than\n              removing them. The term root canal comes from cleaning the canal inside the tooth's root. A few years\n              ago, root canal treatment was painful. But advancements in dental treatment and numbing medicines such as\n              local anaesthesia now give patients no or minimal pain during root canal treatment. But it’s more\n              painful to live with the damaged tooth. Other options are also available, such as removing the damaged\n              teeth or replacing the damaged teeth, but all these processes are more painful than the root canal, so\n              patients may consider the other options.\n            </p>\n\n            <div class=\"sd-cta-row\">\n              <a href=\"/contact-us\" class=\"btn btn-primary\">Request consultation</a>\n              <a href=\"/contact-us\" class=\"sd-btn-secondary\">\n                <i class=\"fas fa-envelope\"></i> Contact us\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "about-results-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why do you need this treatment"
+          },
+          {
+            "tag": "h3",
+            "text": "In which situations is root canal treatment required"
+          }
+        ],
+        "paragraphs": [
+          "Teeth have a soft core, and that soft core is known as dental pulp. The pulp extends from the crown to the tooth root in the jawbone. The soft core contains blood vessels, nerves and connective tissue.",
+          "When a tooth is cracked or has a cavity, bacteria may enter the pulp. Injury to the tooth may also cause pulp damage. If not treated, decaying material and cavities can cause the formation of pus or serious infection. Symptoms are swelling around the face, tooth pain, a hole in the tooth, gum swelling and sensitivity to cold and hot drinks or foods.",
+          "Many patients are unsure when they need root canal treatment, but the signs are easy to notice when you pay attention. The tooth needs this treatment when the pulp becomes inflamed and infected. The following are the common reasons:"
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "Cavity that spreads to the pulp",
+              "Chipped or cracked tooth",
+              "Past injury that affects the nerves",
+              "Repeated dental treatment on the same tooth"
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "Why do you need this treatment Teeth have a soft core, and that soft core is known as dental pulp. The pulp extends from the crown to the tooth root in the jawbone. The soft core contains blood vessels, nerves and connective tissue. When a tooth is cracked or has a cavity, bacteria may enter the pulp. Injury to the tooth may also cause pulp damage. If not treated, decaying material and cavities can cause the formation of pus or serious infection. Symptoms are swelling around the face, tooth pain, a hole in the tooth, gum swelling and sensitivity to cold and hot drinks or foods. In which situations is root canal treatment required Many patients are unsure when they need root canal treatment, but the signs are easy to notice when you pay attention. The tooth needs this treatment when the pulp becomes inflamed and infected. The following are the common reasons: Cavity that spreads to the pulp Chipped or cracked tooth Past injury that affects the nerves Repeated dental treatment on the same tooth",
+        "html": "<section class=\"about-results-section\">\n      <div class=\"container about-results-wrap\">\n        <div class=\"about-results-grid\">\n          <div class=\"about-results-col\">\n            <h2 class=\"heading\" style=\"text-align: left; margin-bottom: 18px;\">Why do you need this treatment</h2>\n            <p class=\"about-results-text about-results-text-dropcap\">\n              Teeth have a soft core, and that soft core is known as dental pulp. The pulp extends from the crown to\n              the tooth root in the jawbone. The soft core contains blood vessels, nerves and connective tissue.\n            </p>\n            <p class=\"about-results-text\">\n              When a tooth is cracked or has a cavity, bacteria may enter the pulp. Injury to the tooth may also cause\n              pulp damage. If not treated, decaying material and cavities can cause the formation of pus or serious\n              infection. Symptoms are swelling around the face, tooth pain, a hole in the tooth, gum swelling and\n              sensitivity to cold and hot drinks or foods.\n            </p>\n          </div>\n\n          <div class=\"about-results-col\">\n            <div class=\"sd-highlight-box\">\n              <h3 class=\"sd-highlight-box-title\">In which situations is root canal treatment required</h3>\n              <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255, 255, 255, 0.9); margin-bottom: 18px;\">\n                Many patients are unsure when they need root canal treatment, but the signs are easy to notice when you\n                pay attention. The tooth needs this treatment when the pulp becomes inflamed and infected. The\n                following are the common reasons:\n              </p>\n              <ul class=\"sd-highlight-list\">\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>Cavity that spreads to the pulp</span>\n                </li>\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>Chipped or cracked tooth</span>\n                </li>\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>Past injury that affects the nerves</span>\n                </li>\n                <li>\n                  <i class=\"fas fa-check-circle\"></i>\n                  <span>Repeated dental treatment on the same tooth</span>\n                </li>\n              </ul>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": null,
+        "className": "sd-trust-section",
+        "headings": [
+          {
+            "tag": "h4",
+            "text": "How RCT is helpful to patients"
+          }
+        ],
+        "paragraphs": [
+          "There are various clinical reasons to get root canal treatment, but there are also reasons why saving the natural teeth is a wise choice. Here are the key points on how this treatment is helpful to patients:",
+          "Virtually pain-free",
+          "Root canal treatment is virtually pain-free and leaves you with minimal discomfort during recovery compared to a natural tooth extraction. Thanks to effective anesthesia and modern techniques, patients who experience a root canal are six times more likely to describe it as painless than patients who have teeth extracted.",
+          "Efficient and cost-effective",
+          "Tooth extraction is a longer process than the root canal due to follow-up appointments required for dentures and implants. Many insurance plans cover dental treatment.",
+          "Visually appealing results",
+          "Crowns do not function like natural teeth; they look great, too. Improve your laugh and smile out loud again with root canal treatment. With a consultation, the dental expert gets to know about the complete RCT procedure and takes the first step towards a pain-free, healthy mouth by visiting our Forever Smile Clinic."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "How RCT is helpful to patients There are various clinical reasons to get root canal treatment, but there are also reasons why saving the natural teeth is a wise choice. Here are the key points on how this treatment is helpful to patients: Virtually pain-free Root canal treatment is virtually pain-free and leaves you with minimal discomfort during recovery compared to a natural tooth extraction. Thanks to effective anesthesia and modern techniques, patients who experience a root canal are six times more likely to describe it as painless than patients who have teeth extracted. Efficient and cost-effective Tooth extraction is a longer process than the root canal due to follow-up appointments required for dentures and implants. Many insurance plans cover dental treatment. Visually appealing results Crowns do not function like natural teeth; they look great, too. Improve your laugh and smile out loud again with root canal treatment. With a consultation, the dental expert gets to know about the complete RCT procedure and takes the first step towards a pain-free, healthy mouth by visiting our Forever Smile Clinic.",
+        "html": "<section class=\"sd-trust-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h4 class=\"heading\">How RCT is helpful to patients</h4>\n          <p class=\"sd-section-sub\">\n            There are various clinical reasons to get root canal treatment, but there are also reasons why saving the\n            natural teeth is a wise choice. Here are the key points on how this treatment is helpful to patients:\n          </p>\n        </div>\n\n        <div class=\"sd-cards-3\">\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-shield-heart\"></i>\n            </div>\n            <p class=\"sd-card-title\">Virtually pain-free</p>\n            <p class=\"sd-card-text\">\n              Root canal treatment is virtually pain-free and leaves you with minimal discomfort during recovery\n              compared to a natural tooth extraction. Thanks to effective anesthesia and modern techniques, patients\n              who experience a root canal are six times more likely to describe it as painless than patients who have\n              teeth extracted.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-clock\"></i>\n            </div>\n            <p class=\"sd-card-title\">Efficient and cost-effective</p>\n            <p class=\"sd-card-text\">\n              Tooth extraction is a longer process than the root canal due to follow-up appointments required for\n              dentures and implants. Many insurance plans cover dental treatment.\n            </p>\n          </article>\n\n          <article class=\"sd-card\">\n            <div class=\"sd-card-icon\">\n              <i class=\"fas fa-face-smile\"></i>\n            </div>\n            <p class=\"sd-card-title\">Visually appealing results</p>\n            <p class=\"sd-card-text\">\n              Crowns do not function like natural teeth; they look great, too. Improve your laugh and smile out loud\n              again with root canal treatment. With a consultation, the dental expert gets to know about the complete\n              RCT procedure and takes the first step towards a pain-free, healthy mouth by visiting our Forever Smile\n              Clinic.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h5",
+            "text": "Benefits offered by root canal treatment"
+          }
+        ],
+        "paragraphs": [
+          "Pain relief",
+          "The main benefit of the root canal is that it can ease the pain caused by damaged or infected pulp. Once the infected pulp is removed with root canal treatment, the tooth is no longer able to transmit pain signals to the brain.",
+          "Reduce the spread of infection",
+          "By removing the inflamed pulp, root canal treatment helps to reduce the spread of infection to other parts of the body or mouth. The removal of pulp helps to preserve the structure of the mouth, which helps to improve overall health.",
+          "Regain the normal function",
+          "Once the inflammation and pain associated with infected teeth are treated, you are able to speak and chew properly without any pain or discomfort."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Benefits offered by root canal treatment Pain relief The main benefit of the root canal is that it can ease the pain caused by damaged or infected pulp. Once the infected pulp is removed with root canal treatment, the tooth is no longer able to transmit pain signals to the brain. Reduce the spread of infection By removing the inflamed pulp, root canal treatment helps to reduce the spread of infection to other parts of the body or mouth. The removal of pulp helps to preserve the structure of the mouth, which helps to improve overall health. Regain the normal function Once the inflammation and pain associated with infected teeth are treated, you are able to speak and chew properly without any pain or discomfort.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h5 class=\"heading white\">Benefits offered by root canal treatment</h5>\n        </div>\n\n        <div class=\"sd-cards-3\" style=\"margin-top: 38px;\">\n          <article class=\"sd-dark-card\">\n            <div class=\"sd-dark-card-badge\">\n              <i class=\"fas fa-heart-pulse\"></i>\n            </div>\n            <p class=\"sd-card-title\" style=\"color: #fff;\">Pain relief</p>\n            <p>\n              The main benefit of the root canal is that it can ease the pain caused by damaged or infected pulp. Once\n              the infected pulp is removed with root canal treatment, the tooth is no longer able to transmit pain\n              signals to the brain.\n            </p>\n          </article>\n\n          <article class=\"sd-dark-card\">\n            <div class=\"sd-dark-card-badge\">\n              <i class=\"fas fa-shield-virus\"></i>\n            </div>\n            <p class=\"sd-card-title\" style=\"color: #fff;\">Reduce the spread of infection</p>\n            <p>\n              By removing the inflamed pulp, root canal treatment helps to reduce the spread of infection to other\n              parts of the body or mouth. The removal of pulp helps to preserve the structure of the mouth, which helps\n              to improve overall health.\n            </p>\n          </article>\n\n          <article class=\"sd-dark-card\">\n            <div class=\"sd-dark-card-badge\">\n              <i class=\"fas fa-tooth\"></i>\n            </div>\n            <p class=\"sd-card-title\" style=\"color: #fff;\">Regain the normal function</p>\n            <p>\n              Once the inflammation and pain associated with infected teeth are treated, you are able to speak and chew\n              properly without any pain or discomfort.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h6",
+            "text": "How a root canal procedure is done: step by step"
+          }
+        ],
+        "paragraphs": [
+          "Prepare the infected area",
+          "The dentist starts this process by numbing the infected area and injecting it to make it fully numb. A dental dam is placed in the mouth to separate the tooth from the rest of the mouth to start the treatment.",
+          "Accessing and cleaning the roots",
+          "Dentists will drill through the infected tooth to reach the root canals. With drilling, the dentist can reach the pulp chamber. For cleaning the tooth, special equipment is used; by cleaning the pulp and canal, your tooth is disinfected. Then the antibacterial solution is applied to sanitize the canals.",
+          "Shaping the canals",
+          "The dentist shapes the canals with complete accuracy, and after shaping the canals, he cleans them again. The delicate and tiny tools are used to clean and shape the canals.",
+          "Filling the canals",
+          "Now it’s time to fill the cleaned canal. For a tight seal, the heat will heat and compress the rubber-like material against the canal wall. This tight seal will prevent bacteria from entering. Sticky material is applied to secure the seal as best as possible.",
+          "Fill the hole",
+          "At the start of the procedure, the dentist drilled the hole to access the canal; now it's time to fill that hole to keep bacteria and germs away.",
+          "Place the crown",
+          "The teeth that go through damage need a crown, and that crown equips your teeth with strength so that you are able to chew and eat properly. A crown is designed with accuracy so that it fits perfectly with the existing teeth."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "How a root canal procedure is done: step by step 01 Prepare the infected area The dentist starts this process by numbing the infected area and injecting it to make it fully numb. A dental dam is placed in the mouth to separate the tooth from the rest of the mouth to start the treatment. 02 Accessing and cleaning the roots Dentists will drill through the infected tooth to reach the root canals. With drilling, the dentist can reach the pulp chamber. For cleaning the tooth, special equipment is used; by cleaning the pulp and canal, your tooth is disinfected. Then the antibacterial solution is applied to sanitize the canals. 03 Shaping the canals The dentist shapes the canals with complete accuracy, and after shaping the canals, he cleans them again. The delicate and tiny tools are used to clean and shape the canals. 04 Filling the canals Now it’s time to fill the cleaned canal. For a tight seal, the heat will heat and compress the rubber-like material against the canal wall. This tight seal will prevent bacteria from entering. Sticky material is applied to secure the seal as best as possible. 05 Fill the hole At the start of the procedure, the dentist drilled the hole to access the canal; now it's time to fill that hole to keep bacteria and germs away. 06 Place the crown The teeth that go through damage need a crown, and that crown equips your teeth with strength so that you are able to chew and eat properly. A crown is designed with accuracy so that it fits perfectly with the existing teeth.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h6 class=\"heading\">How a root canal procedure is done: step by step</h6>\n        </div>\n\n        <div class=\"sd-steps-grid\">\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">01</span>\n              <p class=\"sd-step-title\">Prepare the infected area</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              The dentist starts this process by numbing the infected area and injecting it to make it fully numb. A\n              dental dam is placed in the mouth to separate the tooth from the rest of the mouth to start the\n              treatment.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">02</span>\n              <p class=\"sd-step-title\">Accessing and cleaning the roots</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Dentists will drill through the infected tooth to reach the root canals. With drilling, the dentist can\n              reach the pulp chamber. For cleaning the tooth, special equipment is used; by cleaning the pulp and\n              canal, your tooth is disinfected. Then the antibacterial solution is applied to sanitize the canals.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">03</span>\n              <p class=\"sd-step-title\">Shaping the canals</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              The dentist shapes the canals with complete accuracy, and after shaping the canals, he cleans them\n              again. The delicate and tiny tools are used to clean and shape the canals.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">04</span>\n              <p class=\"sd-step-title\">Filling the canals</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Now it’s time to fill the cleaned canal. For a tight seal, the heat will heat and compress the\n              rubber-like material against the canal wall. This tight seal will prevent bacteria from entering. Sticky\n              material is applied to secure the seal as best as possible.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">05</span>\n              <p class=\"sd-step-title\">Fill the hole</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              At the start of the procedure, the dentist drilled the hole to access the canal; now it's time to fill\n              that hole to keep bacteria and germs away.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\">06</span>\n              <p class=\"sd-step-title\">Place the crown</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              The teeth that go through damage need a crown, and that crown equips your teeth with strength so that you\n              are able to chew and eat properly. A crown is designed with accuracy so that it fits perfectly with the\n              existing teeth.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why choose Forever Smile Clinic"
+          }
+        ],
+        "paragraphs": [
+          "Forever Smile Clinics provide you with a relaxing dental experience. Enjoy comfort with some small extras that are available at our clinic. Patients will feel pampered throughout the entire dental experience.",
+          "We appreciate the financial and emotional investment that is required to go further with comprehensive dentistry.",
+          "During the consultation, our team will review the treatment plan with you and provide a complete description of the proposed treatment."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Why choose Forever Smile Clinic Forever Smile Clinics provide you with a relaxing dental experience. Enjoy comfort with some small extras that are available at our clinic. Patients will feel pampered throughout the entire dental experience. We appreciate the financial and emotional investment that is required to go further with comprehensive dentistry. During the consultation, our team will review the treatment plan with you and provide a complete description of the proposed treatment.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h2 class=\"heading white\">Why choose Forever Smile Clinic</h2>\n        </div>\n\n        <div class=\"sd-why-grid sd-why-grid--3\">\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-spa\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              Forever Smile Clinics provide you with a relaxing dental experience. Enjoy comfort with some small extras\n              that are available at our clinic. Patients will feel pampered throughout the entire dental experience.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-hand-holding-heart\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              We appreciate the financial and emotional investment that is required to go further with comprehensive\n              dentistry.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-clipboard-list\"></i>\n            </div>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              During the consultation, our team will review the treatment plan with you and provide a complete\n              description of the proposed treatment.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section about",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "FAQS"
+          }
+        ],
+        "paragraphs": [
+          "A root canal treatment is a dental procedure used to treat damaged or infected pulp inside the tooth.",
+          "The common signs that you need a root canal include severe or persistent toothache, sensitivity to cold or hot temperatures, tooth cracking, discoloration and a deep cavity.",
+          "During the root canal, the area gets numb before the procedure, and the procedure itself is comfortable, similar to getting a filling.",
+          "The root canal treatment is done in 2 to 3 appointments, and each appointment takes 60 to 90 minutes."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "FAQS In simple words, what is root canal treatment? A root canal treatment is a dental procedure used to treat damaged or infected pulp inside the tooth. How did I come to know that I need root canal treatment? The common signs that you need a root canal include severe or persistent toothache, sensitivity to cold or hot temperatures, tooth cracking, discoloration and a deep cavity. Is the root canal treatment painful? During the root canal, the area gets numb before the procedure, and the procedure itself is comfortable, similar to getting a filling. How long is the root canal treatment? The root canal treatment is done in 2 to 3 appointments, and each appointment takes 60 to 90 minutes.",
+        "html": "<section class=\"faq-section about\" id=\"faq\">\n      <div class=\"container\">\n        <div class=\"faq-header\" style=\"text-align: center; margin-bottom: 36px;\">\n          <h2 class=\"heading\" style=\"margin-bottom: 12px;\">FAQS</h2>\n        </div>\n\n        <div class=\"faq-accordion\">\n          <div class=\"faq-item faq-item-active\">\n            <button class=\"faq-question\" aria-expanded=\"true\">\n              <span>In simple words, what is root canal treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                A root canal treatment is a dental procedure used to treat damaged or infected pulp inside the tooth.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>How did I come to know that I need root canal treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                The common signs that you need a root canal include severe or persistent toothache, sensitivity to cold\n                or hot temperatures, tooth cracking, discoloration and a deep cavity.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Is the root canal treatment painful?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                During the root canal, the area gets numb before the procedure, and the procedure itself is comfortable,\n                similar to getting a filling.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>How long is the root canal treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                The root canal treatment is done in 2 to 3 appointments, and each appointment takes 60 to 90 minutes.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Request consultation"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact us"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/banners/root-canal-treatment.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/banners/root-canal-treatment.jpg",
+          "srcset": [],
+          "alt": "Root canal treatment",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "service-hero-img",
+          "loading": "eager",
+          "localPath": "public/assets/images/banners/root-canal-treatment.jpg",
+          "publicUrl": "/assets/images/banners/root-canal-treatment.jpg"
+        },
+        {
+          "src": "/assets/images/services/service5.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/services/service5.png",
+          "srcset": [],
+          "alt": "Root canal treatment",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sd-intro-img",
+          "loading": null,
+          "localPath": "public/assets/images/services/service5.png",
+          "publicUrl": "/assets/images/services/service5.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 0
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ]
+  }
+}

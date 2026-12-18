@@ -1,0 +1,675 @@
+{
+  "url": "https://foreversmiles.in/general-dentistry",
+  "finalUrl": "https://foreversmiles.in/general-dentistry",
+  "route": "/general-dentistry",
+  "slug": "general-dentistry",
+  "status": 200,
+  "inSitemap": false,
+  "rawHtmlPath": "raw-html/general-dentistry.html",
+  "seo": {
+    "lang": "en",
+    "title": "General & Preventive Dentistry | Forever Smiles Ludhiana",
+    "description": "Routine checkups, ultrasonic scaling, tooth-colored fillings, and preventive dental care for the whole family.",
+    "keywords": null,
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/general-dentistry",
+    "openGraph": {
+      "og:title": "General & Preventive Dentistry | Forever Smiles Ludhiana",
+      "og:description": "Routine checkups, ultrasonic scaling, tooth-colored fillings, and preventive dental care for the whole family."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Routine checkups, ultrasonic scaling, tooth-colored fillings, and preventive dental care for the whole family."
+      },
+      {
+        "property": "og:title",
+        "content": "General & Preventive Dentistry | Forever Smiles Ludhiana"
+      },
+      {
+        "property": "og:description",
+        "content": "Routine checkups, ultrasonic scaling, tooth-colored fillings, and preventive dental care for the whole family."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/about.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/services.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/service-detail.css?v=2"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/general-dentistry"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "After how much time is it recommended to visit the dentist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For routine checkups, it’s recommended to visit the dentist every six months"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which types of procedures are performed in general dental treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In general dental treatment, various dental procedures are performed, such as cleaning, gum care, fillings, and steps for general oral hygiene."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens during the regular dental checkup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During the regular dental checkup, there is a detailed examination of gums, teeth and existing crowns, with professional cleaning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is a dental checkup required even if the tooth doesn’t hurt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A dental checkup is required even if the tooth doesn’t hurt because of early detection of gum inflammation and decay, which may cause minimal or no pain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which techniques can prevent gum diseases and cavities at home?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To prevent gum diseases and cavities at home, brush your teeth twice a day with fluoride toothpaste. Also, eliminate sugary and sticky foods to protect gums and teeth."
+            }
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "General & Preventive Dentistry",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "General & Preventive Dentistry"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "General dentistry in detail"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "What’s included in general dentistry treatment?"
+      },
+      {
+        "level": 4,
+        "tag": "h4",
+        "text": "In which situation is general dental treatment required"
+      },
+      {
+        "level": 5,
+        "tag": "h5",
+        "text": "Pros of general dentistry"
+      },
+      {
+        "level": 6,
+        "tag": "h6",
+        "text": "Why choose Forever Smile Clinic for general dental treatment"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Faqs"
+      }
+    ],
+    "wordCount": 970,
+    "mainText": "General & Preventive Dentistry General dentistry is considered the branch that deals with diagnosing, treating and preventing diseases related to gums, teeth and the oral cavity. It includes periodontics, orthodontics, endodontics, oral surgery and public health dentistry. General dentistry is the vast field covering the different aspects of oral health. Book An Appointment General dentistry in detail Like most people, you don’t pay attention to your teeth unless you feel a dental problem. But your teeth are crucial, as is the health of your mouth. General dentistry focuses on overall mouth health. General dentistry includes basic procedures in the dental field, focusing on maintaining teeth, repairing teeth and treating dental pain. You may not see the need for dental care now, but it's essential to remember that preventive care can save you time, money and pain. And when the problem arises, it's good to know that the dentist is here to help. Book an appointment at our clinic. Call us now What’s included in general dentistry treatment? General dentistry focuses on diagnosing, treating and preventing multiple oral health problems. The procedures that are performed by a general dentist include cavity filling, teeth cleaning and tooth extraction. General dentists help patients take care of their oral health, such as explaining the proper techniques for flossing and brushing. Preventive services Your teeth are meant to last for a lifetime, but they will not if you do not take care of them. That’s where the preventive services from general dentistry come in. Preventive services are one of the branch of general dentistry that focuses on keeping gums and teeth healthy and free from oral diseases. Hygiene services It's no secret that flossing and brushing your teeth regularly is important for maintaining good oral health. But something that you may not know is that professional dental cleaning is important to maintain a sparkling smile. Bonded filling If you ever had a cavity, then you likely had a bonded filling. A bonded filling is made of tooth colored resin to repair cracked teeth and fill cavities. The composite resin is bonded to the tooth using special adhesive, making it durable and safe. Non-surgical gum therapy Non-surgical gum therapy helps to improve oral health and prevent further damage to gums. Most people know about the importance of flossing and brushing teeth daily. But along with that, taking care of gum health is also important. Here, non-surgical therapies are helpful. This therapy is used to treat gum disease caused by plaque formation. In which situation is general dental treatment required The common question on everyone’s mind is when to consult with the dentist? And the answer is not always white and black, but some general guidelines may help to determine when to schedule an appointment. Generally, it's recommended to schedule an appointment with a dentist every six months for a routine checkup. But if you have a history of dental problems, you may experience some symptoms of dental issues, and there is a need to consult with the dentist sooner. Some signs to consider that you need general dental treatment: Tooth sensitivity Mouth sores Gum bleeding or inflammation Changes in bite Experiencing bad breath If experiencing any of the symptoms, then don't hesitate to schedule an appointment with the dentist without any delay. Pros of general dentistry Reduce decline in periodontal health General dentists are experts in identifying the symptoms of periodontal disease during the initial appointment. Early treatment ensures that conditions don't progress into serious gum diseases. Regular dental cleaning is also provided on a regular basis, which helps to remove plaque and bacteria along the gum line. It reduces the risk of periodontal disease while maintaining gum health and jawbone. Prevents bad odour from the mouth General dentistry also helps to prevent bad odour. It occurs when plaque accumulates on the tooth surface. Regular cleaning and checkups prevent plaque formation, which consists of bad-smelling bacteria. Restore teeth Cavities are treated using dental fillings by a general dentist. This helps to restore the teeth when there is a crack, breakage, or more wear and tear because of bruxism. Reduce cavity risk Visiting the clinic for dental checkups on a regular basis helps to prevent cavities and oral health concerns. Dental restorative therapies are required by many patients due to dental caries. But regular cleaning in general dental treatment at regular intervals helps to prevent cavities in the long term. Why choose Forever Smile Clinic for general dental treatment Advanced technology In our cutting-edge practice, we use advanced devices, techniques and materials to take care of our patients ' smiles. Patient centric At Forever Smile Clinics, your requirements come first! We take time and listen to all your concerns. We pursue a long-lasting relationship with the patients. Full-service dentistry Whether you need restorative, general, emergency or cosmetic surgery, all aspects of dentistry are provided by us under one roof. Faqs After how much time is it recommended to visit the dentist? For routine checkups, it’s recommended to visit the dentist every six months Which types of procedures are performed in general dental treatment? In general dental treatment, various dental procedures are performed, such as cleaning, gum care, fillings, and steps for general oral hygiene. What happens during the regular dental checkup? During the regular dental checkup, there is a detailed examination of gums, teeth and existing crowns, with professional cleaning. Why is a dental checkup required even if the tooth doesn’t hurt? A dental checkup is required even if the tooth doesn’t hurt because of early detection of gum inflammation and decay, which may cause minimal or no pain. Which techniques can prevent gum diseases and cavities at home? To prevent gum diseases and cavities at home, brush your teeth twice a day with fluoride toothpaste. Also, eliminate sugary and sticky foods to protect gums and teeth.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment General & Preventive Dentistry General dentistry is considered the branch that deals with diagnosing, treating and preventing diseases related to gums, teeth and the oral cavity. It includes periodontics, orthodontics, endodontics, oral surgery and public health dentistry. General dentistry is the vast field covering the different aspects of oral health. Book An Appointment General dentistry in detail Like most people, you don’t pay attention to your teeth unless you feel a dental problem. But your teeth are crucial, as is the health of your mouth. General dentistry focuses on overall mouth health. General dentistry includes basic procedures in the dental field, focusing on maintaining teeth, repairing teeth and treating dental pain. You may not see the need for dental care now, but it's essential to remember that preventive care can save you time, money and pain. And when the problem arises, it's good to know that the dentist is here to help. Book an appointment at our clinic. Call us now What’s included in general dentistry treatment? General dentistry focuses on diagnosing, treating and preventing multiple oral health problems. The procedures that are performed by a general dentist include cavity filling, teeth cleaning and tooth extraction. General dentists help patients take care of their oral health, such as explaining the proper techniques for flossing and brushing. Preventive services Your teeth are meant to last for a lifetime, but they will not if you do not take care of them. That’s where the preventive services from general dentistry come in. Preventive services are one of the branch of general dentistry that focuses on keeping gums and teeth healthy and free from oral diseases. Hygiene services It's no secret that flossing and brushing your teeth regularly is important for maintaining good oral health. But something that you may not know is that professional dental cleaning is important to maintain a sparkling smile. Bonded filling If you ever had a cavity, then you likely had a bonded filling. A bonded filling is made of tooth colored resin to repair cracked teeth and fill cavities. The composite resin is bonded to the tooth using special adhesive, making it durable and safe. Non-surgical gum therapy Non-surgical gum therapy helps to improve oral health and prevent further damage to gums. Most people know about the importance of flossing and brushing teeth daily. But along with that, taking care of gum health is also important. Here, non-surgical therapies are helpful. This therapy is used to treat gum disease caused by plaque formation. In which situation is general dental treatment required The common question on everyone’s mind is when to consult with the dentist? And the answer is not always white and black, but some general guidelines may help to determine when to schedule an appointment. Generally, it's recommended to schedule an appointment with a dentist every six months for a routine checkup. But if you have a history of dental problems, you may experience some symptoms of dental issues, and there is a need to consult with the dentist sooner. Some signs to consider that you need general dental treatment: Tooth sensitivity Mouth sores Gum bleeding or inflammation Changes in bite Experiencing bad breath If experiencing any of the symptoms, then don't hesitate to schedule an appointment with the dentist without any delay. Pros of general dentistry Reduce decline in periodontal health General dentists are experts in identifying the symptoms of periodontal disease during the initial appointment. Early treatment ensures that conditions don't progress into serious gum diseases. Regular dental cleaning is also provided on a regular basis, which helps to remove plaque and bacteria along the gum line. It reduces the risk of periodontal disease while maintaining gum health and jawbone. Prevents bad odour from the mouth General dentistry also helps to prevent bad odour. It occurs when plaque accumulates on the tooth surface. Regular cleaning and checkups prevent plaque formation, which consists of bad-smelling bacteria. Restore teeth Cavities are treated using dental fillings by a general dentist. This helps to restore the teeth when there is a crack, breakage, or more wear and tear because of bruxism. Reduce cavity risk Visiting the clinic for dental checkups on a regular basis helps to prevent cavities and oral health concerns. Dental restorative therapies are required by many patients due to dental caries. But regular cleaning in general dental treatment at regular intervals helps to prevent cavities in the long term. Why choose Forever Smile Clinic for general dental treatment Advanced technology In our cutting-edge practice, we use advanced devices, techniques and materials to take care of our patients ' smiles. Patient centric At Forever Smile Clinics, your requirements come first! We take time and listen to all your concerns. We pursue a long-lasting relationship with the patients. Full-service dentistry Whether you need restorative, general, emergency or cosmetic surgery, all aspects of dentistry are provided by us under one roof. Faqs After how much time is it recommended to visit the dentist? For routine checkups, it’s recommended to visit the dentist every six months Which types of procedures are performed in general dental treatment? In general dental treatment, various dental procedures are performed, such as cleaning, gum care, fillings, and steps for general oral hygiene. What happens during the regular dental checkup? During the regular dental checkup, there is a detailed examination of gums, teeth and existing crowns, with professional cleaning. Why is a dental checkup required even if the tooth doesn’t hurt? A dental checkup is required even if the tooth doesn’t hurt because of early detection of gum inflammation and decay, which may cause minimal or no pain. Which techniques can prevent gum diseases and cavities at home? To prevent gum diseases and cavities at home, brush your teeth twice a day with fluoride toothpaste. Also, eliminate sugary and sticky foods to protect gums and teeth. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "sd-intro-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "General dentistry in detail"
+          }
+        ],
+        "paragraphs": [
+          "Like most people, you don’t pay attention to your teeth unless you feel a dental problem. But your teeth are crucial, as is the health of your mouth. General dentistry focuses on overall mouth health. General dentistry includes basic procedures in the dental field, focusing on maintaining teeth, repairing teeth and treating dental pain. You may not see the need for dental care now, but it's essential to remember that preventive care can save you time, money and pain. And when the problem arises, it's good to know that the dentist is here to help."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/services/service8.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/services/service8.png",
+            "alt": "General dentistry"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Book an appointment at our clinic."
+          },
+          {
+            "href": "tel:+919888855333",
+            "text": "Call us now"
+          }
+        ],
+        "text": "General dentistry in detail Like most people, you don’t pay attention to your teeth unless you feel a dental problem. But your teeth are crucial, as is the health of your mouth. General dentistry focuses on overall mouth health. General dentistry includes basic procedures in the dental field, focusing on maintaining teeth, repairing teeth and treating dental pain. You may not see the need for dental care now, but it's essential to remember that preventive care can save you time, money and pain. And when the problem arises, it's good to know that the dentist is here to help. Book an appointment at our clinic. Call us now",
+        "html": "<section class=\"sd-intro-section\">\n      <div class=\"container\">\n        <div class=\"sd-intro-grid\">\n          <div class=\"sd-intro-media\">\n            <img src=\"/assets/images/services/service8.png\" alt=\"General dentistry\" class=\"sd-intro-img\">\n          </div>\n\n          <div class=\"sd-intro-content\">\n            <h2 class=\"heading\" style=\"text-align: left; margin-bottom: 18px; font-size: clamp(28px, 3vw, 38px);\">\n              General dentistry in detail\n            </h2>\n            <p>\n              Like most people, you don’t pay attention to your teeth unless you feel a dental problem. But your teeth\n              are crucial, as is the health of your mouth. General dentistry focuses on overall mouth health. General\n              dentistry includes basic procedures in the dental field, focusing on maintaining teeth, repairing teeth\n              and treating dental pain. You may not see the need for dental care now, but it's essential to remember\n              that preventive care can save you time, money and pain. And when the problem arises, it's good to know\n              that the dentist is here to help.\n            </p>\n\n            <div class=\"sd-cta-row\">\n              <a href=\"/contact-us\" class=\"btn btn-primary\">Book an appointment at our clinic.</a>\n              <a href=\"tel:+919888855333\" class=\"sd-btn-secondary\">\n                <i class=\"fas fa-phone\"></i> Call us now\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "What’s included in general dentistry treatment?"
+          }
+        ],
+        "paragraphs": [
+          "General dentistry focuses on diagnosing, treating and preventing multiple oral health problems. The procedures that are performed by a general dentist include cavity filling, teeth cleaning and tooth extraction. General dentists help patients take care of their oral health, such as explaining the proper techniques for flossing and brushing.",
+          "Preventive services",
+          "Your teeth are meant to last for a lifetime, but they will not if you do not take care of them. That’s where the preventive services from general dentistry come in. Preventive services are one of the branch of general dentistry that focuses on keeping gums and teeth healthy and free from oral diseases.",
+          "Hygiene services",
+          "It's no secret that flossing and brushing your teeth regularly is important for maintaining good oral health. But something that you may not know is that professional dental cleaning is important to maintain a sparkling smile.",
+          "Bonded filling",
+          "If you ever had a cavity, then you likely had a bonded filling. A bonded filling is made of tooth colored resin to repair cracked teeth and fill cavities. The composite resin is bonded to the tooth using special adhesive, making it durable and safe.",
+          "Non-surgical gum therapy",
+          "Non-surgical gum therapy helps to improve oral health and prevent further damage to gums. Most people know about the importance of flossing and brushing teeth daily. But along with that, taking care of gum health is also important. Here, non-surgical therapies are helpful. This therapy is used to treat gum disease caused by plaque formation."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "What’s included in general dentistry treatment? General dentistry focuses on diagnosing, treating and preventing multiple oral health problems. The procedures that are performed by a general dentist include cavity filling, teeth cleaning and tooth extraction. General dentists help patients take care of their oral health, such as explaining the proper techniques for flossing and brushing. Preventive services Your teeth are meant to last for a lifetime, but they will not if you do not take care of them. That’s where the preventive services from general dentistry come in. Preventive services are one of the branch of general dentistry that focuses on keeping gums and teeth healthy and free from oral diseases. Hygiene services It's no secret that flossing and brushing your teeth regularly is important for maintaining good oral health. But something that you may not know is that professional dental cleaning is important to maintain a sparkling smile. Bonded filling If you ever had a cavity, then you likely had a bonded filling. A bonded filling is made of tooth colored resin to repair cracked teeth and fill cavities. The composite resin is bonded to the tooth using special adhesive, making it durable and safe. Non-surgical gum therapy Non-surgical gum therapy helps to improve oral health and prevent further damage to gums. Most people know about the importance of flossing and brushing teeth daily. But along with that, taking care of gum health is also important. Here, non-surgical therapies are helpful. This therapy is used to treat gum disease caused by plaque formation.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h3 class=\"heading\">What’s included in general dentistry treatment?</h3>\n          <p class=\"sd-section-sub\">\n            General dentistry focuses on diagnosing, treating and preventing multiple oral health problems. The\n            procedures that are performed by a general dentist include cavity filling, teeth cleaning and tooth\n            extraction. General dentists help patients take care of their oral health, such as explaining the proper\n            techniques for flossing and brushing.\n          </p>\n        </div>\n\n        <div class=\"sd-steps-grid\">\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-shield-halved\"></i></span>\n              <p class=\"sd-step-title\">Preventive services</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Your teeth are meant to last for a lifetime, but they will not if you do not take care of them. That’s\n              where the preventive services from general dentistry come in. Preventive services are one of the branch of\n              general dentistry that focuses on keeping gums and teeth healthy and free from oral diseases.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-star\"></i></span>\n              <p class=\"sd-step-title\">Hygiene services</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              It's no secret that flossing and brushing your teeth regularly is important for maintaining good oral\n              health. But something that you may not know is that professional dental cleaning is important to maintain\n              a sparkling smile.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-tooth\"></i></span>\n              <p class=\"sd-step-title\">Bonded filling</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              If you ever had a cavity, then you likely had a bonded filling. A bonded filling is made of tooth colored\n              resin to repair cracked teeth and fill cavities. The composite resin is bonded to the tooth using special\n              adhesive, making it durable and safe.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-heart-pulse\"></i></span>\n              <p class=\"sd-step-title\">Non-surgical gum therapy</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Non-surgical gum therapy helps to improve oral health and prevent further damage to gums. Most people\n              know about the importance of flossing and brushing teeth daily. But along with that, taking care of gum\n              health is also important. Here, non-surgical therapies are helpful. This therapy is used to treat gum\n              disease caused by plaque formation.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": null,
+        "className": "about-results-section",
+        "headings": [
+          {
+            "tag": "h4",
+            "text": "In which situation is general dental treatment required"
+          }
+        ],
+        "paragraphs": [
+          "The common question on everyone’s mind is when to consult with the dentist? And the answer is not always white and black, but some general guidelines may help to determine when to schedule an appointment. Generally, it's recommended to schedule an appointment with a dentist every six months for a routine checkup. But if you have a history of dental problems, you may experience some symptoms of dental issues, and there is a need to consult with the dentist sooner.",
+          "Some signs to consider that you need general dental treatment:",
+          "If experiencing any of the symptoms, then don't hesitate to schedule an appointment with the dentist without any delay."
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "Tooth sensitivity",
+              "Mouth sores",
+              "Gum bleeding or inflammation",
+              "Changes in bite",
+              "Experiencing bad breath"
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "In which situation is general dental treatment required The common question on everyone’s mind is when to consult with the dentist? And the answer is not always white and black, but some general guidelines may help to determine when to schedule an appointment. Generally, it's recommended to schedule an appointment with a dentist every six months for a routine checkup. But if you have a history of dental problems, you may experience some symptoms of dental issues, and there is a need to consult with the dentist sooner. Some signs to consider that you need general dental treatment: Tooth sensitivity Mouth sores Gum bleeding or inflammation Changes in bite Experiencing bad breath If experiencing any of the symptoms, then don't hesitate to schedule an appointment with the dentist without any delay.",
+        "html": "<section class=\"about-results-section\" style=\"background: #fff;\">\n      <div class=\"container about-results-wrap\">\n        <div class=\"about-results-grid\">\n          <div class=\"about-results-col\">\n            <h4 class=\"heading\" style=\"text-align: left; margin-bottom: 18px;\">\n              In which situation is general dental treatment required\n            </h4>\n            <p class=\"about-results-text about-results-text-dropcap\">\n              The common question on everyone’s mind is when to consult with the dentist? And the answer is not always\n              white and black, but some general guidelines may help to determine when to schedule an appointment.\n              Generally, it's recommended to schedule an appointment with a dentist every six months for a routine\n              checkup. But if you have a history of dental problems, you may experience some symptoms of dental issues,\n              and there is a need to consult with the dentist sooner.\n            </p>\n          </div>\n\n          <div class=\"about-results-col\">\n            <div class=\"sd-highlight-box\">\n              <p class=\"sd-highlight-box-title\" style=\"font-size: 22px;\">\n                Some signs to consider that you need general dental treatment:\n              </p>\n              <ul class=\"sd-highlight-list\">\n                <li><i class=\"fas fa-check-circle\"></i><span>Tooth sensitivity</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Mouth sores</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Gum bleeding or inflammation</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Changes in bite</span></li>\n                <li><i class=\"fas fa-check-circle\"></i><span>Experiencing bad breath</span></li>\n              </ul>\n              <p style=\"font-size: 15.5px; line-height: 1.65; color: rgba(255, 255, 255, 0.92); margin-top: 20px; margin-bottom: 0;\">\n                If experiencing any of the symptoms, then don't hesitate to schedule an appointment with the dentist\n                without any delay.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "sd-steps-section",
+        "headings": [
+          {
+            "tag": "h5",
+            "text": "Pros of general dentistry"
+          }
+        ],
+        "paragraphs": [
+          "Reduce decline in periodontal health",
+          "General dentists are experts in identifying the symptoms of periodontal disease during the initial appointment. Early treatment ensures that conditions don't progress into serious gum diseases. Regular dental cleaning is also provided on a regular basis, which helps to remove plaque and bacteria along the gum line. It reduces the risk of periodontal disease while maintaining gum health and jawbone.",
+          "Prevents bad odour from the mouth",
+          "General dentistry also helps to prevent bad odour. It occurs when plaque accumulates on the tooth surface. Regular cleaning and checkups prevent plaque formation, which consists of bad-smelling bacteria.",
+          "Restore teeth",
+          "Cavities are treated using dental fillings by a general dentist. This helps to restore the teeth when there is a crack, breakage, or more wear and tear because of bruxism.",
+          "Reduce cavity risk",
+          "Visiting the clinic for dental checkups on a regular basis helps to prevent cavities and oral health concerns. Dental restorative therapies are required by many patients due to dental caries. But regular cleaning in general dental treatment at regular intervals helps to prevent cavities in the long term."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Pros of general dentistry Reduce decline in periodontal health General dentists are experts in identifying the symptoms of periodontal disease during the initial appointment. Early treatment ensures that conditions don't progress into serious gum diseases. Regular dental cleaning is also provided on a regular basis, which helps to remove plaque and bacteria along the gum line. It reduces the risk of periodontal disease while maintaining gum health and jawbone. Prevents bad odour from the mouth General dentistry also helps to prevent bad odour. It occurs when plaque accumulates on the tooth surface. Regular cleaning and checkups prevent plaque formation, which consists of bad-smelling bacteria. Restore teeth Cavities are treated using dental fillings by a general dentist. This helps to restore the teeth when there is a crack, breakage, or more wear and tear because of bruxism. Reduce cavity risk Visiting the clinic for dental checkups on a regular basis helps to prevent cavities and oral health concerns. Dental restorative therapies are required by many patients due to dental caries. But regular cleaning in general dental treatment at regular intervals helps to prevent cavities in the long term.",
+        "html": "<section class=\"sd-steps-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\">\n          <h5 class=\"heading\">Pros of general dentistry</h5>\n        </div>\n\n        <div class=\"sd-steps-grid\">\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-shield-virus\"></i></span>\n              <p class=\"sd-step-title\">Reduce decline in periodontal health</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              General dentists are experts in identifying the symptoms of periodontal disease during the initial\n              appointment. Early treatment ensures that conditions don't progress into serious gum diseases. Regular\n              dental cleaning is also provided on a regular basis, which helps to remove plaque and bacteria along the\n              gum line. It reduces the risk of periodontal disease while maintaining gum health and jawbone.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-wind\"></i></span>\n              <p class=\"sd-step-title\">Prevents bad odour from the mouth</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              General dentistry also helps to prevent bad odour. It occurs when plaque accumulates on the tooth surface.\n              Regular cleaning and checkups prevent plaque formation, which consists of bad-smelling bacteria.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-teeth\"></i></span>\n              <p class=\"sd-step-title\">Restore teeth</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Cavities are treated using dental fillings by a general dentist. This helps to restore the teeth when\n              there is a crack, breakage, or more wear and tear because of bruxism.\n            </p>\n          </article>\n\n          <article class=\"sd-step-card\">\n            <div class=\"sd-step-head\">\n              <span class=\"sd-step-num\"><i class=\"fas fa-check-double\"></i></span>\n              <p class=\"sd-step-title\">Reduce cavity risk</p>\n            </div>\n            <p class=\"sd-step-desc\" style=\"margin-bottom: 0;\">\n              Visiting the clinic for dental checkups on a regular basis helps to prevent cavities and oral health\n              concerns. Dental restorative therapies are required by many patients due to dental caries. But regular\n              cleaning in general dental treatment at regular intervals helps to prevent cavities in the long term.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": null,
+        "className": "sd-dark-section",
+        "headings": [
+          {
+            "tag": "h6",
+            "text": "Why choose Forever Smile Clinic for general dental treatment"
+          }
+        ],
+        "paragraphs": [
+          "Advanced technology",
+          "In our cutting-edge practice, we use advanced devices, techniques and materials to take care of our patients ' smiles.",
+          "Patient centric",
+          "At Forever Smile Clinics, your requirements come first! We take time and listen to all your concerns. We pursue a long-lasting relationship with the patients.",
+          "Full-service dentistry",
+          "Whether you need restorative, general, emergency or cosmetic surgery, all aspects of dentistry are provided by us under one roof."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Why choose Forever Smile Clinic for general dental treatment Advanced technology In our cutting-edge practice, we use advanced devices, techniques and materials to take care of our patients ' smiles. Patient centric At Forever Smile Clinics, your requirements come first! We take time and listen to all your concerns. We pursue a long-lasting relationship with the patients. Full-service dentistry Whether you need restorative, general, emergency or cosmetic surgery, all aspects of dentistry are provided by us under one roof.",
+        "html": "<section class=\"sd-dark-section\">\n      <div class=\"container\">\n        <div class=\"sd-section-head\" style=\"margin-bottom: 12px;\">\n          <h6 class=\"heading white\">Why choose Forever Smile Clinic for general dental treatment</h6>\n        </div>\n\n        <div class=\"sd-why-grid sd-why-grid--3\">\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-microchip\"></i>\n            </div>\n            <p class=\"sd-why-title\">Advanced technology</p>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              In our cutting-edge practice, we use advanced devices, techniques and materials to take care of our\n              patients ' smiles.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-hand-holding-heart\"></i>\n            </div>\n            <p class=\"sd-why-title\">Patient centric</p>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              At Forever Smile Clinics, your requirements come first! We take time and listen to all your concerns. We\n              pursue a long-lasting relationship with the patients.\n            </p>\n          </article>\n\n          <article class=\"sd-why-card\" style=\"text-align: left; align-items: flex-start;\">\n            <div class=\"sd-why-icon\">\n              <i class=\"fas fa-hospital\"></i>\n            </div>\n            <p class=\"sd-why-title\">Full-service dentistry</p>\n            <p style=\"font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.9); margin: 0;\">\n              Whether you need restorative, general, emergency or cosmetic surgery, all aspects of dentistry are\n              provided by us under one roof.\n            </p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section about",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Faqs"
+          }
+        ],
+        "paragraphs": [
+          "For routine checkups, it’s recommended to visit the dentist every six months",
+          "In general dental treatment, various dental procedures are performed, such as cleaning, gum care, fillings, and steps for general oral hygiene.",
+          "During the regular dental checkup, there is a detailed examination of gums, teeth and existing crowns, with professional cleaning.",
+          "A dental checkup is required even if the tooth doesn’t hurt because of early detection of gum inflammation and decay, which may cause minimal or no pain.",
+          "To prevent gum diseases and cavities at home, brush your teeth twice a day with fluoride toothpaste. Also, eliminate sugary and sticky foods to protect gums and teeth."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "Faqs After how much time is it recommended to visit the dentist? For routine checkups, it’s recommended to visit the dentist every six months Which types of procedures are performed in general dental treatment? In general dental treatment, various dental procedures are performed, such as cleaning, gum care, fillings, and steps for general oral hygiene. What happens during the regular dental checkup? During the regular dental checkup, there is a detailed examination of gums, teeth and existing crowns, with professional cleaning. Why is a dental checkup required even if the tooth doesn’t hurt? A dental checkup is required even if the tooth doesn’t hurt because of early detection of gum inflammation and decay, which may cause minimal or no pain. Which techniques can prevent gum diseases and cavities at home? To prevent gum diseases and cavities at home, brush your teeth twice a day with fluoride toothpaste. Also, eliminate sugary and sticky foods to protect gums and teeth.",
+        "html": "<section class=\"faq-section about\" id=\"faq\">\n      <div class=\"container\">\n        <div class=\"faq-header\" style=\"text-align: center; margin-bottom: 36px;\">\n          <h2 class=\"heading\" style=\"margin-bottom: 12px;\">Faqs</h2>\n        </div>\n\n        <div class=\"faq-accordion\">\n          <div class=\"faq-item faq-item-active\">\n            <button class=\"faq-question\" aria-expanded=\"true\">\n              <span>After how much time is it recommended to visit the dentist?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                For routine checkups, it’s recommended to visit the dentist every six months\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Which types of procedures are performed in general dental treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                In general dental treatment, various dental procedures are performed, such as cleaning, gum care,\n                fillings, and steps for general oral hygiene.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>What happens during the regular dental checkup?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                During the regular dental checkup, there is a detailed examination of gums, teeth and existing crowns,\n                with professional cleaning.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Why is a dental checkup required even if the tooth doesn’t hurt?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                A dental checkup is required even if the tooth doesn’t hurt because of early detection of gum\n                inflammation and decay, which may cause minimal or no pain.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Which techniques can prevent gum diseases and cavities at home?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                To prevent gum diseases and cavities at home, brush your teeth twice a day with fluoride toothpaste.\n                Also, eliminate sugary and sticky foods to protect gums and teeth.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book an appointment at our clinic."
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "Call us now"
+        },
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/banners/general-dentistry.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/banners/general-dentistry.jpg",
+          "srcset": [],
+          "alt": "What is general dentistry?",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "service-hero-img",
+          "loading": "eager",
+          "localPath": "public/assets/images/banners/general-dentistry.jpg",
+          "publicUrl": "/assets/images/banners/general-dentistry.jpg"
+        },
+        {
+          "src": "/assets/images/services/service8.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/services/service8.png",
+          "srcset": [],
+          "alt": "General dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sd-intro-img",
+          "loading": null,
+          "localPath": "public/assets/images/services/service8.png",
+          "publicUrl": "/assets/images/services/service8.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 0
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ]
+  }
+}

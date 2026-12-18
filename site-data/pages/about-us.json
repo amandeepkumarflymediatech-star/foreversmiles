@@ -1,0 +1,1367 @@
+{
+  "url": "https://foreversmiles.in/about-us",
+  "finalUrl": "https://foreversmiles.in/about-us",
+  "route": "/about-us",
+  "slug": "about-us",
+  "status": 200,
+  "inSitemap": true,
+  "rawHtmlPath": "raw-html/about-us.html",
+  "seo": {
+    "lang": "en",
+    "title": "About Forever Smiles Dental Clinic | Best Dentist Clinic in Punjab",
+    "description": "Looking for the best dental clinic in Ludhiana? Meet experienced dentist doctors at Forever Smiles, a trusted dental clinic in Punjab offering best dental care.",
+    "keywords": "Best Dentist in Punjab, Kids Dentist in Mullanpur, Kids Dentist in Jagraon, Dental Clinic Near Me",
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/about-us",
+    "openGraph": {
+      "og:title": "About Forever Smiles Dental Clinic | Dr. Itanshu Goel & Dr. Shifali Goel",
+      "og:description": "Learn about Forever Smiles Dental Clinic & Implant Centre in Mullanpur Dakha, Ludhiana led by MDS specialists Dr. Itanshu Goel and Dr. Shifali Goel."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Looking for the best dental clinic in Ludhiana? Meet experienced dentist doctors at Forever Smiles, a trusted dental clinic in Punjab offering best dental care."
+      },
+      {
+        "name": "keywords",
+        "content": "Best Dentist in Punjab, Kids Dentist in Mullanpur, Kids Dentist in Jagraon, Dental Clinic Near Me"
+      },
+      {
+        "property": "og:title",
+        "content": "About Forever Smiles Dental Clinic | Dr. Itanshu Goel & Dr. Shifali Goel"
+      },
+      {
+        "property": "og:description",
+        "content": "Learn about Forever Smiles Dental Clinic & Implant Centre in Mullanpur Dakha, Ludhiana led by MDS specialists Dr. Itanshu Goel and Dr. Shifali Goel."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/about.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/about-us"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How often should I visit the dentist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You should visit the dentist at least once every 6 months for a routine check and oral cleaning to keep your teeth and gums healthy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are dental treatments painful?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Most dental treatments are comfortable due to modern technology and anaesthesia. Our team also ensures your treatment remains as gentle and pain-free as possible."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does teeth whitening last?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Teeth whitening results can last from 6 months to 2 years, depending on your habits. Avoiding smoking, tea, and coffee, along with proper oral care, helps maintain whitening results for longer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a root canal treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A root canal is a procedure used to treat infection inside the tooth, saving it from removal. It relieves pain, removes infection, and restores the tooth's strength."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are dental aligners better than braces?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aligners are clear, removable, and more discreet compared to traditional braces. However, the ideal option depends on your dental condition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What dental services does Forever Smiles offer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We provide comprehensive dental care, including check-ups, implants, root canals, aligners, and whitening."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is treatment at Forever Smiles safe and hygienic?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we follow strict sterilisation and infection control protocols. All our instruments are properly sterilised, and patient safety always remains our top priority."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer painless and advanced dental treatments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we use advanced technology and modern techniques to make your treatment comfortable and stress-free. Our goal is to ensure every patient receives safe, gentle, and minimally painful dental care."
+            }
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "About Forever Smiles Dental Clinic",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "About Forever Smiles Dental Clinic"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Who We Are"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Our Excellence, Measured in Numbers"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "25+"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "1,100+"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "6+"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "671+"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "What Sets Us Apart?"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Hi- Tech Dentistry"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "World Class Equipment"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Global Expertise"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Safety and Sterilization"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Customer Support"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Long Term Warranties"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Meet Our Experts"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dr. Itanshu Goel"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dr. Shifali Goel"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Cutting Edge Dental Technology"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "CBCT 3D Imaging"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dental Lasers"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Osstem K3 Dental Chair"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Nitrous Oxide (Laughing Gas)"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "3 Shape TRIOS 3"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Internationally Trusted Implant Solutions"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Sterilisation (Melag Germany)"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Awards and Recognition"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Get a Fully Digitized Smile with Us!"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why Choose Forever Smiles Dental Clinic"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "FAQ"
+      }
+    ],
+    "wordCount": 1399,
+    "mainText": "About Forever Smiles Dental Clinic Who We Are Relax. You’re in expert hands. Forget the typical clinical vibe—our waiting area is a peaceful garden oasis. Inside the operatory, we mean business: our dentists bring 15 years of mastery and equip themselves with the most advanced technology available today. We prioritize your comfort just as much as your dental health. At Forever Smiles Dental and Implant Center, we believe every smile deserves expert care and personal attention. Our clinic is dedicated to providing thorough, personalised, and patient-focused dental treatments for kids and adults. Whether it is a routine checkup, cavity care, or advanced procedures such as dental implants and root canal treatments, we ensure every dental treatment is carefully planned and executed, following internationally recognized standards of dental care. Recognized by many patients as the Best Dental Clinic in Ludhiana, we provide complete dental solutions under one roof with a focus on comfort, precision, and long-term oral health. Our other treatments include: Painless Injection System Single Visit R.C.T Digital Crowns (Metal Free) Implants Fix Teeth in 72 Hours Dentures Teeth Whitening Kids Treatment with N2O Inhalation Surgical Procedures with Laser Orthodontic Treatment (Dental Braces) Invisalign Aligners C.B.C.T. for Advanced Diagnosis TMD and Headache Treatment Therapies With highly experienced dentists, modern technology, and meticulous attention to detail, we focus on making our patients’ dental journey smooth and stress-free. At Forever Smiles, your comfort, oral health, and confidence remain our top-notch priority. Our Excellence, Measured in Numbers 25+ Years of Experience 1,100+ Performed Surgeries 6+ Staff Members 671+ Positive Reviews What Sets Us Apart? Hi- Tech Dentistry We use advanced 3D imaging and digital intraoral scanners to ensure precise diagnosis and accurate treatment planning for implants, root canals, and smile design. Our laser dentistry and nitrous oxide sedation provide minimally invasive, painless treatments with maximum comfort. World Class Equipment Our clinic is equipped with the internationally designed Osstem K3 Dental Chair for superior comfort and precision during procedures. We also use Nobel Biocare Implants from Sweden and the W&H Physiodispenser system to ensure safe, accurate, and long-lasting implant results with high success rates. Global Expertise When it comes to best Dental Clinic in Ludhiana, Forever Smiles offers internationally trusted implant treatments designed with precision, safety, and patient comfort in mind. Using advanced implant motor technology and globally recognized implant systems, we ensure accurate placement, faster healing, strong stability, and long-lasting, reliable results. Safety and Sterilization At Forever Smiles, patient safety is our top priority, and we strictly follow international sterilization and hygiene protocols. All instruments are cleaned using advanced ultrasonic technology and sterilized in medical-grade autoclaves to ensure complete protection. Every cycle is monitored for effectiveness, and sealed sterilization pouches are opened in your presence for full transparency. Patients searching for the Best Dental Clinic in Mullanpur often choose Forever Smiles for our strict hygiene standards, advanced technology, and patient-focused dental care. Customer Support Our dedicated customer support team is always ready to assist you with appointments, treatment guidance, and Post-procedure care. With a one-stop dental solution, we ensure clear communication, personalized attention, and quick response to all your queries. From your first consultation to the follow-up visits, we are here to make your dental health journey smooth and stress-free at the best Dental Clinic in Mullanpur. Long Term Warranties With our advanced technology and top-quality materials used in every procedure, we offer long-term warranties that go beyond standard dental treatments. Our commitment to precision, durability, and clinical excellence ensures results you can rely on for years to come. Patients searching for a trusted Dental Clinic Near Me can rely on our experienced team for advanced, patient-focused dental care. Meet Our Experts Dr. Itanshu Goel BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant Training (IHDE Switzerland) Dr. Itanshu Goel is a highly experienced Prosthodontist and Implantologist with expertise in oral implantology. He has previously served as a Senior Consultant at Pancham Hospital, Ludhiana, and Fortis Hospital, New Delhi. With strong clinical expertise and a patient-focused approach, he specializes in dental implants, full-mouth rehabilitation, and advanced restorative treatments. Awarded Fellow of the Academy of Oral Implantology 15+ years of experience specifically in dental implant procedures Special expertise in immediate loading implants Advanced handling of complex implant cases Dr. Shifali Goel BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist Dr. Shifali Goel is a skilled Endodontist known for her precision and gentle care. She has worked as a Senior Consultant at Pancham Hospital, Ludhiana. As a Root Canal Specialist and Gold Medalist, she is dedicated to delivering high-quality, pain-free endodontic treatments using modern techniques and the latest technology. Specializes in endodontic retreatment (complex failed RCT cases) Expertise in microscopic dentistry for high-detail precision Uses advanced rotary endodontics for efficient and comfortable procedures Cutting Edge Dental Technology CBCT 3D Imaging VATECH A9 Dental Lasers DENTSPLY SIRONA Osstem K3 Dental Chair SOUTH KOREA Nitrous Oxide (Laughing Gas) SLIM MASTER CS/AT-SM 3 Shape TRIOS 3 INTRAORAL SCANNER Internationally Trusted Implant Solutions W&H PHYSIODISPENSER Sterilisation (Melag Germany) Awards and Recognition We are proud recipients of the International Healthcare Awards 2018, recognizing our commitment to excellence in dental care. This prestigious achievement reflects our dedication to patient safety and top-notch clinical standards. In a short period of time, we have established our name on the global platform. Patients from nearby areas looking for the Best Dental Clinic in Jagraon trust Forever Smiles for advanced dental treatments, experienced specialists, and high standards of patient care. Get a Fully Digitized Smile with Us! We use advanced 3D imaging and intraoral scanning technology to design your smile with accuracy. The digital process allows us to plan every detail before the treatment begins. This ensures predictable results, a better fit, and a naturally balanced smile. Why Choose Forever Smiles Dental Clinic When it comes to the best Dental Clinic in Ludhiana, Forever Smiles is trusted for its right combination of experience, modern technology, and advanced dental care. As one of Punjab’s leading dental centres, we provide a range of treatments under one roof, with accurate diagnoses and well-planned treatment plans for every patient. When you visit our clinic, you will notice a clean, calm, and welcoming environment. Our waiting area is designed to help you feel relaxed, and our treatment rooms are fully equipped with advanced dental technology. Inside the operatory, our dentists focus on precision, safety, and patient comfort at every step. With over 15 years of clinical experience, our team is committed to using the latest dental techniques and equipment to deliver effective, comfortable treatments. At Forever Smiles, we care not only about your dental health but also about making your entire experience smooth, comfortable, and stress-free. If you are searching online for a trusted Dental Clinic Near Me, Forever Smiles offers advanced, compassionate, and patient-focused dental care for the entire family. FAQ How often should I visit the dentist? You should visit the dentist at least once every 6 months for a routine check and oral cleaning to keep your teeth and gums healthy. Are dental treatments painful? No. Most dental treatments are comfortable due to modern technology and anaesthesia. Our team also ensures your treatment remains as gentle and pain-free as possible. How long does teeth whitening last? Teeth whitening results can last from 6 months to 2 years, depending on your habits. Avoiding smoking, tea, and coffee, along with proper oral care, helps maintain whitening results for longer. What is a root canal treatment? A root canal is a procedure used to treat infection inside the tooth, saving it from removal. It relieves pain, removes infection, and restores the tooth's strength. Are dental aligners better than braces? Aligners are clear, removable, and more discreet compared to traditional braces. Ultimately, the ideal option depends on your dental condition when searching for the best Dental clinic near me. What dental services does Forever Smiles offer? We provide comprehensive dental care, including check-ups, implants, root canals, aligners, and whitening. Is treatment at Forever Smiles safe and hygienic? Yes, we follow strict sterilisation and infection control protocols. All our instruments are properly sterilised, and patient safety always remains our top priority. Do you offer painless and advanced dental treatments? Yes, we use advanced technology and modern techniques to make your treatment comfortable and stress-free. At the best dental clinic in Jagraon, our goal is to ensure every patient receives safe, gentle, and minimally painful dental care.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment About Forever Smiles Dental Clinic Who We Are Relax. You’re in expert hands. Forget the typical clinical vibe—our waiting area is a peaceful garden oasis. Inside the operatory, we mean business: our dentists bring 15 years of mastery and equip themselves with the most advanced technology available today. We prioritize your comfort just as much as your dental health. At Forever Smiles Dental and Implant Center, we believe every smile deserves expert care and personal attention. Our clinic is dedicated to providing thorough, personalised, and patient-focused dental treatments for kids and adults. Whether it is a routine checkup, cavity care, or advanced procedures such as dental implants and root canal treatments, we ensure every dental treatment is carefully planned and executed, following internationally recognized standards of dental care. Recognized by many patients as the Best Dental Clinic in Ludhiana, we provide complete dental solutions under one roof with a focus on comfort, precision, and long-term oral health. Our other treatments include: Painless Injection System Single Visit R.C.T Digital Crowns (Metal Free) Implants Fix Teeth in 72 Hours Dentures Teeth Whitening Kids Treatment with N2O Inhalation Surgical Procedures with Laser Orthodontic Treatment (Dental Braces) Invisalign Aligners C.B.C.T. for Advanced Diagnosis TMD and Headache Treatment Therapies With highly experienced dentists, modern technology, and meticulous attention to detail, we focus on making our patients’ dental journey smooth and stress-free. At Forever Smiles, your comfort, oral health, and confidence remain our top-notch priority. Our Excellence, Measured in Numbers 25+ Years of Experience 1,100+ Performed Surgeries 6+ Staff Members 671+ Positive Reviews What Sets Us Apart? Hi- Tech Dentistry We use advanced 3D imaging and digital intraoral scanners to ensure precise diagnosis and accurate treatment planning for implants, root canals, and smile design. Our laser dentistry and nitrous oxide sedation provide minimally invasive, painless treatments with maximum comfort. World Class Equipment Our clinic is equipped with the internationally designed Osstem K3 Dental Chair for superior comfort and precision during procedures. We also use Nobel Biocare Implants from Sweden and the W&H Physiodispenser system to ensure safe, accurate, and long-lasting implant results with high success rates. Global Expertise When it comes to best Dental Clinic in Ludhiana, Forever Smiles offers internationally trusted implant treatments designed with precision, safety, and patient comfort in mind. Using advanced implant motor technology and globally recognized implant systems, we ensure accurate placement, faster healing, strong stability, and long-lasting, reliable results. Safety and Sterilization At Forever Smiles, patient safety is our top priority, and we strictly follow international sterilization and hygiene protocols. All instruments are cleaned using advanced ultrasonic technology and sterilized in medical-grade autoclaves to ensure complete protection. Every cycle is monitored for effectiveness, and sealed sterilization pouches are opened in your presence for full transparency. Patients searching for the Best Dental Clinic in Mullanpur often choose Forever Smiles for our strict hygiene standards, advanced technology, and patient-focused dental care. Customer Support Our dedicated customer support team is always ready to assist you with appointments, treatment guidance, and Post-procedure care. With a one-stop dental solution, we ensure clear communication, personalized attention, and quick response to all your queries. From your first consultation to the follow-up visits, we are here to make your dental health journey smooth and stress-free at the best Dental Clinic in Mullanpur. Long Term Warranties With our advanced technology and top-quality materials used in every procedure, we offer long-term warranties that go beyond standard dental treatments. Our commitment to precision, durability, and clinical excellence ensures results you can rely on for years to come. Patients searching for a trusted Dental Clinic Near Me can rely on our experienced team for advanced, patient-focused dental care. Meet Our Experts Dr. Itanshu Goel BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant Training (IHDE Switzerland) Dr. Itanshu Goel is a highly experienced Prosthodontist and Implantologist with expertise in oral implantology. He has previously served as a Senior Consultant at Pancham Hospital, Ludhiana, and Fortis Hospital, New Delhi. With strong clinical expertise and a patient-focused approach, he specializes in dental implants, full-mouth rehabilitation, and advanced restorative treatments. Awarded Fellow of the Academy of Oral Implantology 15+ years of experience specifically in dental implant procedures Special expertise in immediate loading implants Advanced handling of complex implant cases Dr. Shifali Goel BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist Dr. Shifali Goel is a skilled Endodontist known for her precision and gentle care. She has worked as a Senior Consultant at Pancham Hospital, Ludhiana. As a Root Canal Specialist and Gold Medalist, she is dedicated to delivering high-quality, pain-free endodontic treatments using modern techniques and the latest technology. Specializes in endodontic retreatment (complex failed RCT cases) Expertise in microscopic dentistry for high-detail precision Uses advanced rotary endodontics for efficient and comfortable procedures Cutting Edge Dental Technology CBCT 3D Imaging VATECH A9 Dental Lasers DENTSPLY SIRONA Osstem K3 Dental Chair SOUTH KOREA Nitrous Oxide (Laughing Gas) SLIM MASTER CS/AT-SM 3 Shape TRIOS 3 INTRAORAL SCANNER Internationally Trusted Implant Solutions W&H PHYSIODISPENSER Sterilisation (Melag Germany) Awards and Recognition We are proud recipients of the International Healthcare Awards 2018, recognizing our commitment to excellence in dental care. This prestigious achievement reflects our dedication to patient safety and top-notch clinical standards. In a short period of time, we have established our name on the global platform. Patients from nearby areas looking for the Best Dental Clinic in Jagraon trust Forever Smiles for advanced dental treatments, experienced specialists, and high standards of patient care. Get a Fully Digitized Smile with Us! We use advanced 3D imaging and intraoral scanning technology to design your smile with accuracy. The digital process allows us to plan every detail before the treatment begins. This ensures predictable results, a better fit, and a naturally balanced smile. Why Choose Forever Smiles Dental Clinic When it comes to the best Dental Clinic in Ludhiana, Forever Smiles is trusted for its right combination of experience, modern technology, and advanced dental care. As one of Punjab’s leading dental centres, we provide a range of treatments under one roof, with accurate diagnoses and well-planned treatment plans for every patient. When you visit our clinic, you will notice a clean, calm, and welcoming environment. Our waiting area is designed to help you feel relaxed, and our treatment rooms are fully equipped with advanced dental technology. Inside the operatory, our dentists focus on precision, safety, and patient comfort at every step. With over 15 years of clinical experience, our team is committed to using the latest dental techniques and equipment to deliver effective, comfortable treatments. At Forever Smiles, we care not only about your dental health but also about making your entire experience smooth, comfortable, and stress-free. If you are searching online for a trusted Dental Clinic Near Me, Forever Smiles offers advanced, compassionate, and patient-focused dental care for the entire family. FAQ How often should I visit the dentist? You should visit the dentist at least once every 6 months for a routine check and oral cleaning to keep your teeth and gums healthy. Are dental treatments painful? No. Most dental treatments are comfortable due to modern technology and anaesthesia. Our team also ensures your treatment remains as gentle and pain-free as possible. How long does teeth whitening last? Teeth whitening results can last from 6 months to 2 years, depending on your habits. Avoiding smoking, tea, and coffee, along with proper oral care, helps maintain whitening results for longer. What is a root canal treatment? A root canal is a procedure used to treat infection inside the tooth, saving it from removal. It relieves pain, removes infection, and restores the tooth's strength. Are dental aligners better than braces? Aligners are clear, removable, and more discreet compared to traditional braces. Ultimately, the ideal option depends on your dental condition when searching for the best Dental clinic near me. What dental services does Forever Smiles offer? We provide comprehensive dental care, including check-ups, implants, root canals, aligners, and whitening. Is treatment at Forever Smiles safe and hygienic? Yes, we follow strict sterilisation and infection control protocols. All our instruments are properly sterilised, and patient safety always remains our top priority. Do you offer painless and advanced dental treatments? Yes, we use advanced technology and modern techniques to make your treatment comfortable and stress-free. At the best dental clinic in Jagraon, our goal is to ensure every patient receives safe, gentle, and minimally painful dental care. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "about-results-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Who We Are"
+          }
+        ],
+        "paragraphs": [
+          "Relax. You’re in expert hands.",
+          "Forget the typical clinical vibe—our waiting area is a peaceful garden oasis. Inside the operatory, we mean business: our dentists bring 15 years of mastery and equip themselves with the most advanced technology available today. We prioritize your comfort just as much as your dental health.",
+          "At Forever Smiles Dental and Implant Center, we believe every smile deserves expert care and personal attention. Our clinic is dedicated to providing thorough, personalised, and patient-focused dental treatments for kids and adults. Whether it is a routine checkup, cavity care, or advanced procedures such as dental implants and root canal treatments, we ensure every dental treatment is carefully planned and executed, following internationally recognized standards of dental care. Recognized by many patients as the Best Dental Clinic in Ludhiana, we provide complete dental solutions under one roof with a focus on comfort, precision, and long-term oral health.",
+          "Our other treatments include:",
+          "With highly experienced dentists, modern technology, and meticulous attention to detail, we focus on making our patients’ dental journey smooth and stress-free. At Forever Smiles, your comfort, oral health, and confidence remain our top-notch priority."
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "Painless Injection System",
+              "Single Visit R.C.T",
+              "Digital Crowns (Metal Free)",
+              "Implants",
+              "Fix Teeth in 72 Hours",
+              "Dentures",
+              "Teeth Whitening",
+              "Kids Treatment with N2O Inhalation",
+              "Surgical Procedures with Laser",
+              "Orthodontic Treatment (Dental Braces)",
+              "Invisalign Aligners",
+              "C.B.C.T. for Advanced Diagnosis",
+              "TMD and Headache Treatment Therapies"
+            ]
+          }
+        ],
+        "images": [],
+        "links": [],
+        "text": "Who We Are Relax. You’re in expert hands. Forget the typical clinical vibe—our waiting area is a peaceful garden oasis. Inside the operatory, we mean business: our dentists bring 15 years of mastery and equip themselves with the most advanced technology available today. We prioritize your comfort just as much as your dental health. At Forever Smiles Dental and Implant Center, we believe every smile deserves expert care and personal attention. Our clinic is dedicated to providing thorough, personalised, and patient-focused dental treatments for kids and adults. Whether it is a routine checkup, cavity care, or advanced procedures such as dental implants and root canal treatments, we ensure every dental treatment is carefully planned and executed, following internationally recognized standards of dental care. Recognized by many patients as the Best Dental Clinic in Ludhiana, we provide complete dental solutions under one roof with a focus on comfort, precision, and long-term oral health. Our other treatments include: Painless Injection System Single Visit R.C.T Digital Crowns (Metal Free) Implants Fix Teeth in 72 Hours Dentures Teeth Whitening Kids Treatment with N2O Inhalation Surgical Procedures with Laser Orthodontic Treatment (Dental Braces) Invisalign Aligners C.B.C.T. for Advanced Diagnosis TMD and Headache Treatment Therapies With highly experienced dentists, modern technology, and meticulous attention to detail, we focus on making our patients’ dental journey smooth and stress-free. At Forever Smiles, your comfort, oral health, and confidence remain our top-notch priority.",
+        "html": "<section class=\"about-results-section\">\n      <div class=\"container about-results-wrap\">\n        <h2 class=\"heading\">Who We Are</h2>\n\n        <div class=\"about-results-grid\">\n          <div class=\"about-results-col\">\n            <p class=\"about-results-text about-results-text-dropcap\">\n              Relax. You’re in expert hands.\n            </p>\n            <p class=\"about-results-text\">\n              Forget the typical clinical vibe—our waiting area is a peaceful\n              garden oasis. Inside the operatory, we mean business: our\n              dentists bring 15 years of mastery and equip themselves with the\n              most advanced technology available today. We prioritize your\n              comfort just as much as your dental health.\n            </p>\n            <p class=\"about-results-text\">\n              At Forever Smiles Dental and Implant Center, we believe every\n              smile deserves expert care and personal attention. Our clinic is\n              dedicated to providing thorough, personalised, and\n              patient-focused dental treatments for kids and adults. Whether\n              it is a routine checkup, cavity care, or advanced procedures\n              such as dental implants and root canal treatments, we ensure\n              every dental treatment is carefully planned and executed,\n              following internationally recognized standards of dental care.\n              Recognized by many patients as the\n              <strong>Best Dental Clinic in Ludhiana</strong>, we provide\n              complete dental solutions under one roof with a focus on\n              comfort, precision, and long-term oral health.\n            </p>\n          </div>\n\n          <div class=\"about-results-col about-results-col--treatments\">\n            <p class=\"about-results-text about-results-text-muted\">\n              Our other treatments include:\n            </p>\n            <ul class=\"about-results-list\">\n              <li>Painless Injection System</li>\n              <li>Single Visit R.C.T</li>\n              <li>Digital Crowns (Metal Free)</li>\n              <li>Implants</li>\n              <li>Fix Teeth in 72 Hours</li>\n              <li>Dentures</li>\n              <li>Teeth Whitening</li>\n              <li>Kids Treatment with N2O Inhalation</li>\n              <li>Surgical Procedures with Laser</li>\n              <li>Orthodontic Treatment (Dental Braces)</li>\n              <li>Invisalign Aligners</li>\n              <li>C.B.C.T. for Advanced Diagnosis</li>\n              <li>TMD and Headache Treatment Therapies</li>\n            </ul>\n            <p class=\"about-results-text about-results-note\">\n              With highly experienced dentists, modern technology, and\n              meticulous attention to detail, we focus on making our patients’\n              dental journey smooth and stress-free. At Forever Smiles, your\n              comfort, oral health, and confidence remain our top-notch\n              priority.\n            </p>\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "about-numbers-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Our Excellence, Measured in Numbers"
+          },
+          {
+            "tag": "h3",
+            "text": "25+"
+          },
+          {
+            "tag": "h3",
+            "text": "1,100+"
+          },
+          {
+            "tag": "h3",
+            "text": "6+"
+          },
+          {
+            "tag": "h3",
+            "text": "671+"
+          }
+        ],
+        "paragraphs": [
+          "Years of Experience",
+          "Performed Surgeries",
+          "Staff Members",
+          "Positive Reviews"
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/stats1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats1.png",
+            "alt": "Years of experience"
+          },
+          {
+            "src": "/assets/images/stats2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats2.png",
+            "alt": "Performed surgeries"
+          },
+          {
+            "src": "/assets/images/stats3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats3.png",
+            "alt": "Staff members"
+          },
+          {
+            "src": "/assets/images/stats4.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats4.png",
+            "alt": "Positive reviews"
+          }
+        ],
+        "links": [],
+        "text": "Our Excellence, Measured in Numbers 25+ Years of Experience 1,100+ Performed Surgeries 6+ Staff Members 671+ Positive Reviews",
+        "html": "<section class=\"about-numbers-section\">\n      <div class=\"container about-numbers-wrap\">\n        <h2 class=\"heading white\">\n          Our Excellence, <br>Measured in Numbers\n        </h2>\n\n        <div class=\"about-numbers-grid\">\n          <article class=\"about-number-card\">\n            <img src=\"/assets/images/stats1.png\" alt=\"Years of experience\" class=\"about-number-icon\">\n            <h3 class=\"about-number-value\">25+</h3>\n            <p class=\"about-number-label\">Years of Experience</p>\n          </article>\n\n          <article class=\"about-number-card\">\n            <img src=\"/assets/images/stats2.png\" alt=\"Performed surgeries\" class=\"about-number-icon\">\n            <h3 class=\"about-number-value\">1,100+</h3>\n            <p class=\"about-number-label\">Performed Surgeries</p>\n          </article>\n\n          <article class=\"about-number-card\">\n            <img src=\"/assets/images/stats3.png\" alt=\"Staff members\" class=\"about-number-icon\">\n            <h3 class=\"about-number-value\">6+</h3>\n            <p class=\"about-number-label\">Staff Members</p>\n          </article>\n\n          <article class=\"about-number-card\">\n            <img src=\"/assets/images/stats4.png\" alt=\"Positive reviews\" class=\"about-number-icon\">\n            <h3 class=\"about-number-value\">671+</h3>\n            <p class=\"about-number-label\">Positive Reviews</p>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "id": null,
+        "className": "about-excellence-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "What Sets Us Apart?"
+          },
+          {
+            "tag": "h3",
+            "text": "Hi- Tech Dentistry"
+          },
+          {
+            "tag": "h3",
+            "text": "World Class Equipment"
+          },
+          {
+            "tag": "h3",
+            "text": "Global Expertise"
+          },
+          {
+            "tag": "h3",
+            "text": "Safety and Sterilization"
+          },
+          {
+            "tag": "h3",
+            "text": "Customer Support"
+          },
+          {
+            "tag": "h3",
+            "text": "Long Term Warranties"
+          }
+        ],
+        "paragraphs": [
+          "We use advanced 3D imaging and digital intraoral scanners to ensure precise diagnosis and accurate treatment planning for implants, root canals, and smile design. Our laser dentistry and nitrous oxide sedation provide minimally invasive, painless treatments with maximum comfort.",
+          "Our clinic is equipped with the internationally designed Osstem K3 Dental Chair for superior comfort and precision during procedures. We also use Nobel Biocare Implants from Sweden and the W&H Physiodispenser system to ensure safe, accurate, and long-lasting implant results with high success rates.",
+          "When it comes to best Dental Clinic in Ludhiana, Forever Smiles offers internationally trusted implant treatments designed with precision, safety, and patient comfort in mind. Using advanced implant motor technology and globally recognized implant systems, we ensure accurate placement, faster healing, strong stability, and long-lasting, reliable results.",
+          "At Forever Smiles, patient safety is our top priority, and we strictly follow international sterilization and hygiene protocols. All instruments are cleaned using advanced ultrasonic technology and sterilized in medical-grade autoclaves to ensure complete protection. Every cycle is monitored for effectiveness, and sealed sterilization pouches are opened in your presence for full transparency. Patients searching for the Best Dental Clinic in Mullanpur often choose Forever Smiles for our strict hygiene standards, advanced technology, and patient-focused dental care.",
+          "Our dedicated customer support team is always ready to assist you with appointments, treatment guidance, and Post-procedure care. With a one-stop dental solution, we ensure clear communication, personalized attention, and quick response to all your queries. From your first consultation to the follow-up visits, we are here to make your dental health journey smooth and stress-free at the best Dental Clinic in Mullanpur.",
+          "With our advanced technology and top-quality materials used in every procedure, we offer long-term warranties that go beyond standard dental treatments. Our commitment to precision, durability, and clinical excellence ensures results you can rely on for years to come. Patients searching for a trusted Dental Clinic Near Me can rely on our experienced team for advanced, patient-focused dental care."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/ex1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+            "alt": "Hi-Tech Dentistry"
+          },
+          {
+            "src": "/assets/images/ex1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+            "alt": "World-class Equipment"
+          },
+          {
+            "src": "/assets/images/ex1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+            "alt": "Global Expertise"
+          },
+          {
+            "src": "/assets/images/ex1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+            "alt": "Safety and Sterilization"
+          },
+          {
+            "src": "/assets/images/ex1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+            "alt": "Customer Support"
+          },
+          {
+            "src": "/assets/images/ex1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+            "alt": "Long-term Warranties"
+          }
+        ],
+        "links": [],
+        "text": "What Sets Us Apart? Hi- Tech Dentistry We use advanced 3D imaging and digital intraoral scanners to ensure precise diagnosis and accurate treatment planning for implants, root canals, and smile design. Our laser dentistry and nitrous oxide sedation provide minimally invasive, painless treatments with maximum comfort. World Class Equipment Our clinic is equipped with the internationally designed Osstem K3 Dental Chair for superior comfort and precision during procedures. We also use Nobel Biocare Implants from Sweden and the W&H Physiodispenser system to ensure safe, accurate, and long-lasting implant results with high success rates. Global Expertise When it comes to best Dental Clinic in Ludhiana, Forever Smiles offers internationally trusted implant treatments designed with precision, safety, and patient comfort in mind. Using advanced implant motor technology and globally recognized implant systems, we ensure accurate placement, faster healing, strong stability, and long-lasting, reliable results. Safety and Sterilization At Forever Smiles, patient safety is our top priority, and we strictly follow international sterilization and hygiene protocols. All instruments are cleaned using advanced ultrasonic technology and sterilized in medical-grade autoclaves to ensure complete protection. Every cycle is monitored for effectiveness, and sealed sterilization pouches are opened in your presence for full transparency. Patients searching for the Best Dental Clinic in Mullanpur often choose Forever Smiles for our strict hygiene standards, advanced technology, and patient-focused dental care. Customer Support Our dedicated customer support team is always ready to assist you with appointments, treatment guidance, and Post-procedure care. With a one-stop dental solution, we ensure clear communication, personalized attention, and quick response to all your queries. From your first consultation to the follow-up visits, we are here to make your dental health journey smooth and stress-free at the best Dental Clinic in Mullanpur. Long Term Warranties With our advanced technology and top-quality materials used in every procedure, we offer long-term warranties that go beyond standard dental treatments. Our commitment to precision, durability, and clinical excellence ensures results you can rely on for years to come. Patients searching for a trusted Dental Clinic Near Me can rely on our experienced team for advanced, patient-focused dental care.",
+        "html": "<section class=\"about-excellence-section\">\n      <div class=\"container about-excellence-wrap\">\n        <h2 class=\"heading\">\n          What Sets Us Apart?\n          <!-- <br />Expertise and Artistry -->\n        </h2>\n\n        <div class=\"about-excellence-grid\">\n          <article class=\"about-excellence-card\">\n            <div class=\"about-excellence-icon-wrap\">\n              <img src=\"/assets/images/ex1.png\" alt=\"Hi-Tech Dentistry\" class=\"about-excellence-icon\">\n            </div>\n            <div class=\"about-excellence-content\">\n              <h3 class=\"about-excellence-card-title\">Hi- Tech Dentistry</h3>\n              <p class=\"about-excellence-card-text\">\n                We use advanced 3D imaging and digital intraoral scanners to\n                ensure precise diagnosis and accurate treatment planning for\n                implants, root canals, and smile design. Our laser dentistry\n                and nitrous oxide sedation provide minimally invasive,\n                painless treatments with maximum comfort.\n              </p>\n            </div>\n          </article>\n\n          <article class=\"about-excellence-card\">\n            <div class=\"about-excellence-icon-wrap\">\n              <img src=\"/assets/images/ex1.png\" alt=\"World-class Equipment\" class=\"about-excellence-icon\">\n            </div>\n            <div class=\"about-excellence-content\">\n              <h3 class=\"about-excellence-card-title\">\n                World Class Equipment\n              </h3>\n              <p class=\"about-excellence-card-text\">\n                Our clinic is equipped with the internationally designed\n                Osstem K3 Dental Chair for superior comfort and precision\n                during procedures. We also use Nobel Biocare Implants from\n                Sweden and the W&amp;H Physiodispenser system to ensure safe,\n                accurate, and long-lasting implant results with high success\n                rates.\n              </p>\n            </div>\n          </article>\n\n          <article class=\"about-excellence-card\">\n            <div class=\"about-excellence-icon-wrap\">\n              <img src=\"/assets/images/ex1.png\" alt=\"Global Expertise\" class=\"about-excellence-icon\">\n            </div>\n            <div class=\"about-excellence-content\">\n              <h3 class=\"about-excellence-card-title\">Global Expertise</h3>\n              <p class=\"about-excellence-card-text\">\n                When it comes to\n                <strong>best Dental Clinic in Ludhiana</strong>, Forever\n                Smiles offers internationally trusted implant treatments\n                designed with precision, safety, and patient comfort in mind.\n                Using advanced implant motor technology and globally\n                recognized implant systems, we ensure accurate placement,\n                faster healing, strong stability, and long-lasting, reliable\n                results.\n              </p>\n            </div>\n          </article>\n\n          <article class=\"about-excellence-card\">\n            <div class=\"about-excellence-icon-wrap\">\n              <img src=\"/assets/images/ex1.png\" alt=\"Safety and Sterilization\" class=\"about-excellence-icon\">\n            </div>\n            <div class=\"about-excellence-content\">\n              <h3 class=\"about-excellence-card-title\">\n                Safety and Sterilization\n              </h3>\n              <p class=\"about-excellence-card-text\">\n                At Forever Smiles, patient safety is our top priority, and we\n                strictly follow international sterilization and hygiene\n                protocols. All instruments are cleaned using advanced\n                ultrasonic technology and sterilized in medical-grade\n                autoclaves to ensure complete protection. Every cycle is\n                monitored for effectiveness, and sealed sterilization pouches\n                are opened in your presence for full transparency. Patients\n                searching for the\n                <strong>Best Dental Clinic in Mullanpur</strong> often choose\n                Forever Smiles for our strict hygiene standards, advanced\n                technology, and patient-focused dental care.\n              </p>\n            </div>\n          </article>\n\n          <article class=\"about-excellence-card\">\n            <div class=\"about-excellence-icon-wrap\">\n              <img src=\"/assets/images/ex1.png\" alt=\"Customer Support\" class=\"about-excellence-icon\">\n            </div>\n            <div class=\"about-excellence-content\">\n              <h3 class=\"about-excellence-card-title\">Customer Support</h3>\n              <p class=\"about-excellence-card-text\">\n                Our dedicated customer support team is always ready to assist\n                you with appointments, treatment guidance, and Post-procedure\n                care. With a one-stop dental solution, we ensure clear\n                communication, personalized attention, and quick response to\n                all your queries. From your first consultation to the\n                follow-up visits, we are here to make your dental health\n                journey smooth and stress-free at the\n                <strong>best Dental Clinic in Mullanpur</strong>.\n              </p>\n            </div>\n          </article>\n\n          <article class=\"about-excellence-card\">\n            <div class=\"about-excellence-icon-wrap\">\n              <img src=\"/assets/images/ex1.png\" alt=\"Long-term Warranties\" class=\"about-excellence-icon\">\n            </div>\n            <div class=\"about-excellence-content\">\n              <h3 class=\"about-excellence-card-title\">\n                Long Term Warranties\n              </h3>\n              <p class=\"about-excellence-card-text\">\n                With our advanced technology and top-quality materials used in\n                every procedure, we offer long-term warranties that go beyond\n                standard dental treatments. Our commitment to precision,\n                durability, and clinical excellence ensures results you can\n                rely on for years to come. Patients searching for a trusted\n                <strong>Dental Clinic Near Me</strong> can rely on our\n                experienced team for advanced, patient-focused dental care.\n              </p>\n            </div>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "about-doctors-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Meet Our Experts"
+          },
+          {
+            "tag": "h3",
+            "text": "Dr. Itanshu Goel"
+          },
+          {
+            "tag": "h3",
+            "text": "Dr. Shifali Goel"
+          }
+        ],
+        "paragraphs": [
+          "BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant Training (IHDE Switzerland)",
+          "Dr. Itanshu Goel is a highly experienced Prosthodontist and Implantologist with expertise in oral implantology. He has previously served as a Senior Consultant at Pancham Hospital, Ludhiana, and Fortis Hospital, New Delhi. With strong clinical expertise and a patient-focused approach, he specializes in dental implants, full-mouth rehabilitation, and advanced restorative treatments.",
+          "BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist",
+          "Dr. Shifali Goel is a skilled Endodontist known for her precision and gentle care. She has worked as a Senior Consultant at Pancham Hospital, Ludhiana. As a Root Canal Specialist and Gold Medalist, she is dedicated to delivering high-quality, pain-free endodontic treatments using modern techniques and the latest technology."
+        ],
+        "lists": [
+          {
+            "type": "ul",
+            "items": [
+              "Awarded Fellow of the Academy of Oral Implantology",
+              "15+ years of experience specifically in dental implant procedures",
+              "Special expertise in immediate loading implants",
+              "Advanced handling of complex implant cases"
+            ]
+          },
+          {
+            "type": "ul",
+            "items": [
+              "Specializes in endodontic retreatment (complex failed RCT cases)",
+              "Expertise in microscopic dentistry for high-detail precision",
+              "Uses advanced rotary endodontics for efficient and comfortable procedures"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/images/doctor-1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/doctor-1.png",
+            "alt": "Dr. Itanshu Goel"
+          },
+          {
+            "src": "/assets/images/doctor-2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/doctor-2.png",
+            "alt": "Dr. Shifali Goel"
+          }
+        ],
+        "links": [],
+        "text": "Meet Our Experts Dr. Itanshu Goel BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant Training (IHDE Switzerland) Dr. Itanshu Goel is a highly experienced Prosthodontist and Implantologist with expertise in oral implantology. He has previously served as a Senior Consultant at Pancham Hospital, Ludhiana, and Fortis Hospital, New Delhi. With strong clinical expertise and a patient-focused approach, he specializes in dental implants, full-mouth rehabilitation, and advanced restorative treatments. Awarded Fellow of the Academy of Oral Implantology 15+ years of experience specifically in dental implant procedures Special expertise in immediate loading implants Advanced handling of complex implant cases Dr. Shifali Goel BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist Dr. Shifali Goel is a skilled Endodontist known for her precision and gentle care. She has worked as a Senior Consultant at Pancham Hospital, Ludhiana. As a Root Canal Specialist and Gold Medalist, she is dedicated to delivering high-quality, pain-free endodontic treatments using modern techniques and the latest technology. Specializes in endodontic retreatment (complex failed RCT cases) Expertise in microscopic dentistry for high-detail precision Uses advanced rotary endodontics for efficient and comfortable procedures",
+        "html": "<section class=\"about-doctors-section\">\n      <div class=\"container about-doctors-wrap\">\n        <h2 class=\"heading\">Meet Our Experts</h2>\n\n        <div class=\"about-doctors-grid\">\n          <article class=\"about-doctor-card\">\n            <div class=\"about-doctor-image-wrap\">\n              <img src=\"/assets/images/doctor-1.png\" alt=\"Dr. Itanshu Goel\" class=\"about-doctor-image\">\n            </div>\n\n            <div class=\"about-doctor-info\">\n              <h3 class=\"about-doctor-name\">Dr. Itanshu Goel</h3>\n              <p class=\"about-doctor-role\">\n                BDS, MDS (Prosthodontics &amp; Implantology)<br>\n                Advanced Oral Implantology (ILAPEO University, Brazil)<br>\n                Advanced Basal Implant Training (IHDE Switzerland)\n              </p>\n              <p class=\"about-doctor-text\">\n                Dr. Itanshu Goel is a highly experienced Prosthodontist and\n                Implantologist with expertise in oral implantology. He has\n                previously served as a Senior Consultant at Pancham Hospital,\n                Ludhiana, and Fortis Hospital, New Delhi. With strong clinical\n                expertise and a patient-focused approach, he specializes in\n                dental implants, full-mouth rehabilitation, and advanced\n                restorative treatments.\n              </p>\n              <ul class=\"about-doctor-points\">\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  Awarded Fellow of the Academy of Oral Implantology\n                </li>\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  15+ years of experience specifically in dental implant\n                  procedures\n                </li>\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  Special expertise in immediate loading implants\n                </li>\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  Advanced handling of complex implant cases\n                </li>\n              </ul>\n            </div>\n          </article>\n\n          <article class=\"about-doctor-card\">\n            <div class=\"about-doctor-image-wrap\">\n              <img src=\"/assets/images/doctor-2.png\" alt=\"Dr. Shifali Goel\" class=\"about-doctor-image\">\n            </div>\n\n            <div class=\"about-doctor-info\">\n              <h3 class=\"about-doctor-name\">Dr. Shifali Goel</h3>\n              <p class=\"about-doctor-role\">\n                BDS, MDS (Endodontics)<br>\n                Gold Medalist<br>\n                Root Canal Specialist\n              </p>\n              <p class=\"about-doctor-text\">\n                Dr. Shifali Goel is a skilled Endodontist known for her\n                precision and gentle care. She has worked as a Senior\n                Consultant at Pancham Hospital, Ludhiana. As a Root Canal\n                Specialist and Gold Medalist, she is dedicated to delivering\n                high-quality, pain-free endodontic treatments using modern\n                techniques and the latest technology.\n              </p>\n              <ul class=\"about-doctor-points\">\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  Specializes in endodontic retreatment (complex failed RCT\n                  cases)\n                </li>\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  Expertise in microscopic dentistry for high-detail precision\n                </li>\n                <li>\n                  <span class=\"about-point-icon\"><i class=\"fas fa-check\"></i></span>\n                  Uses advanced rotary endodontics for efficient and\n                  comfortable procedures\n                </li>\n              </ul>\n            </div>\n          </article>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "about-technologies",
+        "className": "about-tech-carousel-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Cutting Edge Dental Technology"
+          },
+          {
+            "tag": "h3",
+            "text": "CBCT 3D Imaging"
+          },
+          {
+            "tag": "h3",
+            "text": "Dental Lasers"
+          },
+          {
+            "tag": "h3",
+            "text": "Osstem K3 Dental Chair"
+          },
+          {
+            "tag": "h3",
+            "text": "Nitrous Oxide (Laughing Gas)"
+          },
+          {
+            "tag": "h3",
+            "text": "3 Shape TRIOS 3"
+          },
+          {
+            "tag": "h3",
+            "text": "Internationally Trusted Implant Solutions"
+          },
+          {
+            "tag": "h3",
+            "text": "Sterilisation (Melag Germany)"
+          }
+        ],
+        "paragraphs": [],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/technologies/techonologies1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies1.png",
+            "alt": "CBCT 3D Imaging"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies2.png",
+            "alt": "Dental Lasers"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies3.png",
+            "alt": "Osstem K3 Dental Chair"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies4.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies4.png",
+            "alt": "Nitrous oxide sedation unit"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies5.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies5.png",
+            "alt": "3 Shape TRIOS 3 intraoral scanner"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies6.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies6.png",
+            "alt": "Dental implant component"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies7.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies7.png",
+            "alt": "Sterilisation autoclave machine"
+          }
+        ],
+        "links": [],
+        "text": "Cutting Edge Dental Technology CBCT 3D Imaging VATECH A9 Dental Lasers DENTSPLY SIRONA Osstem K3 Dental Chair SOUTH KOREA Nitrous Oxide (Laughing Gas) SLIM MASTER CS/AT-SM 3 Shape TRIOS 3 INTRAORAL SCANNER Internationally Trusted Implant Solutions W&H PHYSIODISPENSER Sterilisation (Melag Germany)",
+        "html": "<section class=\"about-tech-carousel-section\" id=\"about-technologies\">\n      <div class=\"container\">\n        <h2 class=\"about-tech-carousel-title\">\n          Cutting<br>\n          Edge Dental Technology\n        </h2>\n\n        <div class=\"about-tech-carousel owl-carousel\">\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">CBCT 3D Imaging</h3>\n            <span class=\"about-tech-card-tag\">VATECH A9</span>\n            <img src=\"/assets/images/technologies/techonologies1.png\" alt=\"CBCT 3D Imaging\" class=\"about-tech-card-image\">\n          </article>\n\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">Dental Lasers</h3>\n            <span class=\"about-tech-card-tag\">DENTSPLY SIRONA</span>\n            <img src=\"/assets/images/technologies/techonologies2.png\" alt=\"Dental Lasers\" class=\"about-tech-card-image\">\n          </article>\n\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">Osstem K3 Dental Chair</h3>\n            <span class=\"about-tech-card-tag\">SOUTH KOREA</span>\n            <img src=\"/assets/images/technologies/techonologies3.png\" alt=\"Osstem K3 Dental Chair\" class=\"about-tech-card-image\">\n          </article>\n\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">\n              Nitrous Oxide (Laughing Gas)\n            </h3>\n            <span class=\"about-tech-card-tag\">SLIM MASTER CS/AT-SM</span>\n            <img src=\"/assets/images/technologies/techonologies4.png\" alt=\"Nitrous oxide sedation unit\" class=\"about-tech-card-image\">\n          </article>\n\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">3 Shape TRIOS 3</h3>\n            <span class=\"about-tech-card-tag\">INTRAORAL SCANNER</span>\n            <img src=\"/assets/images/technologies/techonologies5.png\" alt=\"3 Shape TRIOS 3 intraoral scanner\" class=\"about-tech-card-image\">\n          </article>\n\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">\n              Internationally Trusted Implant Solutions\n            </h3>\n            <span class=\"about-tech-card-tag\">W&amp;H PHYSIODISPENSER</span>\n\n            <img src=\"/assets/images/technologies/techonologies6.png\" alt=\"Dental implant component\" class=\"about-tech-card-image\">\n          </article>\n\n          <article class=\"about-tech-card\">\n            <h3 class=\"about-tech-card-title\">\n              Sterilisation (Melag Germany)\n            </h3>\n            <img src=\"/assets/images/technologies/techonologies7.png\" alt=\"Sterilisation autoclave machine\" class=\"about-tech-card-image\">\n          </article>\n        </div>\n        <div class=\"about-tech-carousel-nav\"></div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": null,
+        "className": "about-awards-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Awards and Recognition"
+          },
+          {
+            "tag": "h3",
+            "text": "Get a Fully Digitized Smile with Us!"
+          }
+        ],
+        "paragraphs": [
+          "We are proud recipients of the International Healthcare Awards 2018, recognizing our commitment to excellence in dental care. This prestigious achievement reflects our dedication to patient safety and top-notch clinical standards. In a short period of time, we have established our name on the global platform. Patients from nearby areas looking for the Best Dental Clinic in Jagraon trust Forever Smiles for advanced dental treatments, experienced specialists, and high standards of patient care.",
+          "We use advanced 3D imaging and intraoral scanning technology to design your smile with accuracy. The digital process allows us to plan every detail before the treatment begins. This ensures predictable results, a better fit, and a naturally balanced smile."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/about-award.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/about-award.png",
+            "alt": "Forever Smiles award ceremony"
+          }
+        ],
+        "links": [],
+        "text": "Awards and Recognition We are proud recipients of the International Healthcare Awards 2018, recognizing our commitment to excellence in dental care. This prestigious achievement reflects our dedication to patient safety and top-notch clinical standards. In a short period of time, we have established our name on the global platform. Patients from nearby areas looking for the Best Dental Clinic in Jagraon trust Forever Smiles for advanced dental treatments, experienced specialists, and high standards of patient care. Get a Fully Digitized Smile with Us! We use advanced 3D imaging and intraoral scanning technology to design your smile with accuracy. The digital process allows us to plan every detail before the treatment begins. This ensures predictable results, a better fit, and a naturally balanced smile.",
+        "html": "<section class=\"about-awards-section\">\n      <div class=\"container about-awards-wrap\">\n        <div class=\"about-awards-content\">\n          <div class=\"about-awards-block\">\n            <h2 class=\"heading nocenter\">Awards and Recognition</h2>\n            <p class=\"about-awards-text\">\n              We are proud recipients of the International Healthcare Awards\n              2018, recognizing our commitment to excellence in dental care.\n              This prestigious achievement reflects our dedication to patient\n              safety and top-notch clinical standards. In a short period of\n              time, we have established our name on the global platform.\n              Patients from nearby areas looking for the\n              <strong>Best Dental Clinic in Jagraon</strong> trust Forever\n              Smiles for advanced dental treatments, experienced specialists,\n              and high standards of patient care.\n            </p>\n          </div>\n\n          <div class=\"about-awards-divider\"></div>\n\n          <div class=\"about-awards-block\">\n            <h3 class=\"heading nocenter\">\n              Get a Fully Digitized Smile<br>\n              with Us!\n            </h3>\n            <p class=\"about-awards-text\">\n              We use advanced 3D imaging and intraoral scanning technology to\n              design your smile with accuracy. The digital process allows us\n              to plan every detail before the treatment begins. This ensures\n              predictable results, a better fit, and a naturally balanced\n              smile.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"about-awards-image-wrap\">\n          <img src=\"/assets/images/about-award.png\" alt=\"Forever Smiles award ceremony\" class=\"about-awards-image\">\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": null,
+        "className": "about-why-gallery-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why Choose Forever Smiles Dental Clinic"
+          }
+        ],
+        "paragraphs": [
+          "When it comes to the best Dental Clinic in Ludhiana, Forever Smiles is trusted for its right combination of experience, modern technology, and advanced dental care. As one of Punjab’s leading dental centres, we provide a range of treatments under one roof, with accurate diagnoses and well-planned treatment plans for every patient.",
+          "When you visit our clinic, you will notice a clean, calm, and welcoming environment. Our waiting area is designed to help you feel relaxed, and our treatment rooms are fully equipped with advanced dental technology. Inside the operatory, our dentists focus on precision, safety, and patient comfort at every step.",
+          "With over 15 years of clinical experience, our team is committed to using the latest dental techniques and equipment to deliver effective, comfortable treatments. At Forever Smiles, we care not only about your dental health but also about making your entire experience smooth, comfortable, and stress-free.",
+          "If you are searching online for a trusted Dental Clinic Near Me, Forever Smiles offers advanced, compassionate, and patient-focused dental care for the entire family."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/why-1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-1.png",
+            "alt": "Clinic chair and setup"
+          },
+          {
+            "src": "/assets/images/why-2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-2.png",
+            "alt": "Clinic hallway"
+          },
+          {
+            "src": "/assets/images/why-3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-3.png",
+            "alt": "Doctor performing dental procedure"
+          },
+          {
+            "src": "/assets/images/why-4.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-4.png",
+            "alt": "Clinic reception area"
+          },
+          {
+            "src": "/assets/images/why-5.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-5.png",
+            "alt": "Forever Smiles building exterior"
+          }
+        ],
+        "links": [],
+        "text": "Why Choose Forever Smiles Dental Clinic When it comes to the best Dental Clinic in Ludhiana, Forever Smiles is trusted for its right combination of experience, modern technology, and advanced dental care. As one of Punjab’s leading dental centres, we provide a range of treatments under one roof, with accurate diagnoses and well-planned treatment plans for every patient. When you visit our clinic, you will notice a clean, calm, and welcoming environment. Our waiting area is designed to help you feel relaxed, and our treatment rooms are fully equipped with advanced dental technology. Inside the operatory, our dentists focus on precision, safety, and patient comfort at every step. With over 15 years of clinical experience, our team is committed to using the latest dental techniques and equipment to deliver effective, comfortable treatments. At Forever Smiles, we care not only about your dental health but also about making your entire experience smooth, comfortable, and stress-free. If you are searching online for a trusted Dental Clinic Near Me, Forever Smiles offers advanced, compassionate, and patient-focused dental care for the entire family.",
+        "html": "<section class=\"about-why-gallery-section\">\n      <div class=\"container about-why-gallery-wrap\">\n        <h2 class=\"heading\">\n          Why Choose Forever Smiles<br>\n          Dental Clinic\n        </h2>\n\n        <p class=\"about-why-gallery-text\">\n          When it comes to the\n          <strong>best Dental Clinic in Ludhiana</strong>, Forever Smiles is\n          trusted for its right combination of experience, modern technology,\n          and advanced dental care. As one of Punjab’s leading dental centres,\n          we provide a range of treatments under one roof, with accurate\n          diagnoses and well-planned treatment plans for every patient.\n        </p>\n\n        <p class=\"about-why-gallery-text\">\n          When you visit our clinic, you will notice a clean, calm, and\n          welcoming environment. Our waiting area is designed to help you feel\n          relaxed, and our treatment rooms are fully equipped with advanced\n          dental technology. Inside the operatory, our dentists focus on\n          precision, safety, and patient comfort at every step.\n        </p>\n        <p class=\"about-why-gallery-text\">\n          With over 15 years of clinical experience, our team is committed to\n          using the latest dental techniques and equipment to deliver\n          effective, comfortable treatments. At Forever Smiles, we care not\n          only about your dental health but also about making your entire\n          experience smooth, comfortable, and stress-free.\n        </p>\n        <p class=\"about-why-gallery-text\">\n          If you are searching online for a trusted\n          <strong>Dental Clinic Near Me</strong>, Forever Smiles offers\n          advanced, compassionate, and patient-focused dental care for the\n          entire family.\n        </p>\n        <div class=\"about-why-gallery-grid\">\n          <div class=\"about-why-gallery-item about-why-item-1\">\n            <img src=\"/assets/images/why-1.png\" alt=\"Clinic chair and setup\">\n          </div>\n\n          <div class=\"about-why-gallery-item about-why-item-2\">\n            <img src=\"/assets/images/why-2.png\" alt=\"Clinic hallway\">\n          </div>\n\n          <div class=\"about-why-gallery-item about-why-item-3\">\n            <img src=\"/assets/images/why-3.png\" alt=\"Doctor performing dental procedure\">\n            <!-- <button\n                class=\"about-why-play\"\n                type=\"button\"\n                aria-label=\"Play clinic video\"\n              >\n                <i class=\"fas fa-play\" aria-hidden=\"true\"></i>\n              </button> -->\n          </div>\n\n          <div class=\"about-why-gallery-item about-why-item-4\">\n            <img src=\"/assets/images/why-4.png\" alt=\"Clinic reception area\">\n          </div>\n\n          <div class=\"about-why-gallery-item about-why-item-5\">\n            <img src=\"/assets/images/why-5.png\" alt=\"Forever Smiles building exterior\">\n          </div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section about",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "FAQ"
+          }
+        ],
+        "paragraphs": [
+          "You should visit the dentist at least once every 6 months for a routine check and oral cleaning to keep your teeth and gums healthy.",
+          "No. Most dental treatments are comfortable due to modern technology and anaesthesia. Our team also ensures your treatment remains as gentle and pain-free as possible.",
+          "Teeth whitening results can last from 6 months to 2 years, depending on your habits. Avoiding smoking, tea, and coffee, along with proper oral care, helps maintain whitening results for longer.",
+          "A root canal is a procedure used to treat infection inside the tooth, saving it from removal. It relieves pain, removes infection, and restores the tooth's strength.",
+          "Aligners are clear, removable, and more discreet compared to traditional braces. Ultimately, the ideal option depends on your dental condition when searching for the best Dental clinic near me.",
+          "We provide comprehensive dental care, including check-ups, implants, root canals, aligners, and whitening.",
+          "Yes, we follow strict sterilisation and infection control protocols. All our instruments are properly sterilised, and patient safety always remains our top priority.",
+          "Yes, we use advanced technology and modern techniques to make your treatment comfortable and stress-free. At the best dental clinic in Jagraon, our goal is to ensure every patient receives safe, gentle, and minimally painful dental care."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "FAQ How often should I visit the dentist? You should visit the dentist at least once every 6 months for a routine check and oral cleaning to keep your teeth and gums healthy. Are dental treatments painful? No. Most dental treatments are comfortable due to modern technology and anaesthesia. Our team also ensures your treatment remains as gentle and pain-free as possible. How long does teeth whitening last? Teeth whitening results can last from 6 months to 2 years, depending on your habits. Avoiding smoking, tea, and coffee, along with proper oral care, helps maintain whitening results for longer. What is a root canal treatment? A root canal is a procedure used to treat infection inside the tooth, saving it from removal. It relieves pain, removes infection, and restores the tooth's strength. Are dental aligners better than braces? Aligners are clear, removable, and more discreet compared to traditional braces. Ultimately, the ideal option depends on your dental condition when searching for the best Dental clinic near me. What dental services does Forever Smiles offer? We provide comprehensive dental care, including check-ups, implants, root canals, aligners, and whitening. Is treatment at Forever Smiles safe and hygienic? Yes, we follow strict sterilisation and infection control protocols. All our instruments are properly sterilised, and patient safety always remains our top priority. Do you offer painless and advanced dental treatments? Yes, we use advanced technology and modern techniques to make your treatment comfortable and stress-free. At the best dental clinic in Jagraon, our goal is to ensure every patient receives safe, gentle, and minimally painful dental care.",
+        "html": "<section class=\"faq-section about\" id=\"faq\">\n      <div class=\"container\">\n        <h2 class=\"heading\">FAQ</h2>\n        <div class=\"faq-accordion\">\n          <div class=\"faq-item faq-item-active\">\n            <button class=\"faq-question\" aria-expanded=\"true\">\n              <span>How often should I visit the dentist?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                You should visit the dentist at least once every 6 months for\n                a routine check and oral cleaning to keep your teeth and gums\n                healthy.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Are dental treatments painful?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                No. Most dental treatments are comfortable due to modern\n                technology and anaesthesia. Our team also ensures your\n                treatment remains as gentle and pain-free as possible.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>How long does teeth whitening last?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Teeth whitening results can last from 6 months to 2 years,\n                depending on your habits. Avoiding smoking, tea, and coffee,\n                along with proper oral care, helps maintain whitening results\n                for longer.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>What is a root canal treatment?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                A root canal is a procedure used to treat infection inside the\n                tooth, saving it from removal. It relieves pain, removes\n                infection, and restores the tooth's strength.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Are dental aligners better than braces?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Aligners are clear, removable, and more discreet compared to\n                traditional braces. Ultimately, the ideal option depends on\n                your dental condition when searching for the\n                <strong>best Dental clinic near me.</strong>\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>What dental services does Forever Smiles offer?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                We provide comprehensive dental care, including check-ups,\n                implants, root canals, aligners, and whitening.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Is treatment at Forever Smiles safe and hygienic?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Yes, we follow strict sterilisation and infection control\n                protocols. All our instruments are properly sterilised, and\n                patient safety always remains our top priority.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"faq-item\">\n            <button class=\"faq-question\" aria-expanded=\"false\">\n              <span>Do you offer painless and advanced dental treatments?</span>\n              <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n            </button>\n            <div class=\"faq-answer\">\n              <p>\n                Yes, we use advanced technology and modern techniques to make\n                your treatment comfortable and stress-free. At the\n                <strong>best dental clinic in Jagraon</strong>, our goal is to\n                ensure every patient receives safe, gentle, and minimally\n                painful dental care.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/about-page-bg.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/about-page-bg.png",
+          "srcset": [],
+          "alt": "About Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-banner-img",
+          "loading": null,
+          "localPath": "public/assets/images/about-page-bg.png",
+          "publicUrl": "/assets/images/about-page-bg.png"
+        },
+        {
+          "src": "/assets/images/stats1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats1.png",
+          "srcset": [],
+          "alt": "Years of experience",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-number-icon",
+          "loading": null,
+          "localPath": "public/assets/images/stats1.png",
+          "publicUrl": "/assets/images/stats1.png"
+        },
+        {
+          "src": "/assets/images/stats2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats2.png",
+          "srcset": [],
+          "alt": "Performed surgeries",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-number-icon",
+          "loading": null,
+          "localPath": "public/assets/images/stats2.png",
+          "publicUrl": "/assets/images/stats2.png"
+        },
+        {
+          "src": "/assets/images/stats3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats3.png",
+          "srcset": [],
+          "alt": "Staff members",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-number-icon",
+          "loading": null,
+          "localPath": "public/assets/images/stats3.png",
+          "publicUrl": "/assets/images/stats3.png"
+        },
+        {
+          "src": "/assets/images/stats4.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats4.png",
+          "srcset": [],
+          "alt": "Positive reviews",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-number-icon",
+          "loading": null,
+          "localPath": "public/assets/images/stats4.png",
+          "publicUrl": "/assets/images/stats4.png"
+        },
+        {
+          "src": "/assets/images/ex1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+          "srcset": [],
+          "alt": "Hi-Tech Dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-excellence-icon",
+          "loading": null,
+          "localPath": "public/assets/images/ex1.png",
+          "publicUrl": "/assets/images/ex1.png"
+        },
+        {
+          "src": "/assets/images/ex1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+          "srcset": [],
+          "alt": "World-class Equipment",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-excellence-icon",
+          "loading": null,
+          "localPath": "public/assets/images/ex1.png",
+          "publicUrl": "/assets/images/ex1.png"
+        },
+        {
+          "src": "/assets/images/ex1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+          "srcset": [],
+          "alt": "Global Expertise",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-excellence-icon",
+          "loading": null,
+          "localPath": "public/assets/images/ex1.png",
+          "publicUrl": "/assets/images/ex1.png"
+        },
+        {
+          "src": "/assets/images/ex1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+          "srcset": [],
+          "alt": "Safety and Sterilization",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-excellence-icon",
+          "loading": null,
+          "localPath": "public/assets/images/ex1.png",
+          "publicUrl": "/assets/images/ex1.png"
+        },
+        {
+          "src": "/assets/images/ex1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+          "srcset": [],
+          "alt": "Customer Support",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-excellence-icon",
+          "loading": null,
+          "localPath": "public/assets/images/ex1.png",
+          "publicUrl": "/assets/images/ex1.png"
+        },
+        {
+          "src": "/assets/images/ex1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/ex1.png",
+          "srcset": [],
+          "alt": "Long-term Warranties",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-excellence-icon",
+          "loading": null,
+          "localPath": "public/assets/images/ex1.png",
+          "publicUrl": "/assets/images/ex1.png"
+        },
+        {
+          "src": "/assets/images/doctor-1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/doctor-1.png",
+          "srcset": [],
+          "alt": "Dr. Itanshu Goel",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-doctor-image",
+          "loading": null,
+          "localPath": "public/assets/images/doctor-1.png",
+          "publicUrl": "/assets/images/doctor-1.png"
+        },
+        {
+          "src": "/assets/images/doctor-2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/doctor-2.png",
+          "srcset": [],
+          "alt": "Dr. Shifali Goel",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-doctor-image",
+          "loading": null,
+          "localPath": "public/assets/images/doctor-2.png",
+          "publicUrl": "/assets/images/doctor-2.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies1.png",
+          "srcset": [],
+          "alt": "CBCT 3D Imaging",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies1.png",
+          "publicUrl": "/assets/images/technologies/techonologies1.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies2.png",
+          "srcset": [],
+          "alt": "Dental Lasers",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies2.png",
+          "publicUrl": "/assets/images/technologies/techonologies2.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies3.png",
+          "srcset": [],
+          "alt": "Osstem K3 Dental Chair",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies3.png",
+          "publicUrl": "/assets/images/technologies/techonologies3.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies4.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies4.png",
+          "srcset": [],
+          "alt": "Nitrous oxide sedation unit",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies4.png",
+          "publicUrl": "/assets/images/technologies/techonologies4.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies5.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies5.png",
+          "srcset": [],
+          "alt": "3 Shape TRIOS 3 intraoral scanner",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies5.png",
+          "publicUrl": "/assets/images/technologies/techonologies5.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies6.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies6.png",
+          "srcset": [],
+          "alt": "Dental implant component",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies6.png",
+          "publicUrl": "/assets/images/technologies/techonologies6.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies7.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies7.png",
+          "srcset": [],
+          "alt": "Sterilisation autoclave machine",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-tech-card-image",
+          "loading": null,
+          "localPath": "public/assets/images/technologies/techonologies7.png",
+          "publicUrl": "/assets/images/technologies/techonologies7.png"
+        },
+        {
+          "src": "/assets/images/about-award.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/about-award.png",
+          "srcset": [],
+          "alt": "Forever Smiles award ceremony",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-awards-image",
+          "loading": null,
+          "localPath": "public/assets/images/about-award.png",
+          "publicUrl": "/assets/images/about-award.png"
+        },
+        {
+          "src": "/assets/images/why-1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-1.png",
+          "srcset": [],
+          "alt": "Clinic chair and setup",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/why-1.png",
+          "publicUrl": "/assets/images/why-1.png"
+        },
+        {
+          "src": "/assets/images/why-2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-2.png",
+          "srcset": [],
+          "alt": "Clinic hallway",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/why-2.png",
+          "publicUrl": "/assets/images/why-2.png"
+        },
+        {
+          "src": "/assets/images/why-3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-3.png",
+          "srcset": [],
+          "alt": "Doctor performing dental procedure",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/why-3.png",
+          "publicUrl": "/assets/images/why-3.png"
+        },
+        {
+          "src": "/assets/images/why-4.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-4.png",
+          "srcset": [],
+          "alt": "Clinic reception area",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/why-4.png",
+          "publicUrl": "/assets/images/why-4.png"
+        },
+        {
+          "src": "/assets/images/why-5.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-5.png",
+          "srcset": [],
+          "alt": "Forever Smiles building exterior",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/why-5.png",
+          "publicUrl": "/assets/images/why-5.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 1
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ]
+  }
+}

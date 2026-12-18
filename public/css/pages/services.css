@@ -1,0 +1,236 @@
+.services-experience {
+    background: #F5F5F5;
+    padding: var(--section-padding) 0;
+    text-align: center;
+}
+
+
+.services-experience-title {
+    font-family: var(--ff-heading);
+    color: var(--color-text);
+    font-size: var(--fs-heading);
+    font-weight: 400;
+    line-height: 1.1;
+    text-align: center;
+    margin: 0 0 18px;
+}
+
+.services-experience-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 999px;
+    margin: 0 auto 26px;
+}
+
+.services-switch-btn {
+    border: 1px solid #D7D7D7;
+    background: #FFFFFF;
+    padding: 12px 30px;
+    cursor: pointer;
+    border-radius: 999px;
+    font-family: var(--ff-body);
+    color: var(--color-text);
+    font-size: var(--fs-small);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.services-switch-btn-active {
+    background: #BDDF32;
+    border-color: #BDDF32;
+}
+
+.services-experience-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    text-align: left;
+}
+
+.services-experience-grid[data-services-panel] {
+    display: none;
+}
+
+.services-experience-grid.services-experience-grid-active {
+    display: grid;
+}
+
+.services-experience-card {
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0px 10px 40px 0px #00000014;
+    border: 1px solid #CCCCCCB2;
+}
+
+.services-experience-image-wrap {
+    width: 100%;
+    height: 300px;
+}
+
+.services-experience-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.services-experience-content {
+    padding: 30px;
+    padding-top: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.services-experience-icon-wrap {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    border: 5px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -45px;
+}
+
+.services-experience-icon {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.services-experience-card-title {
+    font-family: var(--ff-heading);
+    color: var(--color-text);
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.services-experience-card-text {
+    font-family: var(--ff-body);
+    color: var(--color-text);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.services-experience-points {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.services-experience-points li {
+    font-family: var(--ff-heading);
+    color: var(--color-text);
+    font-size: 16px;
+    line-height: 1.3;
+    align-items: center;
+    gap: 10px;
+}
+
+.services-experience-points li:last-child {
+    grid-column: 1;
+}
+
+.services-experience-points i {
+    font-size: 13px;
+    display: none;
+}
+
+.services-experience-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-text);
+    border-radius: 999px;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-family: var(--ff-body);
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.services-experience-btn:hover {
+    background: #BDDF32;
+    border-color: #BDDF32;
+}
+
+.testimonials.service {
+    background: white;
+}
+
+.service-main,
+.faq-section.service {
+    background: #f5f5f5;
+}
+
+@media (max-width: 992px) {
+    .services-experience-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-experience {
+        padding-bottom: 56px;
+    }
+
+    .services-experience-title {
+        margin-bottom: 14px;
+    }
+
+    .services-switch-btn {
+        padding: 8px 18px;
+    }
+
+    .services-experience-image-wrap {
+        height: 230px;
+    }
+
+    .services-experience-content {
+        padding: 0 16px 16px;
+        gap: 10px;
+    }
+
+    .services-experience-card-title {
+        margin-bottom: 8px;
+        font-size: 25px;
+    }
+
+    .services-experience-points {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .services-experience-points li:last-child {
+        grid-column: auto;
+    }
+
+    .services-experience-icon-wrap {
+        width: 70px;
+        height: 70px;
+        margin-top: -35px;
+        border-width: 3px;
+    }
+
+    .services-experience-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .services-experience-btn {
+        padding: 10px 20px;
+    }
+}

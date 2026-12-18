@@ -1,0 +1,565 @@
+{
+  "url": "https://foreversmiles.in/gallery",
+  "finalUrl": "https://foreversmiles.in/gallery",
+  "route": "/gallery",
+  "slug": "gallery",
+  "status": 200,
+  "inSitemap": true,
+  "rawHtmlPath": "raw-html/gallery.html",
+  "seo": {
+    "lang": "en",
+    "title": "Smile Transformations Gallery | Forever Smiles Ludhiana",
+    "description": "View real before-and-after dental implant, veneer, and smile makeover cases treated at Forever Smiles.",
+    "keywords": null,
+    "robots": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/gallery",
+    "openGraph": {
+      "og:title": "Smile Transformations Gallery | Forever Smiles Ludhiana",
+      "og:description": "View real before-and-after dental implant, veneer, and smile makeover cases treated at Forever Smiles."
+    },
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "View real before-and-after dental implant, veneer, and smile makeover cases treated at Forever Smiles."
+      },
+      {
+        "property": "og:title",
+        "content": "Smile Transformations Gallery | Forever Smiles Ludhiana"
+      },
+      {
+        "property": "og:description",
+        "content": "View real before-and-after dental implant, veneer, and smile makeover cases treated at Forever Smiles."
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/components.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/pages/gallery.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/gallery"
+      }
+    ],
+    "jsonLd": [],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "Real Patient Smile Transformations",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "Real Patient Smile Transformations"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Case Studies"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Clinic & Facilities"
+      }
+    ],
+    "wordCount": 29,
+    "mainText": "Real Patient Smile Transformations All Case Studies Clinic Case Studies Latest clinical dental cases and restorative treatment outcomes. Clinic & Facilities Modern dental operatories, digital diagnostics, and patient-friendly spaces.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment Real Patient Smile Transformations All Case Studies Clinic Case Studies Latest clinical dental cases and restorative treatment outcomes. Clinic & Facilities Modern dental operatories, digital diagnostics, and patient-friendly spaces. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": "gallery-section",
+        "className": "gallery-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Case Studies"
+          },
+          {
+            "tag": "h2",
+            "text": "Clinic & Facilities"
+          }
+        ],
+        "paragraphs": [
+          "Latest clinical dental cases and restorative treatment outcomes.",
+          "Modern dental operatories, digital diagnostics, and patient-friendly spaces."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "All Case Studies Clinic Case Studies Latest clinical dental cases and restorative treatment outcomes. Clinic & Facilities Modern dental operatories, digital diagnostics, and patient-friendly spaces.",
+        "html": "<section class=\"gallery-section\" id=\"gallery-section\">\n      <div class=\"container\">\n        <div class=\"gallery-tabs\" role=\"tablist\" aria-label=\"Gallery Categories\" style=\"display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-bottom:32px;\">\n          <button type=\"button\" class=\"gallery-tab-btn active\" data-gallery-filter=\"all\" style=\"padding:10px 22px; border-radius:999px; border:1px solid #003A30; background:#003A30; color:#fff; font-weight:600; cursor:pointer;\">All</button>\n          <button type=\"button\" class=\"gallery-tab-btn\" data-gallery-filter=\"case-studies\" style=\"padding:10px 22px; border-radius:999px; border:1px solid #003A30; background:#fff; color:#003A30; font-weight:600; cursor:pointer;\">Case Studies</button>\n          <button type=\"button\" class=\"gallery-tab-btn\" data-gallery-filter=\"clinic\" style=\"padding:10px 22px; border-radius:999px; border:1px solid #003A30; background:#fff; color:#003A30; font-weight:600; cursor:pointer;\">Clinic</button>\n        </div>\n\n        <!-- 2. Case Studies -->\n        <div class=\"gallery-category-block\" id=\"case-studies\" data-gallery-section=\"case-studies\" style=\"margin-bottom:56px; scroll-margin-top:120px;\">\n          <h2 class=\"heading\" style=\"text-align:center; margin-bottom:10px;\">Case Studies</h2>\n          <p style=\"text-align:center; max-width:680px; margin:0 auto 30px; color:#555;\">Latest clinical dental cases and restorative treatment outcomes.</p>\n          <div class=\"gallery-ba-grid\" id=\"galleryBeforeAfterGrid\" style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px\"></div>\n        </div>\n\n        <!-- 3. Clinic -->\n        <div class=\"gallery-category-block\" id=\"clinic\" data-gallery-section=\"clinic\" style=\"scroll-margin-top:120px;\">\n          <h2 class=\"heading\" style=\"text-align:center; margin-bottom:10px;\">Clinic &amp; Facilities</h2>\n          <p style=\"text-align:center; max-width:680px; margin:0 auto 30px; color:#555;\">Modern dental operatories, digital diagnostics, and patient-friendly spaces.</p>\n          <div class=\"gallery-grid\" id=\"galleryClinicGrid\"></div>\n        </div>\n      </div>\n    </section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": "galleryModal",
+        "className": "gallery-modal",
+        "headings": [],
+        "paragraphs": [],
+        "lists": [],
+        "images": [
+          {
+            "src": "",
+            "resolvedUrl": null,
+            "alt": ""
+          }
+        ],
+        "links": [],
+        "text": "",
+        "html": "<div class=\"gallery-modal\" id=\"galleryModal\">\n      <div class=\"modal-overlay\"></div>\n      <div class=\"modal-content\">\n        <button class=\"modal-close\" aria-label=\"Close modal\">\n          <i class=\"fas fa-times\"></i>\n        </button>\n        <div class=\"modal-image-container\">\n          <img src=\"\" alt=\"\" class=\"modal-image\" id=\"modalImage\">\n        </div>\n      </div>\n    </div>"
+      }
+    ],
+    "forms": [],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "/assets/images/blogbanner.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/blogbanner.png",
+          "srcset": [],
+          "alt": "Gallery - Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-banner-img",
+          "loading": null,
+          "localPath": "public/assets/images/blogbanner.png",
+          "publicUrl": "/assets/images/blogbanner.png"
+        },
+        {
+          "src": null,
+          "resolvedUrl": null,
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "modal-image",
+          "loading": null
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 0
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/script.js"
+    ],
+    "dynamicData": {
+      "beforeAfterCases": [
+        {
+          "title": "Full Mouth Smile Makeover",
+          "before": "/assets/images/gallery/before-after/case-smile-makeover-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-smile-makeover-after.jpg"
+        },
+        {
+          "title": "Midline Diastema Closure",
+          "before": "/assets/images/gallery/before-after/case-diastema-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-diastema-after.jpg"
+        },
+        {
+          "title": "Lower Arch Rehabilitation",
+          "before": "/assets/images/gallery/before-after/case-lower-arch-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-lower-arch-after.jpg"
+        },
+        {
+          "title": "Full Arch Crown Restoration",
+          "before": "/assets/images/gallery/before-after/case-full-arch-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-full-arch-after.jpg"
+        },
+        {
+          "title": "Cleaning & Anterior Composite Restoration",
+          "before": "/assets/images/gallery/before-after/case-cleaning-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-cleaning-after.jpg"
+        },
+        {
+          "title": "Immediate Implant with Restoration",
+          "before": "/assets/images/gallery/before-after/case-immediate-implant-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-immediate-implant-after.jpg"
+        },
+        {
+          "title": "Full Mouth Zirconia Crowns",
+          "before": "/assets/images/gallery/before-after/case-zirconia-crowns-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-zirconia-crowns-after.jpg"
+        },
+        {
+          "title": "Complete Denture Rehabilitation",
+          "before": "/assets/images/gallery/before-after/case-complete-denture-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-complete-denture-after.jpg"
+        },
+        {
+          "title": "Anterior Smile Designing",
+          "before": "/assets/images/gallery/before-after/case-anterior-design-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-anterior-design-after.jpg"
+        },
+        {
+          "title": "Posterior Dental Implant Restoration",
+          "before": "/assets/images/gallery/before-after/case-posterior-implant-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-posterior-implant-after.jpg"
+        },
+        {
+          "title": "Digital Implant Restoration",
+          "before": "/assets/images/gallery/before-after/case-digital-implant-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-digital-implant-after.jpg"
+        },
+        {
+          "title": "Upper Arch Smile Makeover",
+          "before": "/assets/images/gallery/before-after/case-upper-makeover-before.jpg",
+          "after": "/assets/images/gallery/before-after/case-upper-makeover-after.jpg"
+        }
+      ],
+      "clinicImages": [
+        {
+          "src": "/assets/images/gallery/clinic/clinic-exterior.jpg",
+          "alt": "Forever Smiles Dental Clinic Exterior"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-reception.jpg",
+          "alt": "Clinic Reception Area"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-team.jpg",
+          "alt": "Forever Smiles Doctors and Team"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-lounge.jpg",
+          "alt": "Patient Waiting Lounge"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-operatory-1.jpg",
+          "alt": "Modern Dental Operatory"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-operatory-2.jpg",
+          "alt": "CBCT and Digital Dental Operatory"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-consultation.jpg",
+          "alt": "Digital Consultation & Treatment"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-staff.jpg",
+          "alt": "Clinical Support Team"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-waiting.jpg",
+          "alt": "Clinic Interior"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-interior-1.jpg",
+          "alt": "Forever Smiles Facility"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-interior-2.jpg",
+          "alt": "Dental Treatment Room"
+        },
+        {
+          "src": "/assets/images/gallery/clinic/clinic-interior-3.jpg",
+          "alt": "Sterilization & Care Zone"
+        }
+      ]
+    }
+  }
+}

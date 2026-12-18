@@ -1,0 +1,4623 @@
+{
+  "totalDiscovered": 249,
+  "downloadedOk": 245,
+  "failedSameOrigin": [],
+  "externalCount": 4,
+  "assets": [
+    {
+      "url": "https://foreversmiles.in/favicon.ico",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/x-icon",
+      "bytes": 15406,
+      "downloaded": true,
+      "localPath": "public/favicon.ico",
+      "publicUrl": "/favicon.ico",
+      "types": [
+        "link:icon"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-bg.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 798334,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-bg.png",
+      "publicUrl": "/assets/images/homeslider/hero-bg.png",
+      "types": [
+        "link:preload",
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-bg-mobile.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 783700,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-bg-mobile.png",
+      "publicUrl": "/assets/images/homeslider/hero-bg-mobile.png",
+      "types": [
+        "link:preload",
+        "source-srcset"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/site.min.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 46834,
+      "downloaded": true,
+      "localPath": "public/css/site.min.css",
+      "publicUrl": "/css/site.min.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "sameOrigin": false,
+      "downloaded": false,
+      "localPath": null,
+      "types": [
+        "link:preload"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css",
+      "sameOrigin": false,
+      "downloaded": false,
+      "localPath": null,
+      "types": [
+        "link:preload"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css",
+      "sameOrigin": false,
+      "downloaded": false,
+      "localPath": null,
+      "types": [
+        "link:preload"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/logo.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 27113,
+      "downloaded": true,
+      "localPath": "public/assets/images/logo.png",
+      "publicUrl": "/assets/images/logo.png",
+      "types": [
+        "json-ld"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/js/site.min.js",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "application/x-javascript",
+      "bytes": 18625,
+      "downloaded": true,
+      "localPath": "public/js/site.min.js",
+      "publicUrl": "/js/site.min.js",
+      "types": [
+        "script"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 171485,
+      "downloaded": true,
+      "localPath": "public/assets/images/smilezone-logo.png",
+      "publicUrl": "/assets/images/smilezone-logo.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/google.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 5378,
+      "downloaded": true,
+      "localPath": "public/assets/images/google.png",
+      "publicUrl": "/assets/images/google.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/stats1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 4989,
+      "downloaded": true,
+      "localPath": "public/assets/images/stats1.png",
+      "publicUrl": "/assets/images/stats1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/stats2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3655,
+      "downloaded": true,
+      "localPath": "public/assets/images/stats2.png",
+      "publicUrl": "/assets/images/stats2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/stats3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3568,
+      "downloaded": true,
+      "localPath": "public/assets/images/stats3.png",
+      "publicUrl": "/assets/images/stats3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/stats4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3692,
+      "downloaded": true,
+      "localPath": "public/assets/images/stats4.png",
+      "publicUrl": "/assets/images/stats4.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/careicon1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2833,
+      "downloaded": true,
+      "localPath": "public/assets/images/careicon1.png",
+      "publicUrl": "/assets/images/careicon1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/care1.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 55864,
+      "downloaded": true,
+      "localPath": "public/assets/images/care1.webp",
+      "publicUrl": "/assets/images/care1.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/careicon2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3566,
+      "downloaded": true,
+      "localPath": "public/assets/images/careicon2.png",
+      "publicUrl": "/assets/images/careicon2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/care2.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 54624,
+      "downloaded": true,
+      "localPath": "public/assets/images/care2.webp",
+      "publicUrl": "/assets/images/care2.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/careicon3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3762,
+      "downloaded": true,
+      "localPath": "public/assets/images/careicon3.png",
+      "publicUrl": "/assets/images/careicon3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/care3.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 45906,
+      "downloaded": true,
+      "localPath": "public/assets/images/care3.webp",
+      "publicUrl": "/assets/images/care3.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult1.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 11600,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult1.webp",
+      "publicUrl": "/assets/images/adult1.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult2.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 12186,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult2.webp",
+      "publicUrl": "/assets/images/adult2.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult3.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 13722,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult3.webp",
+      "publicUrl": "/assets/images/adult3.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult4.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 10782,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult4.webp",
+      "publicUrl": "/assets/images/adult4.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult5.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 12292,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult5.webp",
+      "publicUrl": "/assets/images/adult5.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult6.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 11092,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult6.webp",
+      "publicUrl": "/assets/images/adult6.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult7.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 12838,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult7.webp",
+      "publicUrl": "/assets/images/adult7.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/adult8.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 15540,
+      "downloaded": true,
+      "localPath": "public/assets/images/adult8.webp",
+      "publicUrl": "/assets/images/adult8.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/dritanshu.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 61872,
+      "downloaded": true,
+      "localPath": "public/assets/images/dritanshu.webp",
+      "publicUrl": "/assets/images/dritanshu.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/drshifali.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 63624,
+      "downloaded": true,
+      "localPath": "public/assets/images/drshifali.webp",
+      "publicUrl": "/assets/images/drshifali.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/about-bg.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 270982,
+      "downloaded": true,
+      "localPath": "public/assets/images/about-bg.webp",
+      "publicUrl": "/assets/images/about-bg.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/teeth-bg.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 166624,
+      "downloaded": true,
+      "localPath": "public/assets/images/teeth-bg.png",
+      "publicUrl": "/assets/images/teeth-bg.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/standard1.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 18884,
+      "downloaded": true,
+      "localPath": "public/assets/images/standard1.webp",
+      "publicUrl": "/assets/images/standard1.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/standard2.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 5688,
+      "downloaded": true,
+      "localPath": "public/assets/images/standard2.webp",
+      "publicUrl": "/assets/images/standard2.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/standard3.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 11210,
+      "downloaded": true,
+      "localPath": "public/assets/images/standard3.webp",
+      "publicUrl": "/assets/images/standard3.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/standard4.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 5778,
+      "downloaded": true,
+      "localPath": "public/assets/images/standard4.webp",
+      "publicUrl": "/assets/images/standard4.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 4745,
+      "downloaded": true,
+      "localPath": "public/assets/images/hero-pattern2.png",
+      "publicUrl": "/assets/images/hero-pattern2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 5440,
+      "downloaded": true,
+      "localPath": "public/assets/images/hero-pattern1.png",
+      "publicUrl": "/assets/images/hero-pattern1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 19201,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies1.png",
+      "publicUrl": "/assets/images/technologies/techonologies1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 25798,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies2.png",
+      "publicUrl": "/assets/images/technologies/techonologies2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 33434,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies3.png",
+      "publicUrl": "/assets/images/technologies/techonologies3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 16716,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies4.png",
+      "publicUrl": "/assets/images/technologies/techonologies4.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies5.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 33961,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies5.png",
+      "publicUrl": "/assets/images/technologies/techonologies5.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies6.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 30192,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies6.png",
+      "publicUrl": "/assets/images/technologies/techonologies6.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/technologies/techonologies7.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 25403,
+      "downloaded": true,
+      "localPath": "public/assets/images/technologies/techonologies7.png",
+      "publicUrl": "/assets/images/technologies/techonologies7.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/award1.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 131748,
+      "downloaded": true,
+      "localPath": "public/assets/images/award1.webp",
+      "publicUrl": "/assets/images/award1.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/award2.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 16336,
+      "downloaded": true,
+      "localPath": "public/assets/images/award2.webp",
+      "publicUrl": "/assets/images/award2.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/award3.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 23060,
+      "downloaded": true,
+      "localPath": "public/assets/images/award3.webp",
+      "publicUrl": "/assets/images/award3.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/award4.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 16826,
+      "downloaded": true,
+      "localPath": "public/assets/images/award4.webp",
+      "publicUrl": "/assets/images/award4.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/award5.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 29450,
+      "downloaded": true,
+      "localPath": "public/assets/images/award5.webp",
+      "publicUrl": "/assets/images/award5.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-choose-bg.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 543876,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-choose-bg.png",
+      "publicUrl": "/assets/images/why-choose-bg.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-icon.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3332,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-icon.png",
+      "publicUrl": "/assets/images/why-icon.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient3-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 27371,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient3-after.jpg",
+      "publicUrl": "/assets/images/results/patient3-after.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient3-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 25197,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient3-before.jpg",
+      "publicUrl": "/assets/images/results/patient3-before.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 14702,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient1.png",
+      "publicUrl": "/assets/images/results/patient1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 12408,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient2.png",
+      "publicUrl": "/assets/images/results/patient2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 13867,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient3.png",
+      "publicUrl": "/assets/images/results/patient3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 13445,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient4.png",
+      "publicUrl": "/assets/images/results/patient4.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient5.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 13505,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient5.png",
+      "publicUrl": "/assets/images/results/patient5.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient6.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 34613,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient6.png",
+      "publicUrl": "/assets/images/results/patient6.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient7.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 33352,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient7.png",
+      "publicUrl": "/assets/images/results/patient7.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient8.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 34463,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient8.png",
+      "publicUrl": "/assets/images/results/patient8.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient9.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 40252,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient9.png",
+      "publicUrl": "/assets/images/results/patient9.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2849,
+      "downloaded": true,
+      "localPath": "public/assets/images/hero-pattern3.png",
+      "publicUrl": "/assets/images/hero-pattern3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/footer-logo.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 9204,
+      "downloaded": true,
+      "localPath": "public/assets/images/footer-logo.webp",
+      "publicUrl": "/assets/images/footer-logo.webp",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/",
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/base.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 3293,
+      "downloaded": true,
+      "localPath": "public/css/base.css",
+      "publicUrl": "/css/base.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/components.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 21339,
+      "downloaded": true,
+      "localPath": "public/css/components.css",
+      "publicUrl": "/css/components.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/about.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 19360,
+      "downloaded": true,
+      "localPath": "public/css/pages/about.css",
+      "publicUrl": "/css/pages/about.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/js/script.js",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "application/x-javascript",
+      "bytes": 20654,
+      "downloaded": true,
+      "localPath": "public/js/script.js",
+      "publicUrl": "/js/script.js",
+      "types": [
+        "script"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us",
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/technologies",
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/contact-us",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/about-page-bg.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 430268,
+      "downloaded": true,
+      "localPath": "public/assets/images/about-page-bg.png",
+      "publicUrl": "/assets/images/about-page-bg.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/ex1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3434,
+      "downloaded": true,
+      "localPath": "public/assets/images/ex1.png",
+      "publicUrl": "/assets/images/ex1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/doctor-1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 135857,
+      "downloaded": true,
+      "localPath": "public/assets/images/doctor-1.png",
+      "publicUrl": "/assets/images/doctor-1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/doctor-2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 144590,
+      "downloaded": true,
+      "localPath": "public/assets/images/doctor-2.png",
+      "publicUrl": "/assets/images/doctor-2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/about-award.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 180860,
+      "downloaded": true,
+      "localPath": "public/assets/images/about-award.png",
+      "publicUrl": "/assets/images/about-award.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 68245,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-1.png",
+      "publicUrl": "/assets/images/why-1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 205470,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-2.png",
+      "publicUrl": "/assets/images/why-2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 119937,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-3.png",
+      "publicUrl": "/assets/images/why-3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 263085,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-4.png",
+      "publicUrl": "/assets/images/why-4.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/why-5.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 75216,
+      "downloaded": true,
+      "localPath": "public/assets/images/why-5.png",
+      "publicUrl": "/assets/images/why-5.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/about-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/services.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 4706,
+      "downloaded": true,
+      "localPath": "public/css/pages/services.css",
+      "publicUrl": "/css/pages/services.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/dental-implants",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/our-services.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 88785,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/our-services.jpg",
+      "publicUrl": "/assets/images/banners/our-services.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 96796,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service1.png",
+      "publicUrl": "/assets/images/services/service1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/dental-aligners-invisalign"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon1.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2962,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon1.png",
+      "publicUrl": "/assets/images/services/serviceicon1.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 71946,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service2.png",
+      "publicUrl": "/assets/images/services/service2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/smile-makeover"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3531,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon2.png",
+      "publicUrl": "/assets/images/services/serviceicon2.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 85179,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service3.png",
+      "publicUrl": "/assets/images/services/service3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/kids-dental-aligners"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3070,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon3.png",
+      "publicUrl": "/assets/images/services/serviceicon3.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 84356,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service4.png",
+      "publicUrl": "/assets/images/services/service4.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/dental-implants"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2013,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon4.png",
+      "publicUrl": "/assets/images/services/serviceicon4.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/dental-implants"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service5.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 72974,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service5.png",
+      "publicUrl": "/assets/images/services/service5.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/kids-root-canal-treatment"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon5.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 3036,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon5.png",
+      "publicUrl": "/assets/images/services/serviceicon5.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service6.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 76037,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service6.png",
+      "publicUrl": "/assets/images/services/service6.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/dentures-rpds"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon6.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2840,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon6.png",
+      "publicUrl": "/assets/images/services/serviceicon6.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service8.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 84275,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service8.png",
+      "publicUrl": "/assets/images/services/service8.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/general-dentistry"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon8.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2873,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon8.png",
+      "publicUrl": "/assets/images/services/serviceicon8.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service7.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 94177,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service7.png",
+      "publicUrl": "/assets/images/services/service7.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/full-mouth-rehabilitation"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon7.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2153,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon7.png",
+      "publicUrl": "/assets/images/services/serviceicon7.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service9.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 86616,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service9.png",
+      "publicUrl": "/assets/images/services/service9.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/tmj-and-headache-treatment"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/serviceicon9.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 2623,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/serviceicon9.png",
+      "publicUrl": "/assets/images/services/serviceicon9.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service1-kids.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 92079,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service1-kids.png",
+      "publicUrl": "/assets/images/services/service1-kids.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/preventive-dentistry"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service2-kids.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 98886,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service2-kids.png",
+      "publicUrl": "/assets/images/services/service2-kids.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/fluoride-application"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/services/service3-kids.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 86005,
+      "downloaded": true,
+      "localPath": "public/assets/images/services/service3-kids.png",
+      "publicUrl": "/assets/images/services/service3-kids.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/our-services",
+        "https://foreversmiles.in/pit-and-fissure-sealants"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/technologies.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 2875,
+      "downloaded": true,
+      "localPath": "public/css/pages/technologies.css",
+      "publicUrl": "/css/pages/technologies.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/techbanner.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 354062,
+      "downloaded": true,
+      "localPath": "public/assets/images/techbanner.png",
+      "publicUrl": "/assets/images/techbanner.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/technologies"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/blogs.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 2257,
+      "downloaded": true,
+      "localPath": "public/css/pages/blogs.css",
+      "publicUrl": "/css/pages/blogs.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogbanner.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1033789,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogbanner.png",
+      "publicUrl": "/assets/images/blogbanner.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/5-signs-of-gum-disease-most-people-ignore.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 90316,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/5-signs-of-gum-disease-most-people-ignore.jpg",
+      "publicUrl": "/assets/images/blogs/5-signs-of-gum-disease-most-people-ignore.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/2026-dental-technology.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 80953,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/2026-dental-technology.jpg",
+      "publicUrl": "/assets/images/blogs/2026-dental-technology.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/tooth-decay-signs-in-young-children.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 46593,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/tooth-decay-signs-in-young-children.jpg",
+      "publicUrl": "/assets/images/blogs/tooth-decay-signs-in-young-children.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/understanding-the-difference-between-crowns-vs-veneers.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 53889,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/understanding-the-difference-between-crowns-vs-veneers.jpg",
+      "publicUrl": "/assets/images/blogs/understanding-the-difference-between-crowns-vs-veneers.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 56292,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor.jpg",
+      "publicUrl": "/assets/images/blogs/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/5-reasons-to-undergo-single-sitting-root-canal-treatment.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 85025,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/5-reasons-to-undergo-single-sitting-root-canal-treatment.jpg",
+      "publicUrl": "/assets/images/blogs/5-reasons-to-undergo-single-sitting-root-canal-treatment.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/why-do-dentists-recommend-wisdom-tooth-removal.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 54779,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/why-do-dentists-recommend-wisdom-tooth-removal.jpg",
+      "publicUrl": "/assets/images/blogs/why-do-dentists-recommend-wisdom-tooth-removal.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/8-ways-to-maintain-dentures.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 574921,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/8-ways-to-maintain-dentures.png",
+      "publicUrl": "/assets/images/blogs/8-ways-to-maintain-dentures.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/blog",
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/contact.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 4785,
+      "downloaded": true,
+      "localPath": "public/css/pages/contact.css",
+      "publicUrl": "/css/pages/contact.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/contact-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/contactbanner.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 321673,
+      "downloaded": true,
+      "localPath": "public/assets/images/contactbanner.png",
+      "publicUrl": "/assets/images/contactbanner.png",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/contact-us"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/gallery.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 5975,
+      "downloaded": true,
+      "localPath": "public/css/pages/gallery.css",
+      "publicUrl": "/css/pages/gallery.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/gallery",
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/blog-details.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 6803,
+      "downloaded": true,
+      "localPath": "public/css/pages/blog-details.css",
+      "publicUrl": "/css/pages/blog-details.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/user.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 756,
+      "downloaded": true,
+      "localPath": "public/assets/images/user.jpg",
+      "publicUrl": "/assets/images/user.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+        "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+        "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+        "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+        "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+        "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+        "https://foreversmiles.in/8-ways-to-maintain-dentures",
+        "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/service-detail.css",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 10506,
+      "downloaded": true,
+      "localPath": "public/css/pages/service-detail.css",
+      "publicUrl": "/css/pages/service-detail.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/dental-aligners-invisalign",
+        "https://foreversmiles.in/smile-makeover"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/dental-aligners-invisalign.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 75202,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/dental-aligners-invisalign.jpg",
+      "publicUrl": "/assets/images/banners/dental-aligners-invisalign.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/dental-aligners-invisalign"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/smile-makeover.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 73090,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/smile-makeover.jpg",
+      "publicUrl": "/assets/images/banners/smile-makeover.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/smile-makeover"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/css/pages/service-detail.css?v=2",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css",
+      "bytes": 10506,
+      "downloaded": true,
+      "localPath": "public/css/pages/service-detail.css",
+      "publicUrl": "/css/pages/service-detail.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/laser-dentistry",
+        "https://foreversmiles.in/root-canal-treatment",
+        "https://foreversmiles.in/dentures-rpds",
+        "https://foreversmiles.in/general-dentistry",
+        "https://foreversmiles.in/full-mouth-rehabilitation",
+        "https://foreversmiles.in/tmj-and-headache-treatment",
+        "https://foreversmiles.in/preventive-dentistry",
+        "https://foreversmiles.in/fluoride-application",
+        "https://foreversmiles.in/pit-and-fissure-sealants",
+        "https://foreversmiles.in/kids-root-canal-treatment",
+        "https://foreversmiles.in/kids-dental-aligners"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/laser-dentistry.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 46527,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/laser-dentistry.jpg",
+      "publicUrl": "/assets/images/banners/laser-dentistry.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/laser-dentistry"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/dental-implants.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 66297,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/dental-implants.jpg",
+      "publicUrl": "/assets/images/banners/dental-implants.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/dental-implants"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/root-canal-treatment.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 34170,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/root-canal-treatment.jpg",
+      "publicUrl": "/assets/images/banners/root-canal-treatment.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/root-canal-treatment"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/dentures-rpds.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 60200,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/dentures-rpds.jpg",
+      "publicUrl": "/assets/images/banners/dentures-rpds.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/dentures-rpds"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/general-dentistry.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 48585,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/general-dentistry.jpg",
+      "publicUrl": "/assets/images/banners/general-dentistry.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/general-dentistry"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/full-mouth-rehabilitation.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 86550,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/full-mouth-rehabilitation.jpg",
+      "publicUrl": "/assets/images/banners/full-mouth-rehabilitation.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/full-mouth-rehabilitation"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/tmj-and-headache-treatment.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 74452,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/tmj-and-headache-treatment.jpg",
+      "publicUrl": "/assets/images/banners/tmj-and-headache-treatment.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/tmj-and-headache-treatment"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/preventive-dentistry.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 54164,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/preventive-dentistry.jpg",
+      "publicUrl": "/assets/images/banners/preventive-dentistry.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/preventive-dentistry"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/fluoride-application.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 68784,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/fluoride-application.jpg",
+      "publicUrl": "/assets/images/banners/fluoride-application.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/fluoride-application"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/pit-and-fissure-sealants.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 70984,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/pit-and-fissure-sealants.jpg",
+      "publicUrl": "/assets/images/banners/pit-and-fissure-sealants.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/pit-and-fissure-sealants"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/kids-root-canal-treatment.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 66963,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/kids-root-canal-treatment.jpg",
+      "publicUrl": "/assets/images/banners/kids-root-canal-treatment.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/kids-root-canal-treatment"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/banners/kids-dental-aligners.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 120397,
+      "downloaded": true,
+      "localPath": "public/assets/images/banners/kids-dental-aligners.jpg",
+      "publicUrl": "/assets/images/banners/kids-dental-aligners.jpg",
+      "types": [
+        "img"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/kids-dental-aligners"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-01.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 1269550,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-01.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-01.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-02.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 1474201,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-02.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-02.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-03.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 627583,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-03.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-03.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-04.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 779532,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-04.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-04.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-05.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 2255147,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-05.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-05.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-06.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 9184333,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-06.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-06.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-07.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 2529670,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-07.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-07.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-08.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 872212,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-08.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-08.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-09.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 1742998,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-09.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-09.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-10.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 2182254,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-10.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-10.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-11.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 1543231,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-11.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-11.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-12.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 2907781,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-12.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-12.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-13.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 1432366,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-13.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-13.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-14.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 5078614,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-14.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-14.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-15.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 8206023,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-15.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-15.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-16.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 5408628,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-16.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-16.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-17.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 10434573,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-17.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-17.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-18.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 2395593,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-18.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-18.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-19.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 4017565,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-19.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-19.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-20.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 6592186,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-20.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-20.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-21.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 1730851,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-21.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-21.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-22.mp4",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "video/mp4",
+      "bytes": 6906872,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-22.mp4",
+      "publicUrl": "/assets/videos/testimonial-videos/video-22.mp4",
+      "types": [
+        "source",
+        "video-source"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-01.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 40804,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-01.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-01.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-02.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 43516,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-02.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-02.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-03.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 41661,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-03.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-03.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-04.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 38944,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-04.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-04.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-05.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 36087,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-05.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-05.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-06.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 44354,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-06.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-06.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-07.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 16536,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-07.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-07.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-08.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 17753,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-08.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-08.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-09.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 17597,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-09.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-09.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-10.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 17637,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-10.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-10.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-11.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 17633,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-11.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-11.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-12.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 17155,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-12.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-12.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-13.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 84325,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-13.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-13.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-14.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 92021,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-14.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-14.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-15.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 124753,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-15.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-15.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-16.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 101189,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-16.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-16.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-17.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 116469,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-17.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-17.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-18.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 95720,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-18.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-18.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-19.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 114854,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-19.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-19.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-20.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 112967,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-20.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-20.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-21.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 115527,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-21.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-21.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/videos/testimonial-videos/video-22.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 103110,
+      "downloaded": true,
+      "localPath": "public/assets/videos/testimonial-videos/video-22.jpg",
+      "publicUrl": "/assets/videos/testimonial-videos/video-22.jpg",
+      "types": [
+        "video-poster"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/testimonial-videos"
+      ]
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap",
+      "sameOrigin": false,
+      "downloaded": false,
+      "localPath": null,
+      "types": [
+        "css-url"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/css/site.min.css"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/about-bg-pattern.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 94592,
+      "downloaded": true,
+      "localPath": "public/assets/images/about-bg-pattern.png",
+      "publicUrl": "/assets/images/about-bg-pattern.png",
+      "types": [
+        "css-url"
+      ],
+      "referencedBy": [
+        "https://foreversmiles.in/css/site.min.css"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/blog2.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 281476,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/blog2.png",
+      "publicUrl": "/assets/images/blogs/blog2.png",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/blog3.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 272483,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/blog3.png",
+      "publicUrl": "/assets/images/blogs/blog3.png",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/blogs/blog4.png",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 268912,
+      "downloaded": true,
+      "localPath": "public/assets/images/blogs/blog4.png",
+      "publicUrl": "/assets/images/blogs/blog4.png",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-anterior-design-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 122851,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-anterior-design-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-anterior-design-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-anterior-design-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 115360,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-anterior-design-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-anterior-design-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-cleaning-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 96469,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-cleaning-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-cleaning-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-cleaning-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 123153,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-cleaning-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-cleaning-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-complete-denture-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 160026,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-complete-denture-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-complete-denture-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-complete-denture-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 159382,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-complete-denture-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-complete-denture-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-diastema-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 67687,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-diastema-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-diastema-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-diastema-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 64422,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-diastema-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-diastema-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-digital-implant-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 119165,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-digital-implant-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-digital-implant-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-digital-implant-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 103383,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-digital-implant-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-digital-implant-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-full-arch-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 71972,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-full-arch-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-full-arch-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-full-arch-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 85714,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-full-arch-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-full-arch-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-immediate-implant-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 270577,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-immediate-implant-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-immediate-implant-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-immediate-implant-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 105639,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-immediate-implant-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-immediate-implant-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-lower-arch-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 159013,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-lower-arch-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-lower-arch-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-lower-arch-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 173028,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-lower-arch-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-lower-arch-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-posterior-implant-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 57792,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-posterior-implant-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-posterior-implant-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-posterior-implant-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 72690,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-posterior-implant-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-posterior-implant-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-smile-makeover-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 170812,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-smile-makeover-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-smile-makeover-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-smile-makeover-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 132183,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-smile-makeover-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-smile-makeover-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-upper-makeover-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 132935,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-upper-makeover-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-upper-makeover-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-upper-makeover-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 116578,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-upper-makeover-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-upper-makeover-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-zirconia-crowns-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 127419,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-zirconia-crowns-after.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-zirconia-crowns-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/before-after/case-zirconia-crowns-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 111405,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/before-after/case-zirconia-crowns-before.jpg",
+      "publicUrl": "/assets/images/gallery/before-after/case-zirconia-crowns-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-consultation.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 122762,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-consultation.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-consultation.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-exterior.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 151121,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-exterior.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-exterior.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-interior-1.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 180997,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-interior-1.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-interior-1.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-interior-2.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 169290,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-interior-2.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-interior-2.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-interior-3.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 191659,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-interior-3.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-interior-3.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-lounge.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 127374,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-lounge.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-lounge.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-operatory-1.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 108744,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-operatory-1.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-operatory-1.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-operatory-2.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 74567,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-operatory-2.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-operatory-2.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-reception.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 121078,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-reception.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-reception.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-staff.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 117743,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-staff.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-staff.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-team.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 146369,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-team.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-team.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/gallery/clinic/clinic-waiting.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 114911,
+      "downloaded": true,
+      "localPath": "public/assets/images/gallery/clinic/clinic-waiting.jpg",
+      "publicUrl": "/assets/images/gallery/clinic/clinic-waiting.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-2-mobile.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 96104,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-2-mobile.webp",
+      "publicUrl": "/assets/images/homeslider/hero-2-mobile.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-2.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 326266,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-2.webp",
+      "publicUrl": "/assets/images/homeslider/hero-2.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-3-mobile.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 122620,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-3-mobile.webp",
+      "publicUrl": "/assets/images/homeslider/hero-3-mobile.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-3.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 173008,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-3.webp",
+      "publicUrl": "/assets/images/homeslider/hero-3.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-4-mobile.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 73446,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-4-mobile.webp",
+      "publicUrl": "/assets/images/homeslider/hero-4-mobile.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-4.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 190252,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-4.webp",
+      "publicUrl": "/assets/images/homeslider/hero-4.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-5-mobile.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 117448,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-5-mobile.webp",
+      "publicUrl": "/assets/images/homeslider/hero-5-mobile.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-5.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 195488,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-5.webp",
+      "publicUrl": "/assets/images/homeslider/hero-5.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-6-mobile.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 39344,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-6-mobile.webp",
+      "publicUrl": "/assets/images/homeslider/hero-6-mobile.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-6.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 149924,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-6.webp",
+      "publicUrl": "/assets/images/homeslider/hero-6.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-bg-mobile.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 156546,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-bg-mobile.webp",
+      "publicUrl": "/assets/images/homeslider/hero-bg-mobile.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/homeslider/hero-bg.webp",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/webp",
+      "bytes": 138054,
+      "downloaded": true,
+      "localPath": "public/assets/images/homeslider/hero-bg.webp",
+      "publicUrl": "/assets/images/homeslider/hero-bg.webp",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient1-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 43375,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient1-after.jpg",
+      "publicUrl": "/assets/images/results/patient1-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient1-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 41920,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient1-before.jpg",
+      "publicUrl": "/assets/images/results/patient1-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient2-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 22046,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient2-after.jpg",
+      "publicUrl": "/assets/images/results/patient2-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient2-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 23887,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient2-before.jpg",
+      "publicUrl": "/assets/images/results/patient2-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient4-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 24397,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient4-after.jpg",
+      "publicUrl": "/assets/images/results/patient4-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient4-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 34405,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient4-before.jpg",
+      "publicUrl": "/assets/images/results/patient4-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient5-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 29576,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient5-after.jpg",
+      "publicUrl": "/assets/images/results/patient5-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient5-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 28781,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient5-before.jpg",
+      "publicUrl": "/assets/images/results/patient5-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient6-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 35860,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient6-after.jpg",
+      "publicUrl": "/assets/images/results/patient6-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient6-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 40068,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient6-before.jpg",
+      "publicUrl": "/assets/images/results/patient6-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient7-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 44605,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient7-after.jpg",
+      "publicUrl": "/assets/images/results/patient7-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient7-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 46386,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient7-before.jpg",
+      "publicUrl": "/assets/images/results/patient7-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient8-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 39709,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient8-after.jpg",
+      "publicUrl": "/assets/images/results/patient8-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient8-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 38259,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient8-before.jpg",
+      "publicUrl": "/assets/images/results/patient8-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient9-after.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 61454,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient9-after.jpg",
+      "publicUrl": "/assets/images/results/patient9-after.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    },
+    {
+      "url": "https://foreversmiles.in/assets/images/results/patient9-before.jpg",
+      "sameOrigin": true,
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 60803,
+      "downloaded": true,
+      "localPath": "public/assets/images/results/patient9-before.jpg",
+      "publicUrl": "/assets/images/results/patient9-before.jpg",
+      "types": [
+        "script-or-data-attr"
+      ],
+      "referencedBy": [
+        "discovered-in-html-css-js-scan"
+      ]
+    }
+  ]
+}

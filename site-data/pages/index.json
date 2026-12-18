@@ -1,0 +1,2757 @@
+{
+  "url": "https://foreversmiles.in/",
+  "finalUrl": "https://foreversmiles.in/",
+  "route": "/",
+  "slug": "index",
+  "status": 200,
+  "inSitemap": true,
+  "rawHtmlPath": "raw-html/index.html",
+  "seo": {
+    "lang": "en",
+    "title": "Forever Smiles : Best Dental Clinic in Ludhiana | Best Dental Clinic in Mullanpur, Jagraon, Punjab",
+    "description": "Looking for the best dentist in Mullanpur? Forever Smiles offers expert dental care, advanced treatments, and personalized solutions for every patient. Trusted by patients seeking the best dental clinic in Mullanpur, Ludhiana, Punjab, we are committed to providing comfortable, quality dental care for healthy and confident smiles.",
+    "keywords": "Best Dental Clinic in Ludhiana, Best Dental Clinic in Mullanpur, Best Dental Clinic in Jagraon, Best Dental Clinic in Punjab, Best Dentist in Mullanpur, Toothcare Dental in Ludhiana",
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://foreversmiles.in/",
+    "openGraph": {},
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "content": "Looking for the best dentist in Mullanpur? Forever Smiles offers expert dental care, advanced treatments, and personalized solutions for every patient. Trusted by patients seeking the best dental clinic in Mullanpur, Ludhiana, Punjab, we are committed to providing comfortable, quality dental care for healthy and confident smiles."
+      },
+      {
+        "name": "keywords",
+        "content": "Best Dental Clinic in Ludhiana, Best Dental Clinic in Mullanpur, Best Dental Clinic in Jagraon, Best Dental Clinic in Punjab, Best Dentist in Mullanpur, Toothcare Dental in Ludhiana"
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "preconnect",
+        "href": "https://www.googletagmanager.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://cdnjs.cloudflare.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "./assets/images/homeslider/hero-bg.png",
+        "media": "(min-width: 769px)"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "./assets/images/homeslider/hero-bg-mobile.png",
+        "media": "(max-width: 768px)"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/site.min.css"
+      },
+      {
+        "rel": "preload",
+        "as": "style",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+        "onload": "this.onload=null;this.rel='stylesheet'"
+      },
+      {
+        "rel": "preload",
+        "as": "style",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css",
+        "onload": "this.onload=null;this.rel='stylesheet'"
+      },
+      {
+        "rel": "preload",
+        "as": "style",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css",
+        "onload": "this.onload=null;this.rel='stylesheet'"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalOrganization",
+        "name": "Forever Smile Dental Clinic & Implant Centre",
+        "alternateName": "Forever Smile",
+        "url": "https://foreversmiles.in/",
+        "logo": "https://foreversmiles.in/assets/images/logo.png",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "9888855333",
+            "contactType": "customer service",
+            "areaServed": "IN",
+            "availableLanguage": [
+              "en",
+              "Hindi",
+              "Panjabi"
+            ]
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "9996479555",
+            "contactType": "customer service",
+            "areaServed": "IN",
+            "availableLanguage": [
+              "en",
+              "Hindi",
+              "Panjabi"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/itanshugoel/",
+          "https://www.instagram.com/itanshu_foreversmiles?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+          "https://www.youtube.com/@ForeverSmilesDentalClinicLdh"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Forever Smile Dental Clinic & Implant Centre",
+        "image": "https://foreversmiles.in/assets/images/logo.png",
+        "@id": "https://foreversmiles.in/",
+        "url": "https://foreversmiles.in/",
+        "telephone": "+919888855333, +919996479555",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "GTB National College Dakha, road, adjacent Bsnl tower, near pandta da dhaba,",
+          "addressLocality": "Mullanpur Dakha,  Ludhiana, Punjab",
+          "postalCode": "141101",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.8563121,
+          "longitude": 75.68317139999999
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "sameAs": [
+          "https://www.facebook.com/itanshugoel/",
+          "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "https://www.instagram.com/itanshu_foreversmiles?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+        ],
+        "department": {
+          "@type": "LocalBusiness",
+          "name": "Forever Smile Dental Clinic & Implant Centre",
+          "image": "https://foreversmiles.in/assets/images/logo.png",
+          "telephone": "+919888855333, +919996479555"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How often should I visit the dentist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is recommended to visit the dentist every 6 months for a check-up and cleaning. Regular visits help detect problems early and maintain healthy teeth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are dental treatments painful?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most modern dental treatments are comfortable and performed with proper anesthesia. Our focus is to ensure minimal discomfort during procedures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does teeth whitening last?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Teeth whitening results can last from several months to a few years. Good oral hygiene and avoiding staining foods help maintain the results."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a root canal treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A root canal removes infection from inside the tooth to relieve pain. It helps save your natural tooth and prevents extraction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are dental aligners better than braces?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What dental services does Forever Smile offer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We provide complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is treatment at Forever Smile safe and hygienic?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we follow strict international standard sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at every stage of treatment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer painless and advanced dental treatments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We use modern technology like laser dentistry and advanced clinical tools to ensure precise, minimally invasive, and comfortable treatments for every patient."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org/",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://foreversmiles.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About Us",
+            "item": "https://foreversmiles.in/about-us"
+          }
+        ]
+      }
+    ],
+    "gtmIds": [
+      "GTM-PR93BQ6R"
+    ]
+  },
+  "content": {
+    "h1": "Forever Smiles -Because Every Smile Deserves Perfection!",
+    "headings": [
+      {
+        "level": 1,
+        "tag": "h1",
+        "text": "Forever Smiles -Because Every Smile Deserves Perfection!"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "1,100+"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "15+"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "6+"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "481+"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Dental Care for Kids"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Preventive Dentistry"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Root Canal Treatment"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dental Aligners"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Dental Care for Adults"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dental Aligners (Invisalign)"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Smile Makeover"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Laser Dentistry"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dental Implants"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Root Canal Treatment"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dentures / RPDs"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "General Dentistry"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Full Mouth Rehabilitation"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Meet Our Experts"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dr. Itanshu Goel"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dr. Shifali Goel"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "About Forever Smiles"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "International Standard Sterilization"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "TIER 1"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "TIER 2"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "TIER 3"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "TIER 4"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Book Your Consultation!"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Latest Technologies with us"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "CBCT 3D Imaging"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Dental Lasers"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Osstem K3 Dental Chair"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Nitrous Oxide (Laughing Gas)"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "3Shape TRIOS 3"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Trusted Implant Solutions"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Medical-Grade Sterilisation"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Awards & Achievements"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Why Choose Forever Smiles?"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Advanced Clinical Infrastructure"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Personalized Treatment Plans"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Strict Sterilization Standards"
+      },
+      {
+        "level": 3,
+        "tag": "h3",
+        "text": "Comprehensive Dental Solutions"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Explore Cosmetic Procedures to Enhance Your Smile"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "Testimonial – Creating OneSmile at a Time"
+      },
+      {
+        "level": 2,
+        "tag": "h2",
+        "text": "FAQ"
+      }
+    ],
+    "wordCount": 1460,
+    "mainText": "Forever Smiles -Because Every Smile Deserves Perfection! Caring for your smile at every stage of life. Your comfort, health, and confidence are our priority. Book An Appointment 4.8 STAR | 481 REVIEWS Forever Smile is committed to providing advanced, patient-focused dental care for children and adults. Recognised by many patients as the best dental clinic in Ludhiana, we focus on providing safe, comfortable and personalised dental treatments using modern technology and expert care. 1,100+ PERFORMED SURGERIES 15+ YEARS EXPERIENCE 6+ STAFF MEMBERS 481+ POSITIVE REVIEWS Dental Care for Kids Preventive Dentistry Maintain strong, healthy, cavity-free teeth with regular dental checkups and preventive treatments that protect against gum disease, enamel wear, and tooth decay. Our preventive dental care includes professional fluoride applications and properly fitted dental sealants for long-lasting protection. Fluoride Application Pit & Fissure Sealants Root Canal Treatment Treats bacteria from the infected root canal, prevents the tooth's reinfection, and saves the natural tooth to smile and chew with no complications. Dental Aligners Transparent, removable medical-grade plastic aligners will be used to straighten teeth in kids and adults, without replacing traditional braces. Dental Care for Adults From routine checkups to advanced treatments, we help you address all your dental concerns with confidence. At Forever Smile, we focus on building a strong, healthy oral care routine tailored to your needs. Patients searching for the Best Dental Clinic in Punjab and the Best Dental Clinic in Mullanpur trust us for complete dental care under one roof. Dental Aligners (Invisalign) Custom-made, removable, clear plastic aligners are used that gently straighten your teeth. They are discreet alternatives to the traditional metal braces and are ideal for crowding, spacing, and bite issues (mild to moderate). Smile Makeover Enhance your smile with customized cosmetic treatments tailored to your requirements. Teeth Whitening Veneers Tooth Jewellery Gum ContouringCosmetic Bonding We combine aesthetics and precision to create a naturally beautiful, confident smile. Laser Dentistry Advanced laser technology is used for precise and minimally invasive dental procedures. It helps reduce bleeding, supports faster healing, and improves comfort during gum treatments, cavity care, and other dental procedures. Dental Implants Permanent tooth replacement solution that restores function and natural appearance. Root Canal Treatment Removes infection from inside the tooth and preserves your natural tooth structure for normal chewing and function. Dentures / RPDs Removable prosthetic solutions to replace missing teeth and improve speech, chewing, and facial appearance. General Dentistry Routine check-ups, cleanings, and preventive care to maintain oral health. Perform treatments like crowns & bridges, dental fillings, scaling and polishing, gum treatment, and wisdom tooth removal. Full Mouth Rehabilitation Comprehensive treatment plan to restore function, comfort, and overall dental health. Meet Our Experts Dr. Itanshu Goel BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant | Training (IHDE Switzerland) View Details Dr. Shifali Goel BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist View Details About Forever Smiles At Forever Smile, we understand that every smile is different and requires personalized care. Our approach focuses on creating treatment plans that match your individual needs, dental condition, and aesthetic goals. From preventive check-ups and hygiene care to advanced restorative and cosmetic procedures, we provide all dental treatments under one roof. Our team prioritizes precision, comfort, and long-term oral health at every step. Recognized by many families as the Best Dental Clinic in Jagraon, we are committed to helping you achieve a healthy, confident, and naturally beautiful smile through thoughtful planning and modern dental techniques.Read More 4.8 STAR 481 REVIEWS International Standard Sterilization We follow a strict four-step sterilization protocol for all non-disposable instruments to maintain the highest levels of hygiene and patient safety. Our clinic follows internationally recommended sterilization guidelines and monitoring procedures. All processes align with standards set by the American Dental Association (ADA) and the Occupational Safety and Health Administration (OSHA), ensuring a safe and controlled clinical environment at every stage of treatment. TIER 1 Scrubbing The Instruments Thoroughly In Warm Running Water TIER 2 Biosonic- Ultra Sonic Cleaning Aid For Chemical & Ultrasonic Sterilization TIER 3 Packaging Of Ultrasonically Cleaned Instruments in Self Sealing Pouches TIER 4 Autoclaving The Packed Instruments In Faro Class B Autoclave – The Gold Standard In Autoclaving. Book Your Consultation! Scheduling your visit to Forever Smile is simple and convenient. Whether you need a routine check-up or specialized treatment, our easy booking system helps you choose a time that works best for you. Book your appointment today and take the first step toward a healthier, brighter smile at the best Dental Clinic in Ludhiana. Select Treatment Dental Aligners (Invisalign)-adult Smile Makeover-adult Laser Dentistry-adult Dental Implants-adult Root Canal Treatment-adult Dentures / RPDs-adult General Dentistry-adult Full Mouth Rehabilitation-adult TMJ And Headache Treatment-adult Preventive Dentistry-kids Fluoride Application-kids Pit & Fissure Sealants-kids Root Canal Treatment-kids Dental Aligners-kids Submit Latest Technologies with us Vatech A9 CBCT 3D Imaging Captures high-resolution 3D scans of teeth, jawbone, and nerves for safer, faster, and more accurate implant planning. Dentsply Sirona Dental Lasers Minimally invasive laser procedures that reduce pain, swelling, and bleeding while promoting faster healing. South Korea Osstem K3 Dental Chair Imported ergonomic dental chair engineered for maximum patient comfort and smooth positioning during treatments. Slim Master CS/AT-SM Nitrous Oxide (Laughing Gas) Gentle conscious sedation that keeps anxious patients calm and relaxed while wearing off quickly after treatment. Intraoral Scanner 3Shape TRIOS 3 Captures precise 3D digital tooth impressions without messy molds for faster, better-fitting crowns and aligners. W&H + Nobel Biocare Trusted Implant Solutions Precision W&H physiodispenser paired with globally proven Nobel Biocare (Sweden) implants for lasting results. Melag Germany Medical-Grade Sterilisation Strict ultrasonic cleaning and German Melag autoclave protocols ensuring a safe, infection-free environment. View More Awards & Achievements Why Choose Forever Smiles? Evidence-Based Treatment: All treatment procedures are planned using clinically proven methods and modern dental protocols to ensure safe, reliable outcomes. Advanced Clinical Infrastructure Equipped with the latest technology to support accurate diagnosis, precise treatment, and consistent clinical results. Personalized Treatment Plans Customized dental treatments are recommended after careful evaluation of your oral condition, concerns, and long-term goals. Strict Sterilization Standards Adherence to international standard sterilization and infection-control guidelines to maintain a safe and hygienic clinical environment. Comprehensive Dental Solutions Preventive, restorative, cosmetic, and surgical care delivered through structured and systematic treatment planning. Book An Appointment Case Studies Explore Cosmetic Procedures to Enhance Your Smile Enhance the appearance of your smile with advanced cosmetic dental treatments at Forever Smile. From whitening and veneers to complete smile makeovers, we provide customized dental treatments to improve brightness, symmetry, and overall aesthetics for a confident and radiant smile Testimonial – Creating OneSmile at a Time Based on 481 reviews \"Best in town.... Excellent service. Phenomenal customer service. You won't regret coming here.\" K Karanjot Singh \"Best treatment in whole region.\" M Monu Goyal \"I have been a patient at Forever Smiles Dental Clinic for a while now and I can confidently say it's the best dental clinic in Ludhiana. Must visit.\" M Meenu Thaman \"I had an amazing experience at Forever Smiles. Everyone is very cooperative and I'm happy and satisfied with my smile makeover treatment in Ludhiana.\" A Anmol Saini \"Best dental clinic in Ludhiana region. Services are best and so are doctors.\" P Pardeep Goyal FAQ How often should I visit the dentist? It is recommended to visit the dentist every 6 months for a check-up and cleaning. Regular visits help detect problems early and maintain healthy teeth. Are dental treatments painful? At the best Clinic in Jalandhar, the Most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures. How long does teeth whitening last? Teeth whitening results can last from several months to a few years. Good oral hygiene and avoiding staining foods help maintain the results. What is a root canal treatment? A root canal removes infection from inside the tooth to relieve pain. It helps save your natural tooth and prevents extraction. Are dental aligners better than braces? Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs. What dental services does Forever Smile offer? Our Best Dentist in Mullanpur provides complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience. Is treatment at Forever Smile safe and hygienic? Yes, we follow strict international sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at Best Clinic in Punjab at every stage of treatment. Do you offer painless and advanced dental treatments? We use modern technology like laser dentistry and advanced clinical tools to ensure precise, minimally invasive, and comfortable treatments for every patient.",
+    "fullBodyText": "Open menu Close menu Home About Us Our Services For Adults Dental Aligners (Invisalign) Smile Makeover Laser Dentistry Dental Implants Root Canal Treatment Dentures / RPDs General Dentistry Full Mouth Rehabilitation TMJ And Headache Treatment For Kids Preventive Dentistry Fluoride Application Pit & Fissure Sealants Root Canal Treatment Dental Aligners Technologies Gallery Testimonial Videos Case Studies Clinic Blog Contact Us Book An Appointment Forever Smiles -Because Every Smile Deserves Perfection! Caring for your smile at every stage of life. Your comfort, health, and confidence are our priority. Book An Appointment 4.8 STAR | 481 REVIEWS Forever Smile is committed to providing advanced, patient-focused dental care for children and adults. Recognised by many patients as the best dental clinic in Ludhiana, we focus on providing safe, comfortable and personalised dental treatments using modern technology and expert care. 1,100+ PERFORMED SURGERIES 15+ YEARS EXPERIENCE 6+ STAFF MEMBERS 481+ POSITIVE REVIEWS Dental Care for Kids Preventive Dentistry Maintain strong, healthy, cavity-free teeth with regular dental checkups and preventive treatments that protect against gum disease, enamel wear, and tooth decay. Our preventive dental care includes professional fluoride applications and properly fitted dental sealants for long-lasting protection. Fluoride Application Pit & Fissure Sealants Root Canal Treatment Treats bacteria from the infected root canal, prevents the tooth's reinfection, and saves the natural tooth to smile and chew with no complications. Dental Aligners Transparent, removable medical-grade plastic aligners will be used to straighten teeth in kids and adults, without replacing traditional braces. Dental Care for Adults From routine checkups to advanced treatments, we help you address all your dental concerns with confidence. At Forever Smile, we focus on building a strong, healthy oral care routine tailored to your needs. Patients searching for the Best Dental Clinic in Punjab and the Best Dental Clinic in Mullanpur trust us for complete dental care under one roof. Dental Aligners (Invisalign) Custom-made, removable, clear plastic aligners are used that gently straighten your teeth. They are discreet alternatives to the traditional metal braces and are ideal for crowding, spacing, and bite issues (mild to moderate). Smile Makeover Enhance your smile with customized cosmetic treatments tailored to your requirements. Teeth Whitening Veneers Tooth Jewellery Gum ContouringCosmetic Bonding We combine aesthetics and precision to create a naturally beautiful, confident smile. Laser Dentistry Advanced laser technology is used for precise and minimally invasive dental procedures. It helps reduce bleeding, supports faster healing, and improves comfort during gum treatments, cavity care, and other dental procedures. Dental Implants Permanent tooth replacement solution that restores function and natural appearance. Root Canal Treatment Removes infection from inside the tooth and preserves your natural tooth structure for normal chewing and function. Dentures / RPDs Removable prosthetic solutions to replace missing teeth and improve speech, chewing, and facial appearance. General Dentistry Routine check-ups, cleanings, and preventive care to maintain oral health. Perform treatments like crowns & bridges, dental fillings, scaling and polishing, gum treatment, and wisdom tooth removal. Full Mouth Rehabilitation Comprehensive treatment plan to restore function, comfort, and overall dental health. Meet Our Experts Dr. Itanshu Goel BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant | Training (IHDE Switzerland) View Details Dr. Shifali Goel BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist View Details About Forever Smiles At Forever Smile, we understand that every smile is different and requires personalized care. Our approach focuses on creating treatment plans that match your individual needs, dental condition, and aesthetic goals. From preventive check-ups and hygiene care to advanced restorative and cosmetic procedures, we provide all dental treatments under one roof. Our team prioritizes precision, comfort, and long-term oral health at every step. Recognized by many families as the Best Dental Clinic in Jagraon, we are committed to helping you achieve a healthy, confident, and naturally beautiful smile through thoughtful planning and modern dental techniques.Read More 4.8 STAR 481 REVIEWS International Standard Sterilization We follow a strict four-step sterilization protocol for all non-disposable instruments to maintain the highest levels of hygiene and patient safety. Our clinic follows internationally recommended sterilization guidelines and monitoring procedures. All processes align with standards set by the American Dental Association (ADA) and the Occupational Safety and Health Administration (OSHA), ensuring a safe and controlled clinical environment at every stage of treatment. TIER 1 Scrubbing The Instruments Thoroughly In Warm Running Water TIER 2 Biosonic- Ultra Sonic Cleaning Aid For Chemical & Ultrasonic Sterilization TIER 3 Packaging Of Ultrasonically Cleaned Instruments in Self Sealing Pouches TIER 4 Autoclaving The Packed Instruments In Faro Class B Autoclave – The Gold Standard In Autoclaving. Book Your Consultation! Scheduling your visit to Forever Smile is simple and convenient. Whether you need a routine check-up or specialized treatment, our easy booking system helps you choose a time that works best for you. Book your appointment today and take the first step toward a healthier, brighter smile at the best Dental Clinic in Ludhiana. Select Treatment Dental Aligners (Invisalign)-adult Smile Makeover-adult Laser Dentistry-adult Dental Implants-adult Root Canal Treatment-adult Dentures / RPDs-adult General Dentistry-adult Full Mouth Rehabilitation-adult TMJ And Headache Treatment-adult Preventive Dentistry-kids Fluoride Application-kids Pit & Fissure Sealants-kids Root Canal Treatment-kids Dental Aligners-kids Submit Latest Technologies with us Vatech A9 CBCT 3D Imaging Captures high-resolution 3D scans of teeth, jawbone, and nerves for safer, faster, and more accurate implant planning. Dentsply Sirona Dental Lasers Minimally invasive laser procedures that reduce pain, swelling, and bleeding while promoting faster healing. South Korea Osstem K3 Dental Chair Imported ergonomic dental chair engineered for maximum patient comfort and smooth positioning during treatments. Slim Master CS/AT-SM Nitrous Oxide (Laughing Gas) Gentle conscious sedation that keeps anxious patients calm and relaxed while wearing off quickly after treatment. Intraoral Scanner 3Shape TRIOS 3 Captures precise 3D digital tooth impressions without messy molds for faster, better-fitting crowns and aligners. W&H + Nobel Biocare Trusted Implant Solutions Precision W&H physiodispenser paired with globally proven Nobel Biocare (Sweden) implants for lasting results. Melag Germany Medical-Grade Sterilisation Strict ultrasonic cleaning and German Melag autoclave protocols ensuring a safe, infection-free environment. View More Awards & Achievements Why Choose Forever Smiles? Evidence-Based Treatment: All treatment procedures are planned using clinically proven methods and modern dental protocols to ensure safe, reliable outcomes. Advanced Clinical Infrastructure Equipped with the latest technology to support accurate diagnosis, precise treatment, and consistent clinical results. Personalized Treatment Plans Customized dental treatments are recommended after careful evaluation of your oral condition, concerns, and long-term goals. Strict Sterilization Standards Adherence to international standard sterilization and infection-control guidelines to maintain a safe and hygienic clinical environment. Comprehensive Dental Solutions Preventive, restorative, cosmetic, and surgical care delivered through structured and systematic treatment planning. Book An Appointment Case Studies Explore Cosmetic Procedures to Enhance Your Smile Enhance the appearance of your smile with advanced cosmetic dental treatments at Forever Smile. From whitening and veneers to complete smile makeovers, we provide customized dental treatments to improve brightness, symmetry, and overall aesthetics for a confident and radiant smile Testimonial – Creating OneSmile at a Time Based on 481 reviews \"Best in town.... Excellent service. Phenomenal customer service. You won't regret coming here.\" K Karanjot Singh \"Best treatment in whole region.\" M Monu Goyal \"I have been a patient at Forever Smiles Dental Clinic for a while now and I can confidently say it's the best dental clinic in Ludhiana. Must visit.\" M Meenu Thaman \"I had an amazing experience at Forever Smiles. Everyone is very cooperative and I'm happy and satisfied with my smile makeover treatment in Ludhiana.\" A Anmol Saini \"Best dental clinic in Ludhiana region. Services are best and so are doctors.\" P Pardeep Goyal FAQ How often should I visit the dentist? It is recommended to visit the dentist every 6 months for a check-up and cleaning. Regular visits help detect problems early and maintain healthy teeth. Are dental treatments painful? At the best Clinic in Jalandhar, the Most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures. How long does teeth whitening last? Teeth whitening results can last from several months to a few years. Good oral hygiene and avoiding staining foods help maintain the results. What is a root canal treatment? A root canal removes infection from inside the tooth to relieve pain. It helps save your natural tooth and prevents extraction. Are dental aligners better than braces? Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs. What dental services does Forever Smile offer? Our Best Dentist in Mullanpur provides complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience. Is treatment at Forever Smile safe and hygienic? Yes, we follow strict international sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at Best Clinic in Punjab at every stage of treatment. Do you offer painless and advanced dental treatments? We use modern technology like laser dentistry and advanced clinical tools to ensure precise, minimally invasive, and comfortable treatments for every patient. Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Forever Smiles -Because Every Smile Deserves Perfection!"
+          }
+        ],
+        "paragraphs": [
+          "Caring for your smile at every stage of life. Your comfort, health, and confidence are our priority."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "./assets/images/homeslider/hero-bg.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/homeslider/hero-bg.png",
+            "alt": ""
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Book An Appointment"
+          }
+        ],
+        "text": "Forever Smiles -Because Every Smile Deserves Perfection! Caring for your smile at every stage of life. Your comfort, health, and confidence are our priority. Book An Appointment 4.8 STAR | 481 REVIEWS",
+        "html": "<section class=\"hero\">\n    <picture class=\"hero-bg-picture\">\n      <source data-hero-source=\"\" media=\"(max-width: 768px)\" srcset=\"./assets/images/homeslider/hero-bg-mobile.png\">\n      <img class=\"hero-bg-img\" src=\"./assets/images/homeslider/hero-bg.png\" alt=\"\" fetchpriority=\"high\" decoding=\"async\">\n    </picture>\n    <div class=\"hero-background\">\n      <div class=\"container\">\n        <div class=\"hero-content\">\n          <div class=\"hero-text\">\n            <h1 class=\"hero-title\">\n              Forever Smiles<br>\n              -Because Every Smile<br>\n              Deserves Perfection!\n            </h1>\n            <p class=\"hero-description\">\n              Caring for your smile at every stage of life. <br>\n              Your comfort, health, and confidence are our priority.\n            </p>\n            <a href=\"/contact-us\" class=\"btn btn-primary\">Book An Appointment</a>\n\n            <div class=\"google-reviews\">\n              <div class=\"reviews-badge\">\n                <div class=\"google-logo\">\n                  <img src=\"/assets/images/google.png\" alt=\"Google\">\n                </div>\n                <div class=\"stars\">\n                  <i class=\"fas fa-star\"></i>\n                  <i class=\"fas fa-star\"></i>\n                  <i class=\"fas fa-star\"></i>\n                  <i class=\"fas fa-star\"></i>\n                  <i class=\"fas fa-star\"></i>\n                </div>\n                <div class=\"reviews-text\">4.8 STAR | 481 REVIEWS</div>\n              </div>\n            </div>\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "stats",
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "1,100+"
+          },
+          {
+            "tag": "h3",
+            "text": "15+"
+          },
+          {
+            "tag": "h3",
+            "text": "6+"
+          },
+          {
+            "tag": "h3",
+            "text": "481+"
+          }
+        ],
+        "paragraphs": [
+          "Forever Smile is committed to providing advanced, patient-focused dental care for children and adults. Recognised by many patients as the best dental clinic in Ludhiana, we focus on providing safe, comfortable and personalised dental treatments using modern technology and expert care.",
+          "PERFORMED SURGERIES",
+          "YEARS EXPERIENCE",
+          "STAFF MEMBERS",
+          "POSITIVE REVIEWS"
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/stats1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats1.png",
+            "alt": "Surgeries"
+          },
+          {
+            "src": "/assets/images/stats2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats2.png",
+            "alt": "Experience"
+          },
+          {
+            "src": "/assets/images/stats3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats3.png",
+            "alt": "Staff"
+          },
+          {
+            "src": "/assets/images/stats4.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/stats4.png",
+            "alt": "Reviews"
+          }
+        ],
+        "links": [],
+        "text": "Forever Smile is committed to providing advanced, patient-focused dental care for children and adults. Recognised by many patients as the best dental clinic in Ludhiana, we focus on providing safe, comfortable and personalised dental treatments using modern technology and expert care. 1,100+ PERFORMED SURGERIES 15+ YEARS EXPERIENCE 6+ STAFF MEMBERS 481+ POSITIVE REVIEWS",
+        "html": "<section class=\"stats\">\n    <div class=\"container\">\n      <p class=\"stats-description\">\n        Forever Smile is committed to providing advanced, patient-focused dental care for children and adults.\n        Recognised by many patients as the <strong>best dental clinic in Ludhiana</strong>, we focus on providing safe,\n        comfortable and personalised dental treatments using modern technology and expert care.\n      </p>\n      <div class=\"stats-grid\">\n        <div class=\"stat-item\">\n          <div class=\"stat-icon\">\n            <img src=\"/assets/images/stats1.png\" alt=\"Surgeries\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"stat-content\">\n            <h3 class=\"stat-number\">1,100+</h3>\n            <p class=\"stat-label\">PERFORMED SURGERIES</p>\n          </div>\n        </div>\n\n        <div class=\"stat-item\">\n          <div class=\"stat-icon\">\n            <img src=\"/assets/images/stats2.png\" alt=\"Experience\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"stat-content\">\n            <h3 class=\"stat-number\">15+</h3>\n            <p class=\"stat-label\">YEARS EXPERIENCE</p>\n          </div>\n        </div>\n\n        <div class=\"stat-item\">\n          <div class=\"stat-icon\">\n            <img src=\"/assets/images/stats3.png\" alt=\"Staff\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"stat-content\">\n            <h3 class=\"stat-number\">6+</h3>\n            <p class=\"stat-label\">STAFF MEMBERS</p>\n          </div>\n        </div>\n\n        <div class=\"stat-item\">\n          <div class=\"stat-icon\">\n            <img src=\"/assets/images/stats4.png\" alt=\"Reviews\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"stat-content\">\n            <h3 class=\"stat-number\">481+</h3>\n            <p class=\"stat-label\">POSITIVE REVIEWS</p>\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "id": null,
+        "className": "services",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Dental Care for Kids"
+          },
+          {
+            "tag": "h3",
+            "text": "Preventive Dentistry"
+          },
+          {
+            "tag": "h3",
+            "text": "Root Canal Treatment"
+          },
+          {
+            "tag": "h3",
+            "text": "Dental Aligners"
+          }
+        ],
+        "paragraphs": [
+          "Maintain strong, healthy, cavity-free teeth with regular dental checkups and preventive treatments that protect against gum disease, enamel wear, and tooth decay. Our preventive dental care includes professional fluoride applications and properly fitted dental sealants for long-lasting protection.",
+          "Treats bacteria from the infected root canal, prevents the tooth's reinfection, and saves the natural tooth to smile and chew with no complications.",
+          "Transparent, removable medical-grade plastic aligners will be used to straighten teeth in kids and adults, without replacing traditional braces."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/careicon1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/careicon1.png",
+            "alt": "Preventive Dentistry Icon"
+          },
+          {
+            "src": "/assets/images/care1.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/care1.webp",
+            "alt": "Preventive Dentistry"
+          },
+          {
+            "src": "/assets/images/careicon2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/careicon2.png",
+            "alt": "Root Canal Icon"
+          },
+          {
+            "src": "/assets/images/care2.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/care2.webp",
+            "alt": "Root Canal Treatment"
+          },
+          {
+            "src": "/assets/images/careicon3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/careicon3.png",
+            "alt": "Dental Aligners Icon"
+          },
+          {
+            "src": "/assets/images/care3.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/care3.webp",
+            "alt": "Dental Aligners"
+          }
+        ],
+        "links": [
+          {
+            "href": "/fluoride-application",
+            "text": "Fluoride Application"
+          },
+          {
+            "href": "/pit-and-fissure-sealants",
+            "text": "Pit & Fissure Sealants"
+          }
+        ],
+        "text": "Dental Care for Kids Preventive Dentistry Maintain strong, healthy, cavity-free teeth with regular dental checkups and preventive treatments that protect against gum disease, enamel wear, and tooth decay. Our preventive dental care includes professional fluoride applications and properly fitted dental sealants for long-lasting protection. Fluoride Application Pit & Fissure Sealants Root Canal Treatment Treats bacteria from the infected root canal, prevents the tooth's reinfection, and saves the natural tooth to smile and chew with no complications. Dental Aligners Transparent, removable medical-grade plastic aligners will be used to straighten teeth in kids and adults, without replacing traditional braces.",
+        "html": "<section class=\"services\">\n    <div class=\"container\">\n      <div class=\"section-header\">\n        <!-- <p class=\"section-subtitle\">OUR SERVICES</p> -->\n        <h2 class=\"section-title\">Dental Care for Kids</h2>\n      </div>\n\n      <div class=\"services-list\">\n        <!-- Service Card 1 -->\n        <div class=\"service-card\" data-href=\"/preventive-dentistry\" style=\"cursor: pointer;\">\n          <div class=\"service-content\">\n            <div class=\"service-icon\">\n              <img src=\"/assets/images/careicon1.png\" alt=\"Preventive Dentistry Icon\" loading=\"lazy\" decoding=\"async\">\n            </div>\n            <div class=\"service-text\">\n              <h3 class=\"service-title\">Preventive Dentistry</h3>\n              <p class=\"service-description\">\n                Maintain strong, healthy, cavity-free teeth with regular\n                dental checkups and preventive treatments that protect against\n                gum disease, enamel wear, and tooth decay. Our preventive\n                dental care includes professional fluoride applications and\n                properly fitted dental sealants for long-lasting protection.\n              </p>\n              <div class=\"service-links\">\n                <a href=\"/fluoride-application\" class=\"service-link\">Fluoride Application <i class=\"fas fa-arrow-right\"></i></a>\n                <a href=\"/pit-and-fissure-sealants\" class=\"service-link\">Pit &amp; Fissure Sealants <i class=\"fas fa-arrow-right\"></i></a>\n              </div>\n            </div>\n          </div>\n          <div class=\"service-image\">\n            <img src=\"/assets/images/care1.webp\" alt=\"Preventive Dentistry\" loading=\"lazy\" decoding=\"async\">\n          </div>\n        </div>\n\n        <!-- Service Card 2 -->\n        <div class=\"service-card\" data-href=\"/kids-root-canal-treatment\" style=\"cursor: pointer;\">\n          <div class=\"service-content\">\n            <div class=\"service-icon\">\n              <img src=\"/assets/images/careicon2.png\" alt=\"Root Canal Icon\" loading=\"lazy\" decoding=\"async\">\n            </div>\n            <div class=\"service-text\">\n              <h3 class=\"service-title\">Root Canal Treatment</h3>\n              <p class=\"service-description\">\n                Treats bacteria from the infected root canal, prevents the\n                tooth's reinfection, and saves the natural tooth to smile and\n                chew with no complications.\n              </p>\n            </div>\n          </div>\n          <div class=\"service-image\">\n            <img src=\"/assets/images/care2.webp\" alt=\"Root Canal Treatment\" loading=\"lazy\" decoding=\"async\">\n          </div>\n        </div>\n\n        <!-- Service Card 3 -->\n        <div class=\"service-card\" data-href=\"/kids-dental-aligners\" style=\"cursor: pointer;\">\n          <div class=\"service-content\">\n            <div class=\"service-icon\">\n              <img src=\"/assets/images/careicon3.png\" alt=\"Dental Aligners Icon\" loading=\"lazy\" decoding=\"async\">\n            </div>\n            <div class=\"service-text\">\n              <h3 class=\"service-title\">Dental Aligners</h3>\n              <p class=\"service-description\">\n                Transparent, removable medical-grade plastic aligners will be\n                used to straighten teeth in kids and adults, without replacing\n                traditional braces.\n              </p>\n            </div>\n          </div>\n          <div class=\"service-image\">\n            <img src=\"/assets/images/care3.webp\" alt=\"Dental Aligners\" loading=\"lazy\" decoding=\"async\">\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "id": "adult-care",
+        "className": "adult-care",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Dental Care for Adults"
+          },
+          {
+            "tag": "h3",
+            "text": "Dental Aligners (Invisalign)"
+          },
+          {
+            "tag": "h3",
+            "text": "Smile Makeover"
+          },
+          {
+            "tag": "h3",
+            "text": "Laser Dentistry"
+          },
+          {
+            "tag": "h3",
+            "text": "Dental Implants"
+          },
+          {
+            "tag": "h3",
+            "text": "Root Canal Treatment"
+          },
+          {
+            "tag": "h3",
+            "text": "Dentures / RPDs"
+          },
+          {
+            "tag": "h3",
+            "text": "General Dentistry"
+          },
+          {
+            "tag": "h3",
+            "text": "Full Mouth Rehabilitation"
+          }
+        ],
+        "paragraphs": [
+          "From routine checkups to advanced treatments, we help you address all your dental concerns with confidence. At Forever Smile, we focus on building a strong, healthy oral care routine tailored to your needs. Patients searching for the Best Dental Clinic in Punjab and the Best Dental Clinic in Mullanpur trust us for complete dental care under one roof.",
+          "Custom-made, removable, clear plastic aligners are used that gently straighten your teeth. They are discreet alternatives to the traditional metal braces and are ideal for crowding, spacing, and bite issues (mild to moderate).",
+          "Enhance your smile with customized cosmetic treatments tailored to your requirements.",
+          "We combine aesthetics and precision to create a naturally beautiful, confident smile.",
+          "Advanced laser technology is used for precise and minimally invasive dental procedures. It helps reduce bleeding, supports faster healing, and improves comfort during gum treatments, cavity care, and other dental procedures.",
+          "Permanent tooth replacement solution that restores function and natural appearance.",
+          "Removes infection from inside the tooth and preserves your natural tooth structure for normal chewing and function.",
+          "Removable prosthetic solutions to replace missing teeth and improve speech, chewing, and facial appearance.",
+          "Routine check-ups, cleanings, and preventive care to maintain oral health. Perform treatments like crowns & bridges, dental fillings, scaling and polishing, gum treatment, and wisdom tooth removal.",
+          "Comprehensive treatment plan to restore function, comfort, and overall dental health."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/adult1.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult1.webp",
+            "alt": "Dental Aligners (Invisalign)"
+          },
+          {
+            "src": "/assets/images/adult2.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult2.webp",
+            "alt": "Smile Makeover"
+          },
+          {
+            "src": "/assets/images/adult3.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult3.webp",
+            "alt": "Laser Dentistry"
+          },
+          {
+            "src": "/assets/images/adult4.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult4.webp",
+            "alt": "Dental Implants"
+          },
+          {
+            "src": "/assets/images/adult5.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult5.webp",
+            "alt": "Dental Implants"
+          },
+          {
+            "src": "/assets/images/adult6.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult6.webp",
+            "alt": "Dental Implants"
+          },
+          {
+            "src": "/assets/images/adult7.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult7.webp",
+            "alt": "Dental Implants"
+          },
+          {
+            "src": "/assets/images/adult8.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/adult8.webp",
+            "alt": "Dental Implants"
+          }
+        ],
+        "links": [
+          {
+            "href": "/smile-makeover",
+            "text": "Teeth Whitening"
+          },
+          {
+            "href": "/smile-makeover",
+            "text": "Veneers"
+          },
+          {
+            "href": "/smile-makeover",
+            "text": "Tooth Jewellery"
+          },
+          {
+            "href": "/smile-makeover",
+            "text": "Gum Contouring"
+          },
+          {
+            "href": "/smile-makeover",
+            "text": "Cosmetic Bonding"
+          }
+        ],
+        "text": "Dental Care for Adults From routine checkups to advanced treatments, we help you address all your dental concerns with confidence. At Forever Smile, we focus on building a strong, healthy oral care routine tailored to your needs. Patients searching for the Best Dental Clinic in Punjab and the Best Dental Clinic in Mullanpur trust us for complete dental care under one roof. Dental Aligners (Invisalign) Custom-made, removable, clear plastic aligners are used that gently straighten your teeth. They are discreet alternatives to the traditional metal braces and are ideal for crowding, spacing, and bite issues (mild to moderate). Smile Makeover Enhance your smile with customized cosmetic treatments tailored to your requirements. Teeth Whitening Veneers Tooth Jewellery Gum ContouringCosmetic Bonding We combine aesthetics and precision to create a naturally beautiful, confident smile. Laser Dentistry Advanced laser technology is used for precise and minimally invasive dental procedures. It helps reduce bleeding, supports faster healing, and improves comfort during gum treatments, cavity care, and other dental procedures. Dental Implants Permanent tooth replacement solution that restores function and natural appearance. Root Canal Treatment Removes infection from inside the tooth and preserves your natural tooth structure for normal chewing and function. Dentures / RPDs Removable prosthetic solutions to replace missing teeth and improve speech, chewing, and facial appearance. General Dentistry Routine check-ups, cleanings, and preventive care to maintain oral health. Perform treatments like crowns & bridges, dental fillings, scaling and polishing, gum treatment, and wisdom tooth removal. Full Mouth Rehabilitation Comprehensive treatment plan to restore function, comfort, and overall dental health.",
+        "html": "<section class=\"adult-care\" id=\"adult-care\">\n    <div class=\"container\">\n      <div class=\"adult-care-header\">\n        <h2 class=\"adult-care-title\">Dental Care for Adults</h2>\n        <p class=\"adult-care-text\">\n          From routine checkups to advanced treatments, we help you address\n          all your dental concerns with confidence. At Forever Smile, we focus\n          on building a strong, healthy oral care routine tailored to your\n          needs. Patients searching for the\n          <strong>Best Dental Clinic in Punjab</strong> and the\n          <strong>Best Dental Clinic in Mullanpur</strong> trust us for\n          complete dental care under one roof.\n        </p>\n      </div>\n\n      <div class=\"adult-care-carousel owl-carousel\">\n        <article class=\"adult-card\" data-href=\"/dental-aligners-invisalign\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult1.webp\" alt=\"Dental Aligners (Invisalign)\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Dental Aligners (Invisalign)</h3>\n            <p class=\"adult-card-desc\">\n              Custom-made, removable, clear plastic aligners are used that\n              gently straighten your teeth. They are discreet alternatives to\n              the traditional metal braces and are ideal for crowding,\n              spacing, and bite issues (mild to moderate).\n            </p>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/smile-makeover\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult2.webp\" alt=\"Smile Makeover\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Smile Makeover</h3>\n            <p class=\"adult-card-desc\">\n              Enhance your smile with customized cosmetic treatments tailored\n              to your requirements.\n            </p>\n            <div class=\"adult-card-links\">\n              <a href=\"/smile-makeover\" class=\"adult-card-link\">Teeth Whitening <i class=\"fas fa-arrow-right\"></i></a>\n              <a href=\"/smile-makeover\" class=\"adult-card-link\">Veneers <i class=\"fas fa-arrow-right\"></i></a>\n              <a href=\"/smile-makeover\" class=\"adult-card-link\">Tooth Jewellery <i class=\"fas fa-arrow-right\"></i></a><a href=\"/smile-makeover\" class=\"adult-card-link\">Gum Contouring<i class=\"fas fa-arrow-right\"></i></a><a href=\"/smile-makeover\" class=\"adult-card-link\">Cosmetic Bonding<i class=\"fas fa-arrow-right\"></i></a>\n              <p class=\"adult-card-desc\">\n                We combine aesthetics and precision to create a naturally\n                beautiful, confident smile.\n              </p>\n            </div>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/laser-dentistry\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult3.webp\" alt=\"Laser Dentistry\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Laser Dentistry</h3>\n            <p class=\"adult-card-desc\">\n              Advanced laser technology is used for precise and minimally\n              invasive dental procedures. It helps reduce bleeding, supports\n              faster healing, and improves comfort during gum treatments,\n              cavity care, and other dental procedures.\n            </p>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/dental-implants\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult4.webp\" alt=\"Dental Implants\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Dental Implants</h3>\n            <p class=\"adult-card-desc\">\n              Permanent tooth replacement solution that restores function and\n              natural appearance.\n            </p>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/root-canal-treatment\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult5.webp\" alt=\"Dental Implants\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Root Canal Treatment</h3>\n            <p class=\"adult-card-desc\">\n              Removes infection from inside the tooth and preserves your\n              natural tooth structure for normal chewing and function.\n            </p>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/dentures-rpds\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult6.webp\" alt=\"Dental Implants\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Dentures / RPDs</h3>\n            <p class=\"adult-card-desc\">\n              Removable prosthetic solutions to replace missing teeth and\n              improve speech, chewing, and facial appearance.\n            </p>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/general-dentistry\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult7.webp\" alt=\"Dental Implants\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">General Dentistry</h3>\n            <p class=\"adult-card-desc\">\n              Routine check-ups, cleanings, and preventive care to maintain\n              oral health. Perform treatments like crowns &amp; bridges, dental\n              fillings, scaling and polishing, gum treatment, and wisdom tooth\n              removal.\n            </p>\n          </div>\n        </article>\n\n        <article class=\"adult-card\" data-href=\"/full-mouth-rehabilitation\" style=\"cursor: pointer;\">\n          <div class=\"adult-card-image-wrap\">\n            <img src=\"/assets/images/adult8.webp\" alt=\"Dental Implants\" class=\"adult-card-image\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"adult-card-content\">\n            <h3 class=\"adult-card-title\">Full Mouth Rehabilitation</h3>\n            <p class=\"adult-card-desc\">\n              Comprehensive treatment plan to restore function, comfort, and\n              overall dental health.\n            </p>\n          </div>\n        </article>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "id": "experts",
+        "className": "experts",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Meet Our Experts"
+          },
+          {
+            "tag": "h3",
+            "text": "Dr. Itanshu Goel"
+          },
+          {
+            "tag": "h3",
+            "text": "Dr. Shifali Goel"
+          }
+        ],
+        "paragraphs": [
+          "BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant | Training (IHDE Switzerland)",
+          "BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist"
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/dritanshu.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/dritanshu.webp",
+            "alt": "Dr. Itanshu Goel"
+          },
+          {
+            "src": "/assets/images/drshifali.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/drshifali.webp",
+            "alt": "Dr. Shifali Goel"
+          }
+        ],
+        "links": [
+          {
+            "href": "/about-us",
+            "text": "View Details"
+          },
+          {
+            "href": "/about-us",
+            "text": "View Details"
+          }
+        ],
+        "text": "Meet Our Experts Dr. Itanshu Goel BDS, MDS (Prosthodontics & Implantology) Advanced Oral Implantology (ILAPEO University, Brazil) Advanced Basal Implant | Training (IHDE Switzerland) View Details Dr. Shifali Goel BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist View Details",
+        "html": "<section class=\"experts\" id=\"experts\">\n    <div class=\"container\">\n      <div class=\"experts-header\">\n        <!-- <p class=\"experts-subtitle\">OUR TEAM</p> -->\n        <h2 class=\"experts-title\">Meet Our Experts</h2>\n      </div>\n\n      <div class=\"experts-grid\">\n        <article class=\"expert-card\">\n          <img src=\"/assets/images/dritanshu.webp\" alt=\"Dr. Itanshu Goel\" class=\"expert-image\" loading=\"lazy\" decoding=\"async\">\n          <div class=\"expert-overlay\">\n            <h3 class=\"expert-name\">Dr. Itanshu Goel</h3>\n            <p class=\"expert-role\">\n              BDS, MDS (Prosthodontics &amp; Implantology) Advanced Oral\n              Implantology (ILAPEO University, Brazil) Advanced Basal Implant\n              | Training (IHDE Switzerland)\n            </p>\n            <a href=\"/about-us\" class=\"expert-btn\">View Details</a>\n          </div>\n        </article>\n\n        <article class=\"expert-card\">\n          <img src=\"/assets/images/drshifali.webp\" alt=\"Dr. Shifali Goel\" class=\"expert-image\" loading=\"lazy\" decoding=\"async\">\n          <div class=\"expert-overlay\">\n            <h3 class=\"expert-name\">Dr. Shifali Goel</h3>\n            <p class=\"expert-role\">\n              BDS, MDS (Endodontics) Gold Medalist Root Canal Specialist\n            </p>\n            <a href=\"/about-us\" class=\"expert-btn\">View Details</a>\n          </div>\n        </article>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "id": null,
+        "className": null,
+        "headings": [],
+        "paragraphs": [],
+        "lists": [],
+        "images": [
+          {
+            "src": "./assets/images/about-bg.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/about-bg.webp",
+            "alt": ""
+          }
+        ],
+        "links": [],
+        "text": "",
+        "html": "<section>\n    <img class=\"about-bg\" src=\"./assets/images/about-bg.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\">\n  </section>"
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "id": "about",
+        "className": "about-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "About Forever Smiles"
+          }
+        ],
+        "paragraphs": [
+          "At Forever Smile, we understand that every smile is different and requires personalized care. Our approach focuses on creating treatment plans that match your individual needs, dental condition, and aesthetic goals. From preventive check-ups and hygiene care to advanced restorative and cosmetic procedures, we provide all dental treatments under one roof. Our team prioritizes precision, comfort, and long-term oral health at every step. Recognized by many families as the Best Dental Clinic in Jagraon, we are committed to helping you achieve a healthy, confident, and naturally beautiful smile through thoughtful planning and modern dental techniques.Read More",
+          "4.8 STAR",
+          "481 REVIEWS"
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "./assets/images/teeth-bg.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/teeth-bg.png",
+            "alt": ""
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          }
+        ],
+        "links": [
+          {
+            "href": "/about-us",
+            "text": "Read More"
+          }
+        ],
+        "text": "About Forever Smiles At Forever Smile, we understand that every smile is different and requires personalized care. Our approach focuses on creating treatment plans that match your individual needs, dental condition, and aesthetic goals. From preventive check-ups and hygiene care to advanced restorative and cosmetic procedures, we provide all dental treatments under one roof. Our team prioritizes precision, comfort, and long-term oral health at every step. Recognized by many families as the Best Dental Clinic in Jagraon, we are committed to helping you achieve a healthy, confident, and naturally beautiful smile through thoughtful planning and modern dental techniques.Read More 4.8 STAR 481 REVIEWS",
+        "html": "<section class=\"about-section\" id=\"about\">\n    <div class=\"container\">\n      <div class=\"about-visual\">\n        <article class=\"about-tooth-card\">\n          <img class=\"teeth-img\" src=\"./assets/images/teeth-bg.png\" alt=\"\" loading=\"lazy\" decoding=\"async\">\n          <h2 class=\"about-title\">About Forever Smiles</h2>\n          <p class=\"about-text\">\n            At Forever Smile, we understand that every smile is different and\n            requires personalized care. Our approach focuses on creating\n            treatment plans that match your individual needs, dental\n            condition, and aesthetic goals. From preventive check-ups and\n            hygiene care to advanced restorative and cosmetic procedures, we\n            provide all dental treatments under one roof. Our team prioritizes\n            precision, comfort, and long-term oral health at every step.\n            Recognized by many families as the\n            <strong>Best Dental Clinic in Jagraon</strong>, we are committed\n            to helping you achieve a healthy, confident, and naturally\n            beautiful smile through thoughtful planning and modern dental\n            techniques.<a href=\"/about-us\" class=\"about-read-more\">Read More</a>\n          </p>\n          <div class=\"about-google-badge\" aria-label=\"Google Rating\">\n            <img src=\"/assets/images/google.png\" alt=\"Google\" loading=\"lazy\" decoding=\"async\">\n            <div class=\"about-google-stars\">\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <p>4.8 STAR</p>\n            <p>481 REVIEWS</p>\n          </div>\n        </article>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "id": "sterilization",
+        "className": "sterilization",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "International Standard Sterilization"
+          },
+          {
+            "tag": "h3",
+            "text": "TIER 1"
+          },
+          {
+            "tag": "h3",
+            "text": "TIER 2"
+          },
+          {
+            "tag": "h3",
+            "text": "TIER 3"
+          },
+          {
+            "tag": "h3",
+            "text": "TIER 4"
+          }
+        ],
+        "paragraphs": [
+          "We follow a strict four-step sterilization protocol for all non-disposable instruments to maintain the highest levels of hygiene and patient safety. Our clinic follows internationally recommended sterilization guidelines and monitoring procedures. All processes align with standards set by the American Dental Association (ADA) and the Occupational Safety and Health Administration (OSHA), ensuring a safe and controlled clinical environment at every stage of treatment.",
+          "Scrubbing The Instruments Thoroughly In Warm Running Water",
+          "Biosonic- Ultra Sonic Cleaning Aid For Chemical & Ultrasonic Sterilization",
+          "Packaging Of Ultrasonically Cleaned Instruments in Self Sealing Pouches",
+          "Autoclaving The Packed Instruments In Faro Class B Autoclave – The Gold Standard In Autoclaving."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/standard1.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/standard1.webp",
+            "alt": "Tier 1"
+          },
+          {
+            "src": "/assets/images/standard2.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/standard2.webp",
+            "alt": "Tier 2"
+          },
+          {
+            "src": "/assets/images/standard3.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/standard3.webp",
+            "alt": "Tier 3"
+          },
+          {
+            "src": "/assets/images/standard4.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/standard4.webp",
+            "alt": "Tier 4"
+          }
+        ],
+        "links": [],
+        "text": "International Standard Sterilization We follow a strict four-step sterilization protocol for all non-disposable instruments to maintain the highest levels of hygiene and patient safety. Our clinic follows internationally recommended sterilization guidelines and monitoring procedures. All processes align with standards set by the American Dental Association (ADA) and the Occupational Safety and Health Administration (OSHA), ensuring a safe and controlled clinical environment at every stage of treatment. TIER 1 Scrubbing The Instruments Thoroughly In Warm Running Water TIER 2 Biosonic- Ultra Sonic Cleaning Aid For Chemical & Ultrasonic Sterilization TIER 3 Packaging Of Ultrasonically Cleaned Instruments in Self Sealing Pouches TIER 4 Autoclaving The Packed Instruments In Faro Class B Autoclave – The Gold Standard In Autoclaving.",
+        "html": "<section class=\"sterilization\" id=\"sterilization\">\n    <div class=\"container\">\n      <div class=\"sterilization-header\">\n        <h2 class=\"sterilization-title\">\n          International Standard Sterilization\n        </h2>\n        <p class=\"sterilization-text\">\n          We follow a strict four-step sterilization protocol for all\n          non-disposable instruments to maintain the highest levels of hygiene\n          and patient safety. Our clinic follows internationally recommended\n          sterilization guidelines and monitoring procedures. All processes\n          align with standards set by the American Dental Association (ADA)\n          and the Occupational Safety and Health Administration (OSHA),\n          ensuring a safe and controlled clinical environment at every stage\n          of treatment.\n        </p>\n      </div>\n\n      <div class=\"sterilization-grid\">\n        <article class=\"sterile-card\">\n          <img src=\"/assets/images/standard1.webp\" alt=\"Tier 1\" class=\"sterile-card-image\" loading=\"lazy\" decoding=\"async\">\n          <h3 class=\"sterile-card-title\">TIER 1</h3>\n          <p class=\"sterile-card-desc\">\n            Scrubbing The Instruments Thoroughly In Warm Running Water\n          </p>\n        </article>\n\n        <article class=\"sterile-card\">\n          <img src=\"/assets/images/standard2.webp\" alt=\"Tier 2\" class=\"sterile-card-image\" loading=\"lazy\" decoding=\"async\">\n          <h3 class=\"sterile-card-title\">TIER 2</h3>\n          <p class=\"sterile-card-desc\">\n            Biosonic- Ultra Sonic Cleaning Aid For Chemical &amp; Ultrasonic\n            Sterilization\n          </p>\n        </article>\n\n        <article class=\"sterile-card\">\n          <img src=\"/assets/images/standard3.webp\" alt=\"Tier 3\" class=\"sterile-card-image\" loading=\"lazy\" decoding=\"async\">\n          <h3 class=\"sterile-card-title\">TIER 3</h3>\n          <p class=\"sterile-card-desc\">\n            Packaging Of Ultrasonically Cleaned Instruments in Self Sealing\n            Pouches\n          </p>\n        </article>\n\n        <article class=\"sterile-card\">\n          <img src=\"/assets/images/standard4.webp\" alt=\"Tier 4\" class=\"sterile-card-image\" loading=\"lazy\" decoding=\"async\">\n          <h3 class=\"sterile-card-title\">TIER 4</h3>\n          <p class=\"sterile-card-desc\">\n            Autoclaving The Packed Instruments In Faro Class B Autoclave – The\n            Gold Standard In Autoclaving.\n          </p>\n        </article>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "id": "consultation",
+        "className": "consultation",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Book Your Consultation!"
+          }
+        ],
+        "paragraphs": [
+          "Scheduling your visit to Forever Smile is simple and convenient. Whether you need a routine check-up or specialized treatment, our easy booking system helps you choose a time that works best for you. Book your appointment today and take the first step toward a healthier, brighter smile at the best Dental Clinic in Ludhiana."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "./assets/images/hero-pattern2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+            "alt": ""
+          },
+          {
+            "src": "./assets/images/hero-pattern1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+            "alt": ""
+          }
+        ],
+        "links": [],
+        "text": "Book Your Consultation! Scheduling your visit to Forever Smile is simple and convenient. Whether you need a routine check-up or specialized treatment, our easy booking system helps you choose a time that works best for you. Book your appointment today and take the first step toward a healthier, brighter smile at the best Dental Clinic in Ludhiana. Select Treatment Dental Aligners (Invisalign)-adult Smile Makeover-adult Laser Dentistry-adult Dental Implants-adult Root Canal Treatment-adult Dentures / RPDs-adult General Dentistry-adult Full Mouth Rehabilitation-adult TMJ And Headache Treatment-adult Preventive Dentistry-kids Fluoride Application-kids Pit & Fissure Sealants-kids Root Canal Treatment-kids Dental Aligners-kids Submit",
+        "html": "<section class=\"consultation\" id=\"consultation\">\n    <img class=\"formPattern1\" src=\"./assets/images/hero-pattern2.png\" alt=\"\" loading=\"lazy\" decoding=\"async\">\n    <img class=\"formPattern2\" src=\"./assets/images/hero-pattern1.png\" alt=\"\" loading=\"lazy\" decoding=\"async\">\n\n    <div class=\"container consultation-layout\">\n      <div class=\"consultation-content\">\n        <h2 class=\"consultation-title\">\n          Book Your <br>\n          Consultation!\n        </h2>\n        <p class=\"consultation-text\">\n          Scheduling your visit to Forever Smile is simple and convenient.\n          Whether you need a routine check-up or specialized treatment, our\n          easy booking system helps you choose a time that works best for you.\n          Book your appointment today and take the first step toward a\n          healthier, brighter smile at the\n          <strong>best Dental Clinic in Ludhiana</strong>.\n        </p>\n      </div>\n\n      <div class=\"consultation-form-wrap\">\n        <form class=\"consultation-form\" id=\"consultation-form\" action=\"#\" method=\"post\">\n          <input type=\"text\" name=\"name\" placeholder=\"Enter Name *\" required=\"\">\n          <input type=\"email\" name=\"email\" placeholder=\"Enter Email Address *\" required=\"\">\n          <input type=\"tel\" name=\"mobile\" placeholder=\"Enter Mobile No. *\" required=\"\">\n          <select name=\"treatment\" required=\"\">\n            <option value=\"\" selected=\"\" disabled=\"\">Select Treatment</option>\n            <option value=\"dental-aligners-invisalign-adult\">\n              Dental Aligners (Invisalign)-adult\n            </option>\n            <option value=\"smile-makeover-adult\">Smile Makeover-adult</option>\n            <option value=\"laser-dentistry-adult\">\n              Laser Dentistry-adult\n            </option>\n            <option value=\"dental-implants-adult\">\n              Dental Implants-adult\n            </option>\n            <option value=\"root-canal-treatment-adult\">\n              Root Canal Treatment-adult\n            </option>\n            <option value=\"dentures-rpds-adult\">Dentures / RPDs-adult</option>\n            <option value=\"general-dentistry-adult\">\n              General Dentistry-adult\n            </option>\n            <option value=\"full-mouth-rehabilitation-adult\">\n              Full Mouth Rehabilitation-adult\n            </option>\n            <option value=\"tmj-and-headache-treatment-adult\">\n              TMJ And Headache Treatment-adult\n            </option>\n            <option value=\"preventive-dentistry-kids\">\n              Preventive Dentistry-kids\n            </option>\n            <option value=\"fluoride-application-kids\">\n              Fluoride Application-kids\n            </option>\n            <option value=\"pit-fissure-sealants-kids\">\n              Pit &amp; Fissure Sealants-kids\n            </option>\n            <option value=\"root-canal-treatment-kids\">\n              Root Canal Treatment-kids\n            </option>\n            <option value=\"dental-aligners-kids\">Dental Aligners-kids</option>\n          </select>\n          <textarea name=\"message\" rows=\"4\" placeholder=\"Enter Message Here...\"></textarea>\n        </form>\n        <button type=\"submit\" form=\"consultation-form\" class=\"consultation-submit\">\n          Submit\n        </button>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "id": "technologies-list",
+        "className": "technologies",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Latest Technologies with us"
+          },
+          {
+            "tag": "h3",
+            "text": "CBCT 3D Imaging"
+          },
+          {
+            "tag": "h3",
+            "text": "Dental Lasers"
+          },
+          {
+            "tag": "h3",
+            "text": "Osstem K3 Dental Chair"
+          },
+          {
+            "tag": "h3",
+            "text": "Nitrous Oxide (Laughing Gas)"
+          },
+          {
+            "tag": "h3",
+            "text": "3Shape TRIOS 3"
+          },
+          {
+            "tag": "h3",
+            "text": "Trusted Implant Solutions"
+          },
+          {
+            "tag": "h3",
+            "text": "Medical-Grade Sterilisation"
+          }
+        ],
+        "paragraphs": [
+          "Captures high-resolution 3D scans of teeth, jawbone, and nerves for safer, faster, and more accurate implant planning.",
+          "Minimally invasive laser procedures that reduce pain, swelling, and bleeding while promoting faster healing.",
+          "Imported ergonomic dental chair engineered for maximum patient comfort and smooth positioning during treatments.",
+          "Gentle conscious sedation that keeps anxious patients calm and relaxed while wearing off quickly after treatment.",
+          "Captures precise 3D digital tooth impressions without messy molds for faster, better-fitting crowns and aligners.",
+          "Precision W&H physiodispenser paired with globally proven Nobel Biocare (Sweden) implants for lasting results.",
+          "Strict ultrasonic cleaning and German Melag autoclave protocols ensuring a safe, infection-free environment."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/technologies/techonologies1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies1.png",
+            "alt": "CBCT 3D Imaging Vatech A9"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies2.png",
+            "alt": "Dental Lasers Dentsply Sirona"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies3.png",
+            "alt": "Osstem K3 Dental Chair"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies4.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies4.png",
+            "alt": "Nitrous Oxide Laughing Gas Sedation"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies5.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies5.png",
+            "alt": "3Shape TRIOS 3 Intraoral Scanner"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies6.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies6.png",
+            "alt": "W&H Physiodispenser and Nobel Biocare Implants"
+          },
+          {
+            "src": "/assets/images/technologies/techonologies7.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies7.png",
+            "alt": "Melag Germany Sterilisation Autoclave"
+          }
+        ],
+        "links": [
+          {
+            "href": "/technologies",
+            "text": "View More"
+          }
+        ],
+        "text": "Latest Technologies with us Vatech A9 CBCT 3D Imaging Captures high-resolution 3D scans of teeth, jawbone, and nerves for safer, faster, and more accurate implant planning. Dentsply Sirona Dental Lasers Minimally invasive laser procedures that reduce pain, swelling, and bleeding while promoting faster healing. South Korea Osstem K3 Dental Chair Imported ergonomic dental chair engineered for maximum patient comfort and smooth positioning during treatments. Slim Master CS/AT-SM Nitrous Oxide (Laughing Gas) Gentle conscious sedation that keeps anxious patients calm and relaxed while wearing off quickly after treatment. Intraoral Scanner 3Shape TRIOS 3 Captures precise 3D digital tooth impressions without messy molds for faster, better-fitting crowns and aligners. W&H + Nobel Biocare Trusted Implant Solutions Precision W&H physiodispenser paired with globally proven Nobel Biocare (Sweden) implants for lasting results. Melag Germany Medical-Grade Sterilisation Strict ultrasonic cleaning and German Melag autoclave protocols ensuring a safe, infection-free environment. View More",
+        "html": "<section class=\"technologies\" id=\"technologies-list\">\n    <div class=\"container\">\n      <div class=\"technologies-header\">\n        <h2 class=\"technologies-title\">Latest Technologies with us</h2>\n      </div>\n\n      \n\n      <div class=\"home-tech-carousel owl-carousel owl-theme\">\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies1.png\" alt=\"CBCT 3D Imaging Vatech A9\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">Vatech A9</span>\n            <h3 class=\"home-tech-name\">CBCT 3D Imaging</h3>\n            <p class=\"home-tech-desc\">Captures high-resolution 3D scans of teeth, jawbone, and nerves for safer, faster, and more accurate implant planning.</p>\n          </div>\n        </article>\n\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies2.png\" alt=\"Dental Lasers Dentsply Sirona\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">Dentsply Sirona</span>\n            <h3 class=\"home-tech-name\">Dental Lasers</h3>\n            <p class=\"home-tech-desc\">Minimally invasive laser procedures that reduce pain, swelling, and bleeding while promoting faster healing.</p>\n          </div>\n        </article>\n\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies3.png\" alt=\"Osstem K3 Dental Chair\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">South Korea</span>\n            <h3 class=\"home-tech-name\">Osstem K3 Dental Chair</h3>\n            <p class=\"home-tech-desc\">Imported ergonomic dental chair engineered for maximum patient comfort and smooth positioning during treatments.</p>\n          </div>\n        </article>\n\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies4.png\" alt=\"Nitrous Oxide Laughing Gas Sedation\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">Slim Master CS/AT-SM</span>\n            <h3 class=\"home-tech-name\">Nitrous Oxide (Laughing Gas)</h3>\n            <p class=\"home-tech-desc\">Gentle conscious sedation that keeps anxious patients calm and relaxed while wearing off quickly after treatment.</p>\n          </div>\n        </article>\n\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies5.png\" alt=\"3Shape TRIOS 3 Intraoral Scanner\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">Intraoral Scanner</span>\n            <h3 class=\"home-tech-name\">3Shape TRIOS 3</h3>\n            <p class=\"home-tech-desc\">Captures precise 3D digital tooth impressions without messy molds for faster, better-fitting crowns and aligners.</p>\n          </div>\n        </article>\n\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies6.png\" alt=\"W&amp;H Physiodispenser and Nobel Biocare Implants\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">W&amp;H + Nobel Biocare</span>\n            <h3 class=\"home-tech-name\">Trusted Implant Solutions</h3>\n            <p class=\"home-tech-desc\">Precision W&amp;H physiodispenser paired with globally proven Nobel Biocare (Sweden) implants for lasting results.</p>\n          </div>\n        </article>\n\n        <article class=\"home-tech-card\">\n          <div class=\"home-tech-img-wrap\">\n            <img src=\"/assets/images/technologies/techonologies7.png\" alt=\"Melag Germany Sterilisation Autoclave\" class=\"home-tech-img\" loading=\"lazy\" decoding=\"async\">\n          </div>\n          <div class=\"home-tech-body\">\n            <span class=\"home-tech-badge\">Melag Germany</span>\n            <h3 class=\"home-tech-name\">Medical-Grade Sterilisation</h3>\n            <p class=\"home-tech-desc\">Strict ultrasonic cleaning and German Melag autoclave protocols ensuring a safe, infection-free environment.</p>\n          </div>\n        </article>\n      </div>\n\n      <div class=\"technologies-actions\">\n        <a href=\"/technologies\" class=\"technologies-btn\">View More</a>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "id": "awards",
+        "className": "awards",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Awards & Achievements"
+          }
+        ],
+        "paragraphs": [],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/award1.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/award1.webp",
+            "alt": "Award Ceremony"
+          },
+          {
+            "src": "/assets/images/award2.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/award2.webp",
+            "alt": "Certificate 1"
+          },
+          {
+            "src": "/assets/images/award3.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/award3.webp",
+            "alt": "Certificate 2"
+          },
+          {
+            "src": "/assets/images/award4.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/award4.webp",
+            "alt": "Certificate 3"
+          },
+          {
+            "src": "/assets/images/award5.webp",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/award5.webp",
+            "alt": "Certificate 4"
+          }
+        ],
+        "links": [],
+        "text": "Awards & Achievements",
+        "html": "<section class=\"awards\" id=\"awards\">\n    <div class=\"container\">\n      <div class=\"awards-header\">\n        <h2 class=\"awards-title\">Awards &amp; Achievements</h2>\n      </div>\n\n      <div class=\"awards-grid\">\n        <article class=\"award-card award-card-featured\">\n          <img src=\"/assets/images/award1.webp\" alt=\"Award Ceremony\" class=\"award-image\" loading=\"lazy\" decoding=\"async\">\n        </article>\n\n        <article class=\"award-card\">\n          <img src=\"/assets/images/award2.webp\" alt=\"Certificate 1\" class=\"award-image\" loading=\"lazy\" decoding=\"async\">\n        </article>\n\n        <article class=\"award-card\">\n          <img src=\"/assets/images/award3.webp\" alt=\"Certificate 2\" class=\"award-image\" loading=\"lazy\" decoding=\"async\">\n        </article>\n\n        <article class=\"award-card\">\n          <img src=\"/assets/images/award4.webp\" alt=\"Certificate 3\" class=\"award-image\" loading=\"lazy\" decoding=\"async\">\n        </article>\n\n        <article class=\"award-card\">\n          <img src=\"/assets/images/award5.webp\" alt=\"Certificate 4\" class=\"award-image\" loading=\"lazy\" decoding=\"async\">\n        </article>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "id": "why-choose",
+        "className": "why-choose",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Why Choose Forever Smiles?"
+          },
+          {
+            "tag": "h3",
+            "text": "Advanced Clinical Infrastructure"
+          },
+          {
+            "tag": "h3",
+            "text": "Personalized Treatment Plans"
+          },
+          {
+            "tag": "h3",
+            "text": "Strict Sterilization Standards"
+          },
+          {
+            "tag": "h3",
+            "text": "Comprehensive Dental Solutions"
+          }
+        ],
+        "paragraphs": [
+          "Evidence-Based Treatment: All treatment procedures are planned using clinically proven methods and modern dental protocols to ensure safe, reliable outcomes.",
+          "Equipped with the latest technology to support accurate diagnosis, precise treatment, and consistent clinical results.",
+          "Customized dental treatments are recommended after careful evaluation of your oral condition, concerns, and long-term goals.",
+          "Adherence to international standard sterilization and infection-control guidelines to maintain a safe and hygienic clinical environment.",
+          "Preventive, restorative, cosmetic, and surgical care delivered through structured and systematic treatment planning."
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "./assets/images/why-choose-bg.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-choose-bg.png",
+            "alt": ""
+          },
+          {
+            "src": "/assets/images/why-icon.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+            "alt": "Why Choose Icon"
+          },
+          {
+            "src": "/assets/images/why-icon.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+            "alt": "Why Choose Icon"
+          },
+          {
+            "src": "/assets/images/why-icon.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+            "alt": "Why Choose Icon"
+          },
+          {
+            "src": "/assets/images/why-icon.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+            "alt": "Why Choose Icon"
+          }
+        ],
+        "links": [
+          {
+            "href": "/contact-us",
+            "text": "Book An Appointment"
+          }
+        ],
+        "text": "Why Choose Forever Smiles? Evidence-Based Treatment: All treatment procedures are planned using clinically proven methods and modern dental protocols to ensure safe, reliable outcomes. Advanced Clinical Infrastructure Equipped with the latest technology to support accurate diagnosis, precise treatment, and consistent clinical results. Personalized Treatment Plans Customized dental treatments are recommended after careful evaluation of your oral condition, concerns, and long-term goals. Strict Sterilization Standards Adherence to international standard sterilization and infection-control guidelines to maintain a safe and hygienic clinical environment. Comprehensive Dental Solutions Preventive, restorative, cosmetic, and surgical care delivered through structured and systematic treatment planning. Book An Appointment",
+        "html": "<section class=\"why-choose\" id=\"why-choose\">\n    <img class=\"why-bg-img\" src=\"./assets/images/why-choose-bg.png\" alt=\"\" loading=\"lazy\" decoding=\"async\">\n    <div class=\"container\">\n      <div class=\"why-choose-overlay\">\n        <div class=\"why-choose-content\">\n          <h2 class=\"why-choose-title\">Why Choose Forever Smiles?</h2>\n          <p class=\"why-choose-text\">\n            Evidence-Based Treatment: All treatment procedures are planned\n            using clinically proven methods and modern dental protocols to\n            ensure safe, reliable outcomes.\n          </p>\n\n          <div class=\"why-choose-grid\">\n            <article class=\"why-choose-card\">\n              <img src=\"/assets/images/why-icon.png\" alt=\"Why Choose Icon\" class=\"why-choose-icon\" loading=\"lazy\" decoding=\"async\">\n              <div>\n                <h3 class=\"why-choose-card-title\">\n                  Advanced Clinical Infrastructure\n                </h3>\n                <p class=\"why-choose-card-text\">\n                  Equipped with the latest technology to support accurate\n                  diagnosis, precise treatment, and consistent clinical\n                  results.\n                </p>\n              </div>\n            </article>\n\n            <article class=\"why-choose-card\">\n              <img src=\"/assets/images/why-icon.png\" alt=\"Why Choose Icon\" class=\"why-choose-icon\" loading=\"lazy\" decoding=\"async\">\n              <div>\n                <h3 class=\"why-choose-card-title\">\n                  Personalized Treatment Plans\n                </h3>\n                <p class=\"why-choose-card-text\">\n                  Customized dental treatments are recommended after careful\n                  evaluation of your oral condition, concerns, and long-term\n                  goals.\n                </p>\n              </div>\n            </article>\n\n            <article class=\"why-choose-card\">\n              <img src=\"/assets/images/why-icon.png\" alt=\"Why Choose Icon\" class=\"why-choose-icon\" loading=\"lazy\" decoding=\"async\">\n              <div>\n                <h3 class=\"why-choose-card-title\">\n                  Strict Sterilization Standards\n                </h3>\n                <p class=\"why-choose-card-text\">\n                  Adherence to international standard sterilization and\n                  infection-control guidelines to maintain a safe and hygienic\n                  clinical environment.\n                </p>\n              </div>\n            </article>\n\n            <article class=\"why-choose-card\">\n              <img src=\"/assets/images/why-icon.png\" alt=\"Why Choose Icon\" class=\"why-choose-icon\" loading=\"lazy\" decoding=\"async\">\n              <div>\n                <h3 class=\"why-choose-card-title\">\n                  Comprehensive Dental Solutions\n                </h3>\n                <p class=\"why-choose-card-text\">\n                  Preventive, restorative, cosmetic, and surgical care\n                  delivered through structured and systematic treatment\n                  planning.\n                </p>\n              </div>\n            </article>\n          </div>\n\n          <a href=\"/contact-us\" class=\"why-choose-btn\">Book An Appointment</a>\n        </div>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "id": "smile-compare",
+        "className": "smile-compare",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Explore Cosmetic Procedures to Enhance Your Smile"
+          }
+        ],
+        "paragraphs": [
+          "Enhance the appearance of your smile with advanced cosmetic dental treatments at Forever Smile. From whitening and veneers to complete smile makeovers, we provide customized dental treatments to improve brightness, symmetry, and overall aesthetics for a confident and radiant smile"
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/results/patient3-after.jpg",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient3-after.jpg",
+            "alt": "Patient 3 after treatment"
+          },
+          {
+            "src": "/assets/images/results/patient3-before.jpg",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient3-before.jpg",
+            "alt": "Patient 3 before treatment"
+          },
+          {
+            "src": "/assets/images/results/patient1.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient1.png",
+            "alt": "Patient thumbnail 1"
+          },
+          {
+            "src": "/assets/images/results/patient2.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient2.png",
+            "alt": "Patient thumbnail 2"
+          },
+          {
+            "src": "/assets/images/results/patient3.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient3.png",
+            "alt": "Patient thumbnail 3"
+          },
+          {
+            "src": "/assets/images/results/patient4.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient4.png",
+            "alt": "Patient thumbnail 4"
+          },
+          {
+            "src": "/assets/images/results/patient5.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient5.png",
+            "alt": "Patient thumbnail 5"
+          },
+          {
+            "src": "/assets/images/results/patient6.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient6.png",
+            "alt": "Patient thumbnail 6"
+          },
+          {
+            "src": "/assets/images/results/patient7.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient7.png",
+            "alt": "Patient thumbnail 7"
+          },
+          {
+            "src": "/assets/images/results/patient8.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient8.png",
+            "alt": "Patient thumbnail 8"
+          },
+          {
+            "src": "/assets/images/results/patient9.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient9.png",
+            "alt": "Patient thumbnail 9"
+          }
+        ],
+        "links": [],
+        "text": "Case Studies Explore Cosmetic Procedures to Enhance Your Smile Enhance the appearance of your smile with advanced cosmetic dental treatments at Forever Smile. From whitening and veneers to complete smile makeovers, we provide customized dental treatments to improve brightness, symmetry, and overall aesthetics for a confident and radiant smile",
+        "html": "<section class=\"smile-compare\" id=\"smile-compare\">\n    <div class=\"container smile-compare-layout\">\n      <div class=\"smile-compare-content\">\n        <span style=\"display: inline-block; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4px; color: #003A30; background: #C7E738; padding: 6px 14px; border-radius: 999px; margin-bottom: 14px;\">Case Studies</span>\n        <h2 class=\"smile-compare-title\">\n          Explore Cosmetic Procedures to Enhance Your Smile\n        </h2>\n        <p class=\"smile-compare-text\">\n          Enhance the appearance of your smile with advanced cosmetic dental\n          treatments at Forever Smile. From whitening and veneers to complete\n          smile makeovers, we provide customized dental treatments to improve\n          brightness, symmetry, and overall aesthetics for a confident and\n          radiant smile\n        </p>\n      </div>\n\n      <div class=\"smile-compare-visual\">\n        <div class=\"before-after\" data-before-after=\"\">\n          <img src=\"/assets/images/results/patient3-after.jpg\" alt=\"Patient 3 after treatment\" class=\"before-after-image before-after-after\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n\n          <div class=\"before-after-before\" style=\"clip-path: inset(0 50% 0 0)\">\n            <img src=\"/assets/images/results/patient3-before.jpg\" alt=\"Patient 3 before treatment\" class=\"before-after-image\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n          </div>\n\n          <div class=\"before-after-divider\" style=\"left: 50%\">\n            <button class=\"before-after-handle\" type=\"button\" aria-label=\"Drag to compare before and after\">\n              <i class=\"fas fa-angle-left\" aria-hidden=\"true\"></i>\n              <i class=\"fas fa-angle-right\" aria-hidden=\"true\"></i>\n            </button>\n          </div>\n\n          <input type=\"range\" class=\"before-after-range\" min=\"0\" max=\"100\" value=\"50\" aria-label=\"Before after comparison slider\">\n        </div>\n\n        <div class=\"smile-compare-bottom\">\n          <div class=\"smile-compare-arrows\">\n            <button type=\"button\" class=\"compare-arrow compare-arrow-next\" aria-label=\"Next patient\">\n              <i class=\"fas fa-arrow-right\" aria-hidden=\"true\"></i>\n            </button>\n            <button type=\"button\" class=\"compare-arrow compare-arrow-prev\" aria-label=\"Previous patient\">\n              <i class=\"fas fa-arrow-left\" aria-hidden=\"true\"></i>\n            </button>\n          </div>\n\n          <div class=\"smile-compare-thumbs\" role=\"tablist\" aria-label=\"Patient images\">\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 1\" data-before-src=\"./assets/images/results/patient1-before.jpg\" data-after-src=\"./assets/images/results/patient1-after.jpg\" data-patient-label=\"Patient 1\">\n              <img src=\"/assets/images/results/patient1.png\" alt=\"Patient thumbnail 1\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 2\" data-before-src=\"./assets/images/results/patient2-before.jpg\" data-after-src=\"./assets/images/results/patient2-after.jpg\" data-patient-label=\"Patient 2\">\n              <img src=\"/assets/images/results/patient2.png\" alt=\"Patient thumbnail 2\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb compare-thumb-active\" aria-label=\"Patient 3\" data-before-src=\"./assets/images/results/patient3-before.jpg\" data-after-src=\"./assets/images/results/patient3-after.jpg\" data-patient-label=\"Patient 3\">\n              <img src=\"/assets/images/results/patient3.png\" alt=\"Patient thumbnail 3\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 4\" data-before-src=\"./assets/images/results/patient4-before.jpg\" data-after-src=\"./assets/images/results/patient4-after.jpg\" data-patient-label=\"Patient 4\">\n              <img src=\"/assets/images/results/patient4.png\" alt=\"Patient thumbnail 4\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 5\" data-before-src=\"./assets/images/results/patient5-before.jpg\" data-after-src=\"./assets/images/results/patient5-after.jpg\" data-patient-label=\"Patient 5\">\n              <img src=\"/assets/images/results/patient5.png\" alt=\"Patient thumbnail 5\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 6\" data-before-src=\"./assets/images/results/patient6-before.jpg\" data-after-src=\"./assets/images/results/patient6-after.jpg\" data-patient-label=\"Patient 6\">\n              <img src=\"/assets/images/results/patient6.png\" alt=\"Patient thumbnail 6\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 7\" data-before-src=\"./assets/images/results/patient7-before.jpg\" data-after-src=\"./assets/images/results/patient7-after.jpg\" data-patient-label=\"Patient 7\">\n              <img src=\"/assets/images/results/patient7.png\" alt=\"Patient thumbnail 7\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 8\" data-before-src=\"./assets/images/results/patient8-before.jpg\" data-after-src=\"./assets/images/results/patient8-after.jpg\" data-patient-label=\"Patient 8\">\n              <img src=\"/assets/images/results/patient8.png\" alt=\"Patient thumbnail 8\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n            <button type=\"button\" class=\"compare-thumb\" aria-label=\"Patient 9\" data-before-src=\"./assets/images/results/patient9-before.jpg\" data-after-src=\"./assets/images/results/patient9-after.jpg\" data-patient-label=\"Patient 9\">\n              <img src=\"/assets/images/results/patient9.png\" alt=\"Patient thumbnail 9\" draggable=\"false\" loading=\"lazy\" decoding=\"async\">\n            </button>\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>"
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "id": "testimonials",
+        "className": "testimonials",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Testimonial – Creating OneSmile at a Time"
+          }
+        ],
+        "paragraphs": [
+          "\"Best in town.... Excellent service. Phenomenal customer service. You won't regret coming here.\"",
+          "\"Best treatment in whole region.\"",
+          "\"I have been a patient at Forever Smiles Dental Clinic for a while now and I can confidently say it's the best dental clinic in Ludhiana. Must visit.\"",
+          "\"I had an amazing experience at Forever Smiles. Everyone is very cooperative and I'm happy and satisfied with my smile makeover treatment in Ludhiana.\"",
+          "\"Best dental clinic in Ludhiana region. Services are best and so are doctors.\""
+        ],
+        "lists": [],
+        "images": [
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          },
+          {
+            "src": "/assets/images/google.png",
+            "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+            "alt": "Google"
+          }
+        ],
+        "links": [],
+        "text": "Testimonial – Creating OneSmile at a Time Based on 481 reviews \"Best in town.... Excellent service. Phenomenal customer service. You won't regret coming here.\" K Karanjot Singh \"Best treatment in whole region.\" M Monu Goyal \"I have been a patient at Forever Smiles Dental Clinic for a while now and I can confidently say it's the best dental clinic in Ludhiana. Must visit.\" M Meenu Thaman \"I had an amazing experience at Forever Smiles. Everyone is very cooperative and I'm happy and satisfied with my smile makeover treatment in Ludhiana.\" A Anmol Saini \"Best dental clinic in Ludhiana region. Services are best and so are doctors.\" P Pardeep Goyal",
+        "html": "<section class=\"testimonials\" id=\"testimonials\">\n    <div class=\"container\">\n      <h2 class=\"testimonials-title\">\n        Testimonial – Creating One<br>Smile at a Time\n      </h2>\n      <div class=\"testimonials-google\">\n        <img src=\"/assets/images/google.png\" alt=\"Google\" class=\"testimonials-google-logo\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"testimonials-google-stars\">\n          <i class=\"fas fa-star\"></i>\n          <i class=\"fas fa-star\"></i>\n          <i class=\"fas fa-star\"></i>\n          <i class=\"fas fa-star\"></i>\n          <i class=\"fas fa-star\"></i>\n        </div>\n        <span class=\"testimonials-google-text\">Based on <strong>481 reviews</strong></span>\n      </div>\n    </div>\n\n    <!-- <div class=\"testimonials-carousel-wrapper\">\n        <div class=\"testimonials-carousel owl-carousel\">\n          <div class=\"testimonial-card\">\n            <div class=\"testimonial-header\">\n              <div class=\"testimonial-stars\">\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n              </div>\n              <img\n                src=\"./assets/images/google.png\"\n                alt=\"Google\"\n                class=\"testimonial-google-icon\"\n              />\n            </div>\n            <p class=\"testimonial-text\">\n              \"Very impressed with the service and professionalism. The staff\n              greeted me warmly, and the appointment was on time. Will visit\n              again for future dental needs.\"\n            </p>\n            <div class=\"testimonial-author\">\n              <span class=\"testimonial-avatar testimonial-avatar-initial\"\n                >K</span\n              >\n              <span class=\"testimonial-name\">Karanjot Singh</span>\n            </div>\n          </div>\n\n          <div class=\"testimonial-card\">\n            <div class=\"testimonial-header\">\n              <div class=\"testimonial-stars\">\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n              </div>\n              <img\n                src=\"./assets/images/google.png\"\n                alt=\"Google\"\n                class=\"testimonial-google-icon\"\n              />\n            </div>\n            <p class=\"testimonial-text\">\n              \"Dr. Itanshu and Dr. Shifali are very skilled and caring. They\n              made sure I understood my treatment and were patient with all my\n              questions.\"\n            </p>\n            <div class=\"testimonial-author\">\n              <span class=\"testimonial-avatar testimonial-avatar-initial\"\n                >M</span\n              >\n              <span class=\"testimonial-name\">Monu Goyal</span>\n            </div>\n          </div>\n\n          <div class=\"testimonial-card\">\n            <div class=\"testimonial-header\">\n              <div class=\"testimonial-stars\">\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n              </div>\n              <img\n                src=\"./assets/images/google.png\"\n                alt=\"Google\"\n                class=\"testimonial-google-icon\"\n              />\n            </div>\n            <p class=\"testimonial-text\">\n              \"Had a great experience here- painless treatment and friendly\n              staff. The clinic is clean and uses advanced equipment.\n              <strong>Best dental clinic in Mullanpur!</strong>\"\n            </p>\n            <div class=\"testimonial-author\">\n              <span class=\"testimonial-avatar testimonial-avatar-initial\"\n                >M</span\n              >\n              <span class=\"testimonial-name\">Meenu Thaman</span>\n            </div>\n          </div>\n\n          <div class=\"testimonial-card\">\n            <div class=\"testimonial-header\">\n              <div class=\"testimonial-stars\">\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n              </div>\n              <img\n                src=\"./assets/images/google.png\"\n                alt=\"Google\"\n                class=\"testimonial-google-icon\"\n              />\n            </div>\n            <p class=\"testimonial-text\">\n              \"Best dental clinic experience I had! From checkup to treatment,\n              everything was smooth and comfortable. Great place for family\n              dental care.\"\n            </p>\n            <div class=\"testimonial-author\">\n              <span class=\"testimonial-avatar testimonial-avatar-initial\"\n                >A</span\n              >\n              <span class=\"testimonial-name\">Anmol Saini</span>\n            </div>\n          </div>\n\n          <div class=\"testimonial-card\">\n            <div class=\"testimonial-header\">\n              <div class=\"testimonial-stars\">\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n                <i class=\"fas fa-star\"></i>\n              </div>\n              <img\n                src=\"./assets/images/google.png\"\n                alt=\"Google\"\n                class=\"testimonial-google-icon\"\n              />\n            </div>\n            <p class=\"testimonial-text\">\n              \"Excellent dental care! The doctors were professional and gentle,\n              and they explained every step clearly. I felt comfortable\n              throughout my treatment. Highly recommended!\"\n            </p>\n            <div class=\"testimonial-author\">\n              <span class=\"testimonial-avatar testimonial-avatar-initial\"\n                >P</span\n              >\n              <span class=\"testimonial-name\">Pardeep Goyal</span>\n            </div>\n          </div>\n        </div>\n      </div> -->\n\n    <div class=\"testimonials-carousel-wrapper\">\n      <div class=\"testimonials-carousel owl-carousel\">\n        <div class=\"testimonial-card\">\n          <div class=\"testimonial-header\">\n            <div class=\"testimonial-stars\">\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <img src=\"/assets/images/google.png\" alt=\"Google\" class=\"testimonial-google-icon\">\n          </div>\n          <p class=\"testimonial-text\">\n            \"Best in town.... Excellent service. Phenomenal customer service.\n            You won't regret coming here.\"\n          </p>\n          <div class=\"testimonial-author\">\n            <span class=\"testimonial-avatar testimonial-avatar-initial\">K</span>\n            <span class=\"testimonial-name\">Karanjot Singh</span>\n          </div>\n        </div>\n\n        <div class=\"testimonial-card\">\n          <div class=\"testimonial-header\">\n            <div class=\"testimonial-stars\">\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <img src=\"/assets/images/google.png\" alt=\"Google\" class=\"testimonial-google-icon\">\n          </div>\n          <p class=\"testimonial-text\">\"Best treatment in whole region.\"</p>\n          <div class=\"testimonial-author\">\n            <span class=\"testimonial-avatar testimonial-avatar-initial\">M</span>\n            <span class=\"testimonial-name\">Monu Goyal</span>\n          </div>\n        </div>\n\n        <div class=\"testimonial-card\">\n          <div class=\"testimonial-header\">\n            <div class=\"testimonial-stars\">\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <img src=\"/assets/images/google.png\" alt=\"Google\" class=\"testimonial-google-icon\">\n          </div>\n          <p class=\"testimonial-text\">\n            \"I have been a patient at Forever Smiles Dental Clinic for a while\n            now and I can confidently say it's the best dental clinic in\n            Ludhiana. Must visit.\"\n          </p>\n          <div class=\"testimonial-author\">\n            <span class=\"testimonial-avatar testimonial-avatar-initial\">M</span>\n            <span class=\"testimonial-name\">Meenu Thaman</span>\n          </div>\n        </div>\n\n        <div class=\"testimonial-card\">\n          <div class=\"testimonial-header\">\n            <div class=\"testimonial-stars\">\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <img src=\"/assets/images/google.png\" alt=\"Google\" class=\"testimonial-google-icon\">\n          </div>\n          <p class=\"testimonial-text\">\n            \"I had an amazing experience at Forever Smiles. Everyone is very\n            cooperative and I'm happy and satisfied with my smile makeover\n            treatment in Ludhiana.\"\n          </p>\n          <div class=\"testimonial-author\">\n            <span class=\"testimonial-avatar testimonial-avatar-initial\">A</span>\n            <span class=\"testimonial-name\">Anmol Saini</span>\n          </div>\n        </div>\n\n        <div class=\"testimonial-card\">\n          <div class=\"testimonial-header\">\n            <div class=\"testimonial-stars\">\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n              <i class=\"fas fa-star\"></i>\n            </div>\n            <img src=\"/assets/images/google.png\" alt=\"Google\" class=\"testimonial-google-icon\">\n          </div>\n          <p class=\"testimonial-text\">\n            \"Best dental clinic in Ludhiana region. Services are best and so\n            are doctors.\"\n          </p>\n          <div class=\"testimonial-author\">\n            <span class=\"testimonial-avatar testimonial-avatar-initial\">P</span>\n            <span class=\"testimonial-name\">Pardeep Goyal</span>\n          </div>\n        </div>\n      </div>\n    </div>\n\n    <!-- <div class=\"container\">\n        <div class=\"testimonials-action\">\n          <a href=\"#\" class=\"btn btn-primary testimonials-btn\">View More</a>\n        </div>\n      </div> -->\n  </section>"
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "id": "faq",
+        "className": "faq-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "FAQ"
+          }
+        ],
+        "paragraphs": [
+          "It is recommended to visit the dentist every 6 months for a check-up and cleaning. Regular visits help detect problems early and maintain healthy teeth.",
+          "At the best Clinic in Jalandhar, the Most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures.",
+          "Teeth whitening results can last from several months to a few years. Good oral hygiene and avoiding staining foods help maintain the results.",
+          "A root canal removes infection from inside the tooth to relieve pain. It helps save your natural tooth and prevents extraction.",
+          "Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs.",
+          "Our Best Dentist in Mullanpur provides complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience.",
+          "Yes, we follow strict international sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at Best Clinic in Punjab at every stage of treatment.",
+          "We use modern technology like laser dentistry and advanced clinical tools to ensure precise, minimally invasive, and comfortable treatments for every patient."
+        ],
+        "lists": [],
+        "images": [],
+        "links": [],
+        "text": "FAQ How often should I visit the dentist? It is recommended to visit the dentist every 6 months for a check-up and cleaning. Regular visits help detect problems early and maintain healthy teeth. Are dental treatments painful? At the best Clinic in Jalandhar, the Most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures. How long does teeth whitening last? Teeth whitening results can last from several months to a few years. Good oral hygiene and avoiding staining foods help maintain the results. What is a root canal treatment? A root canal removes infection from inside the tooth to relieve pain. It helps save your natural tooth and prevents extraction. Are dental aligners better than braces? Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs. What dental services does Forever Smile offer? Our Best Dentist in Mullanpur provides complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience. Is treatment at Forever Smile safe and hygienic? Yes, we follow strict international sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at Best Clinic in Punjab at every stage of treatment. Do you offer painless and advanced dental treatments? We use modern technology like laser dentistry and advanced clinical tools to ensure precise, minimally invasive, and comfortable treatments for every patient.",
+        "html": "<section class=\"faq-section\" id=\"faq\">\n    <div class=\"container\">\n      <h2 class=\"faq-title\">FAQ</h2>\n      <div class=\"faq-accordion\">\n        <div class=\"faq-item faq-item-active\">\n          <button class=\"faq-question\" aria-expanded=\"true\">\n            <span>How often should I visit the dentist?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-minus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              It is recommended to visit the dentist every 6 months for a\n              check-up and cleaning. Regular visits help detect problems early\n              and maintain healthy teeth.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>Are dental treatments painful?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              At the <strong>best Clinic in Jalandhar</strong>, the Most\n              modern dental treatments are comfortable and performed with\n              proper anaesthesia. Our focus is to ensure minimal discomfort\n              during procedures.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>How long does teeth whitening last?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              Teeth whitening results can last from several months to a few\n              years. Good oral hygiene and avoiding staining foods help\n              maintain the results.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>What is a root canal treatment?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              A root canal removes infection from inside the tooth to relieve\n              pain. It helps save your natural tooth and prevents extraction.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>Are dental aligners better than braces?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              Aligners are clear and removable, making them more discreet and\n              convenient. The right option depends on your dental condition\n              and treatment needs.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>What dental services does Forever Smile offer?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              Our <strong>Best Dentist in Mullanpur</strong> provides complete\n              dental care for kids and adults, including preventive dentistry,\n              root canals, aligners, implants, smile makeovers, and general\n              treatments. All services are available under one roof for your\n              convenience.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>Is treatment at Forever Smile safe and hygienic?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              Yes, we follow strict international sterilization protocols\n              aligned with ADA and OSHA guidelines. Your safety, comfort, and\n              hygiene are our top priorities at\n              <strong>Best Clinic in Punjab</strong> at every stage of\n              treatment.\n            </p>\n          </div>\n        </div>\n\n        <div class=\"faq-item\">\n          <button class=\"faq-question\" aria-expanded=\"false\">\n            <span>Do you offer painless and advanced dental treatments?</span>\n            <span class=\"faq-icon\"><i class=\"fas fa-plus\"></i></span>\n          </button>\n          <div class=\"faq-answer\">\n            <p>\n              We use modern technology like laser dentistry and advanced\n              clinical tools to ensure precise, minimally invasive, and\n              comfortable treatments for every patient.\n            </p>\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>"
+      }
+    ],
+    "forms": [
+      {
+        "id": "consultation-form",
+        "className": "consultation-form",
+        "action": "#",
+        "method": "POST",
+        "fields": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "name",
+            "id": null,
+            "placeholder": "Enter Name *",
+            "required": true,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "id": null,
+            "placeholder": "Enter Email Address *",
+            "required": true,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "mobile",
+            "id": null,
+            "placeholder": "Enter Mobile No. *",
+            "required": true,
+            "label": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": "treatment",
+            "id": null,
+            "placeholder": null,
+            "required": true,
+            "label": null,
+            "options": [
+              {
+                "value": "",
+                "text": "Select Treatment"
+              },
+              {
+                "value": "dental-aligners-invisalign-adult",
+                "text": "Dental Aligners (Invisalign)-adult"
+              },
+              {
+                "value": "smile-makeover-adult",
+                "text": "Smile Makeover-adult"
+              },
+              {
+                "value": "laser-dentistry-adult",
+                "text": "Laser Dentistry-adult"
+              },
+              {
+                "value": "dental-implants-adult",
+                "text": "Dental Implants-adult"
+              },
+              {
+                "value": "root-canal-treatment-adult",
+                "text": "Root Canal Treatment-adult"
+              },
+              {
+                "value": "dentures-rpds-adult",
+                "text": "Dentures / RPDs-adult"
+              },
+              {
+                "value": "general-dentistry-adult",
+                "text": "General Dentistry-adult"
+              },
+              {
+                "value": "full-mouth-rehabilitation-adult",
+                "text": "Full Mouth Rehabilitation-adult"
+              },
+              {
+                "value": "tmj-and-headache-treatment-adult",
+                "text": "TMJ And Headache Treatment-adult"
+              },
+              {
+                "value": "preventive-dentistry-kids",
+                "text": "Preventive Dentistry-kids"
+              },
+              {
+                "value": "fluoride-application-kids",
+                "text": "Fluoride Application-kids"
+              },
+              {
+                "value": "pit-fissure-sealants-kids",
+                "text": "Pit & Fissure Sealants-kids"
+              },
+              {
+                "value": "root-canal-treatment-kids",
+                "text": "Root Canal Treatment-kids"
+              },
+              {
+                "value": "dental-aligners-kids",
+                "text": "Dental Aligners-kids"
+              }
+            ]
+          },
+          {
+            "tag": "textarea",
+            "type": null,
+            "name": "message",
+            "id": null,
+            "placeholder": "Enter Message Here...",
+            "required": false,
+            "label": null
+          }
+        ]
+      }
+    ],
+    "links": {
+      "internal": [
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": ""
+        },
+        {
+          "href": "/",
+          "resolvedUrl": "https://foreversmiles.in/",
+          "pathname": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "About Us"
+        },
+        {
+          "href": "/our-services",
+          "resolvedUrl": "https://foreversmiles.in/our-services",
+          "pathname": "/our-services",
+          "text": "Our Services"
+        },
+        {
+          "href": "/dental-aligners-invisalign",
+          "resolvedUrl": "https://foreversmiles.in/dental-aligners-invisalign",
+          "pathname": "/dental-aligners-invisalign",
+          "text": "Dental Aligners (Invisalign)"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Smile Makeover"
+        },
+        {
+          "href": "/laser-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/laser-dentistry",
+          "pathname": "/laser-dentistry",
+          "text": "Laser Dentistry"
+        },
+        {
+          "href": "/dental-implants",
+          "resolvedUrl": "https://foreversmiles.in/dental-implants",
+          "pathname": "/dental-implants",
+          "text": "Dental Implants"
+        },
+        {
+          "href": "/root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/root-canal-treatment",
+          "pathname": "/root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/dentures-rpds",
+          "resolvedUrl": "https://foreversmiles.in/dentures-rpds",
+          "pathname": "/dentures-rpds",
+          "text": "Dentures / RPDs"
+        },
+        {
+          "href": "/general-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/general-dentistry",
+          "pathname": "/general-dentistry",
+          "text": "General Dentistry"
+        },
+        {
+          "href": "/full-mouth-rehabilitation",
+          "resolvedUrl": "https://foreversmiles.in/full-mouth-rehabilitation",
+          "pathname": "/full-mouth-rehabilitation",
+          "text": "Full Mouth Rehabilitation"
+        },
+        {
+          "href": "/tmj-and-headache-treatment",
+          "resolvedUrl": "https://foreversmiles.in/tmj-and-headache-treatment",
+          "pathname": "/tmj-and-headache-treatment",
+          "text": "TMJ And Headache Treatment"
+        },
+        {
+          "href": "/preventive-dentistry",
+          "resolvedUrl": "https://foreversmiles.in/preventive-dentistry",
+          "pathname": "/preventive-dentistry",
+          "text": "Preventive Dentistry"
+        },
+        {
+          "href": "/fluoride-application",
+          "resolvedUrl": "https://foreversmiles.in/fluoride-application",
+          "pathname": "/fluoride-application",
+          "text": "Fluoride Application"
+        },
+        {
+          "href": "/pit-and-fissure-sealants",
+          "resolvedUrl": "https://foreversmiles.in/pit-and-fissure-sealants",
+          "pathname": "/pit-and-fissure-sealants",
+          "text": "Pit & Fissure Sealants"
+        },
+        {
+          "href": "/kids-root-canal-treatment",
+          "resolvedUrl": "https://foreversmiles.in/kids-root-canal-treatment",
+          "pathname": "/kids-root-canal-treatment",
+          "text": "Root Canal Treatment"
+        },
+        {
+          "href": "/kids-dental-aligners",
+          "resolvedUrl": "https://foreversmiles.in/kids-dental-aligners",
+          "pathname": "/kids-dental-aligners",
+          "text": "Dental Aligners"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "Technologies"
+        },
+        {
+          "href": "/gallery",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Gallery"
+        },
+        {
+          "href": "/testimonial-videos",
+          "resolvedUrl": "https://foreversmiles.in/testimonial-videos",
+          "pathname": "/testimonial-videos",
+          "text": "Testimonial Videos"
+        },
+        {
+          "href": "/gallery#case-studies",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Case Studies"
+        },
+        {
+          "href": "/gallery#clinic",
+          "resolvedUrl": "https://foreversmiles.in/gallery",
+          "pathname": "/gallery",
+          "text": "Clinic"
+        },
+        {
+          "href": "/blog",
+          "resolvedUrl": "https://foreversmiles.in/blog",
+          "pathname": "/blog",
+          "text": "Blog"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Contact Us"
+        },
+        {
+          "href": "/contact-us",
+          "resolvedUrl": "https://foreversmiles.in/contact-us",
+          "pathname": "/contact-us",
+          "text": "Book An Appointment"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Teeth Whitening"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Veneers"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Tooth Jewellery"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Gum Contouring"
+        },
+        {
+          "href": "/smile-makeover",
+          "resolvedUrl": "https://foreversmiles.in/smile-makeover",
+          "pathname": "/smile-makeover",
+          "text": "Cosmetic Bonding"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "View Details"
+        },
+        {
+          "href": "/about-us",
+          "resolvedUrl": "https://foreversmiles.in/about-us",
+          "pathname": "/about-us",
+          "text": "Read More"
+        },
+        {
+          "href": "/technologies",
+          "resolvedUrl": "https://foreversmiles.in/technologies",
+          "pathname": "/technologies",
+          "text": "View More"
+        }
+      ],
+      "external": [
+        {
+          "href": "https://www.facebook.com/itanshugoel/",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://www.instagram.com/dr.itanshugoel",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.instagram.com/drshifali",
+          "text": "Instagram"
+        },
+        {
+          "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
+          "text": "YouTube"
+        }
+      ],
+      "tel": [
+        {
+          "href": "tel:+919888855333",
+          "text": "+91 9888855333"
+        },
+        {
+          "href": "tel:+919996479555",
+          "text": "+91 9996479555"
+        }
+      ],
+      "mailto": [
+        {
+          "href": "mailto:dritanshu@gmail.com",
+          "text": "dritanshu@gmail.com"
+        }
+      ],
+      "whatsapp": [
+        {
+          "href": "https://api.whatsapp.com/send?phone=+919888855333&text=Hi,%20I%20have%20a%20query.",
+          "text": "Chat on WhatsApp"
+        }
+      ],
+      "hash": []
+    },
+    "media": {
+      "images": [
+        {
+          "src": "/assets/images/smilezone-logo.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/smilezone-logo.png",
+          "srcset": [],
+          "alt": "Forever Smiles Logo",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/smilezone-logo.png",
+          "publicUrl": "/assets/images/smilezone-logo.png"
+        },
+        {
+          "src": "./assets/images/homeslider/hero-bg.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/homeslider/hero-bg.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "hero-bg-img",
+          "loading": null,
+          "localPath": "public/assets/images/homeslider/hero-bg.png",
+          "publicUrl": "/assets/images/homeslider/hero-bg.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": null,
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/stats1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats1.png",
+          "srcset": [],
+          "alt": "Surgeries",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/stats1.png",
+          "publicUrl": "/assets/images/stats1.png"
+        },
+        {
+          "src": "/assets/images/stats2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats2.png",
+          "srcset": [],
+          "alt": "Experience",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/stats2.png",
+          "publicUrl": "/assets/images/stats2.png"
+        },
+        {
+          "src": "/assets/images/stats3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats3.png",
+          "srcset": [],
+          "alt": "Staff",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/stats3.png",
+          "publicUrl": "/assets/images/stats3.png"
+        },
+        {
+          "src": "/assets/images/stats4.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/stats4.png",
+          "srcset": [],
+          "alt": "Reviews",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/stats4.png",
+          "publicUrl": "/assets/images/stats4.png"
+        },
+        {
+          "src": "/assets/images/careicon1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/careicon1.png",
+          "srcset": [],
+          "alt": "Preventive Dentistry Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/careicon1.png",
+          "publicUrl": "/assets/images/careicon1.png"
+        },
+        {
+          "src": "/assets/images/care1.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/care1.webp",
+          "srcset": [],
+          "alt": "Preventive Dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/care1.webp",
+          "publicUrl": "/assets/images/care1.webp"
+        },
+        {
+          "src": "/assets/images/careicon2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/careicon2.png",
+          "srcset": [],
+          "alt": "Root Canal Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/careicon2.png",
+          "publicUrl": "/assets/images/careicon2.png"
+        },
+        {
+          "src": "/assets/images/care2.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/care2.webp",
+          "srcset": [],
+          "alt": "Root Canal Treatment",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/care2.webp",
+          "publicUrl": "/assets/images/care2.webp"
+        },
+        {
+          "src": "/assets/images/careicon3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/careicon3.png",
+          "srcset": [],
+          "alt": "Dental Aligners Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/careicon3.png",
+          "publicUrl": "/assets/images/careicon3.png"
+        },
+        {
+          "src": "/assets/images/care3.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/care3.webp",
+          "srcset": [],
+          "alt": "Dental Aligners",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/care3.webp",
+          "publicUrl": "/assets/images/care3.webp"
+        },
+        {
+          "src": "/assets/images/adult1.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult1.webp",
+          "srcset": [],
+          "alt": "Dental Aligners (Invisalign)",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult1.webp",
+          "publicUrl": "/assets/images/adult1.webp"
+        },
+        {
+          "src": "/assets/images/adult2.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult2.webp",
+          "srcset": [],
+          "alt": "Smile Makeover",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult2.webp",
+          "publicUrl": "/assets/images/adult2.webp"
+        },
+        {
+          "src": "/assets/images/adult3.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult3.webp",
+          "srcset": [],
+          "alt": "Laser Dentistry",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult3.webp",
+          "publicUrl": "/assets/images/adult3.webp"
+        },
+        {
+          "src": "/assets/images/adult4.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult4.webp",
+          "srcset": [],
+          "alt": "Dental Implants",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult4.webp",
+          "publicUrl": "/assets/images/adult4.webp"
+        },
+        {
+          "src": "/assets/images/adult5.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult5.webp",
+          "srcset": [],
+          "alt": "Dental Implants",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult5.webp",
+          "publicUrl": "/assets/images/adult5.webp"
+        },
+        {
+          "src": "/assets/images/adult6.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult6.webp",
+          "srcset": [],
+          "alt": "Dental Implants",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult6.webp",
+          "publicUrl": "/assets/images/adult6.webp"
+        },
+        {
+          "src": "/assets/images/adult7.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult7.webp",
+          "srcset": [],
+          "alt": "Dental Implants",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult7.webp",
+          "publicUrl": "/assets/images/adult7.webp"
+        },
+        {
+          "src": "/assets/images/adult8.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/adult8.webp",
+          "srcset": [],
+          "alt": "Dental Implants",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "adult-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/adult8.webp",
+          "publicUrl": "/assets/images/adult8.webp"
+        },
+        {
+          "src": "/assets/images/dritanshu.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/dritanshu.webp",
+          "srcset": [],
+          "alt": "Dr. Itanshu Goel",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "expert-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/dritanshu.webp",
+          "publicUrl": "/assets/images/dritanshu.webp"
+        },
+        {
+          "src": "/assets/images/drshifali.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/drshifali.webp",
+          "srcset": [],
+          "alt": "Dr. Shifali Goel",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "expert-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/drshifali.webp",
+          "publicUrl": "/assets/images/drshifali.webp"
+        },
+        {
+          "src": "./assets/images/about-bg.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/about-bg.webp",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "about-bg",
+          "loading": "lazy",
+          "localPath": "public/assets/images/about-bg.webp",
+          "publicUrl": "/assets/images/about-bg.webp"
+        },
+        {
+          "src": "./assets/images/teeth-bg.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/teeth-bg.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "teeth-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/teeth-bg.png",
+          "publicUrl": "/assets/images/teeth-bg.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/standard1.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/standard1.webp",
+          "srcset": [],
+          "alt": "Tier 1",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sterile-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/standard1.webp",
+          "publicUrl": "/assets/images/standard1.webp"
+        },
+        {
+          "src": "/assets/images/standard2.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/standard2.webp",
+          "srcset": [],
+          "alt": "Tier 2",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sterile-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/standard2.webp",
+          "publicUrl": "/assets/images/standard2.webp"
+        },
+        {
+          "src": "/assets/images/standard3.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/standard3.webp",
+          "srcset": [],
+          "alt": "Tier 3",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sterile-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/standard3.webp",
+          "publicUrl": "/assets/images/standard3.webp"
+        },
+        {
+          "src": "/assets/images/standard4.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/standard4.webp",
+          "srcset": [],
+          "alt": "Tier 4",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "sterile-card-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/standard4.webp",
+          "publicUrl": "/assets/images/standard4.webp"
+        },
+        {
+          "src": "./assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "formPattern1",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "./assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "formPattern2",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies1.png",
+          "srcset": [],
+          "alt": "CBCT 3D Imaging Vatech A9",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies1.png",
+          "publicUrl": "/assets/images/technologies/techonologies1.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies2.png",
+          "srcset": [],
+          "alt": "Dental Lasers Dentsply Sirona",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies2.png",
+          "publicUrl": "/assets/images/technologies/techonologies2.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies3.png",
+          "srcset": [],
+          "alt": "Osstem K3 Dental Chair",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies3.png",
+          "publicUrl": "/assets/images/technologies/techonologies3.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies4.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies4.png",
+          "srcset": [],
+          "alt": "Nitrous Oxide Laughing Gas Sedation",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies4.png",
+          "publicUrl": "/assets/images/technologies/techonologies4.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies5.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies5.png",
+          "srcset": [],
+          "alt": "3Shape TRIOS 3 Intraoral Scanner",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies5.png",
+          "publicUrl": "/assets/images/technologies/techonologies5.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies6.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies6.png",
+          "srcset": [],
+          "alt": "W&H Physiodispenser and Nobel Biocare Implants",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies6.png",
+          "publicUrl": "/assets/images/technologies/techonologies6.png"
+        },
+        {
+          "src": "/assets/images/technologies/techonologies7.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/technologies/techonologies7.png",
+          "srcset": [],
+          "alt": "Melag Germany Sterilisation Autoclave",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "home-tech-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/technologies/techonologies7.png",
+          "publicUrl": "/assets/images/technologies/techonologies7.png"
+        },
+        {
+          "src": "/assets/images/award1.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/award1.webp",
+          "srcset": [],
+          "alt": "Award Ceremony",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "award-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/award1.webp",
+          "publicUrl": "/assets/images/award1.webp"
+        },
+        {
+          "src": "/assets/images/award2.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/award2.webp",
+          "srcset": [],
+          "alt": "Certificate 1",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "award-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/award2.webp",
+          "publicUrl": "/assets/images/award2.webp"
+        },
+        {
+          "src": "/assets/images/award3.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/award3.webp",
+          "srcset": [],
+          "alt": "Certificate 2",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "award-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/award3.webp",
+          "publicUrl": "/assets/images/award3.webp"
+        },
+        {
+          "src": "/assets/images/award4.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/award4.webp",
+          "srcset": [],
+          "alt": "Certificate 3",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "award-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/award4.webp",
+          "publicUrl": "/assets/images/award4.webp"
+        },
+        {
+          "src": "/assets/images/award5.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/award5.webp",
+          "srcset": [],
+          "alt": "Certificate 4",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "award-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/award5.webp",
+          "publicUrl": "/assets/images/award5.webp"
+        },
+        {
+          "src": "./assets/images/why-choose-bg.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-choose-bg.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "why-bg-img",
+          "loading": "lazy",
+          "localPath": "public/assets/images/why-choose-bg.png",
+          "publicUrl": "/assets/images/why-choose-bg.png"
+        },
+        {
+          "src": "/assets/images/why-icon.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+          "srcset": [],
+          "alt": "Why Choose Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "why-choose-icon",
+          "loading": "lazy",
+          "localPath": "public/assets/images/why-icon.png",
+          "publicUrl": "/assets/images/why-icon.png"
+        },
+        {
+          "src": "/assets/images/why-icon.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+          "srcset": [],
+          "alt": "Why Choose Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "why-choose-icon",
+          "loading": "lazy",
+          "localPath": "public/assets/images/why-icon.png",
+          "publicUrl": "/assets/images/why-icon.png"
+        },
+        {
+          "src": "/assets/images/why-icon.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+          "srcset": [],
+          "alt": "Why Choose Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "why-choose-icon",
+          "loading": "lazy",
+          "localPath": "public/assets/images/why-icon.png",
+          "publicUrl": "/assets/images/why-icon.png"
+        },
+        {
+          "src": "/assets/images/why-icon.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/why-icon.png",
+          "srcset": [],
+          "alt": "Why Choose Icon",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "why-choose-icon",
+          "loading": "lazy",
+          "localPath": "public/assets/images/why-icon.png",
+          "publicUrl": "/assets/images/why-icon.png"
+        },
+        {
+          "src": "/assets/images/results/patient3-after.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient3-after.jpg",
+          "srcset": [],
+          "alt": "Patient 3 after treatment",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "before-after-image before-after-after",
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient3-after.jpg",
+          "publicUrl": "/assets/images/results/patient3-after.jpg"
+        },
+        {
+          "src": "/assets/images/results/patient3-before.jpg",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient3-before.jpg",
+          "srcset": [],
+          "alt": "Patient 3 before treatment",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "before-after-image",
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient3-before.jpg",
+          "publicUrl": "/assets/images/results/patient3-before.jpg"
+        },
+        {
+          "src": "/assets/images/results/patient1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient1.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 1",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient1.png",
+          "publicUrl": "/assets/images/results/patient1.png"
+        },
+        {
+          "src": "/assets/images/results/patient2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient2.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 2",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient2.png",
+          "publicUrl": "/assets/images/results/patient2.png"
+        },
+        {
+          "src": "/assets/images/results/patient3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient3.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 3",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient3.png",
+          "publicUrl": "/assets/images/results/patient3.png"
+        },
+        {
+          "src": "/assets/images/results/patient4.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient4.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 4",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient4.png",
+          "publicUrl": "/assets/images/results/patient4.png"
+        },
+        {
+          "src": "/assets/images/results/patient5.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient5.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 5",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient5.png",
+          "publicUrl": "/assets/images/results/patient5.png"
+        },
+        {
+          "src": "/assets/images/results/patient6.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient6.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 6",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient6.png",
+          "publicUrl": "/assets/images/results/patient6.png"
+        },
+        {
+          "src": "/assets/images/results/patient7.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient7.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 7",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient7.png",
+          "publicUrl": "/assets/images/results/patient7.png"
+        },
+        {
+          "src": "/assets/images/results/patient8.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient8.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 8",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient8.png",
+          "publicUrl": "/assets/images/results/patient8.png"
+        },
+        {
+          "src": "/assets/images/results/patient9.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/results/patient9.png",
+          "srcset": [],
+          "alt": "Patient thumbnail 9",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/results/patient9.png",
+          "publicUrl": "/assets/images/results/patient9.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "testimonials-google-logo",
+          "loading": "lazy",
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "testimonial-google-icon",
+          "loading": null,
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "testimonial-google-icon",
+          "loading": null,
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "testimonial-google-icon",
+          "loading": null,
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "testimonial-google-icon",
+          "loading": null,
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/google.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/google.png",
+          "srcset": [],
+          "alt": "Google",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "testimonial-google-icon",
+          "loading": null,
+          "localPath": "public/assets/images/google.png",
+          "publicUrl": "/assets/images/google.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern1.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern1.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-left",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern1.png",
+          "publicUrl": "/assets/images/hero-pattern1.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern2.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern2.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-right",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern2.png",
+          "publicUrl": "/assets/images/hero-pattern2.png"
+        },
+        {
+          "src": "/assets/images/hero-pattern3.png",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/hero-pattern3.png",
+          "srcset": [],
+          "alt": "",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": "footer-decor-center",
+          "loading": "lazy",
+          "localPath": "public/assets/images/hero-pattern3.png",
+          "publicUrl": "/assets/images/hero-pattern3.png"
+        },
+        {
+          "src": "/assets/images/footer-logo.webp",
+          "resolvedUrl": "https://foreversmiles.in/assets/images/footer-logo.webp",
+          "srcset": [],
+          "alt": "Forever Smiles",
+          "title": null,
+          "width": null,
+          "height": null,
+          "className": null,
+          "loading": "lazy",
+          "localPath": "public/assets/images/footer-logo.webp",
+          "publicUrl": "/assets/images/footer-logo.webp"
+        }
+      ],
+      "videos": [],
+      "iframes": [],
+      "backgroundImages": [],
+      "inlineSvgsCount": 2
+    },
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+      "https://foreversmiles.in/js/site.min.js"
+    ],
+    "dynamicData": {
+      "heroSlides": [
+        {
+          "desktop": "./assets/images/homeslider/hero-bg.webp",
+          "mobile": "./assets/images/homeslider/hero-bg-mobile.webp",
+          "title": "Forever Smiles<br />-Because Every Smile<br />Deserves Perfection!",
+          "description": "Caring for your smile at every stage of life.<br />Your comfort, health, and confidence are our priority."
+        },
+        {
+          "desktop": "./assets/images/homeslider/hero-2.webp",
+          "mobile": "./assets/images/homeslider/hero-2-mobile.webp",
+          "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
+          "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+        },
+        {
+          "desktop": "./assets/images/homeslider/hero-6.webp",
+          "mobile": "./assets/images/homeslider/hero-6-mobile.webp",
+          "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
+          "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+        },
+        {
+          "desktop": "./assets/images/homeslider/hero-4.webp",
+          "mobile": "./assets/images/homeslider/hero-4-mobile.webp",
+          "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
+          "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+        },
+        {
+          "desktop": "./assets/images/homeslider/hero-3.webp",
+          "mobile": "./assets/images/homeslider/hero-3-mobile.webp",
+          "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
+          "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+        }
+      ],
+      "beforeAfterPatients": [
+        {
+          "label": "Patient 1",
+          "beforeSrc": "./assets/images/results/patient1-before.jpg",
+          "afterSrc": "./assets/images/results/patient1-after.jpg",
+          "thumbSrc": "/assets/images/results/patient1.png",
+          "thumbAlt": "Patient thumbnail 1"
+        },
+        {
+          "label": "Patient 2",
+          "beforeSrc": "./assets/images/results/patient2-before.jpg",
+          "afterSrc": "./assets/images/results/patient2-after.jpg",
+          "thumbSrc": "/assets/images/results/patient2.png",
+          "thumbAlt": "Patient thumbnail 2"
+        },
+        {
+          "label": "Patient 3",
+          "beforeSrc": "./assets/images/results/patient3-before.jpg",
+          "afterSrc": "./assets/images/results/patient3-after.jpg",
+          "thumbSrc": "/assets/images/results/patient3.png",
+          "thumbAlt": "Patient thumbnail 3"
+        },
+        {
+          "label": "Patient 4",
+          "beforeSrc": "./assets/images/results/patient4-before.jpg",
+          "afterSrc": "./assets/images/results/patient4-after.jpg",
+          "thumbSrc": "/assets/images/results/patient4.png",
+          "thumbAlt": "Patient thumbnail 4"
+        },
+        {
+          "label": "Patient 5",
+          "beforeSrc": "./assets/images/results/patient5-before.jpg",
+          "afterSrc": "./assets/images/results/patient5-after.jpg",
+          "thumbSrc": "/assets/images/results/patient5.png",
+          "thumbAlt": "Patient thumbnail 5"
+        },
+        {
+          "label": "Patient 6",
+          "beforeSrc": "./assets/images/results/patient6-before.jpg",
+          "afterSrc": "./assets/images/results/patient6-after.jpg",
+          "thumbSrc": "/assets/images/results/patient6.png",
+          "thumbAlt": "Patient thumbnail 6"
+        },
+        {
+          "label": "Patient 7",
+          "beforeSrc": "./assets/images/results/patient7-before.jpg",
+          "afterSrc": "./assets/images/results/patient7-after.jpg",
+          "thumbSrc": "/assets/images/results/patient7.png",
+          "thumbAlt": "Patient thumbnail 7"
+        },
+        {
+          "label": "Patient 8",
+          "beforeSrc": "./assets/images/results/patient8-before.jpg",
+          "afterSrc": "./assets/images/results/patient8-after.jpg",
+          "thumbSrc": "/assets/images/results/patient8.png",
+          "thumbAlt": "Patient thumbnail 8"
+        },
+        {
+          "label": "Patient 9",
+          "beforeSrc": "./assets/images/results/patient9-before.jpg",
+          "afterSrc": "./assets/images/results/patient9-after.jpg",
+          "thumbSrc": "/assets/images/results/patient9.png",
+          "thumbAlt": "Patient thumbnail 9"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "siteOrigin": "https://foreversmiles.in",
+  "gtmIds": [
+    "GTM-PR93BQ6R"
+  ],
+  "stylesheets": [
+    {
+      "rel": "stylesheet",
+      "href": "/css/site.min.css"
+    }
+  ],
+  "externalScripts": [
+    "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+    "https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js",
+    "https://foreversmiles.in/js/site.min.js"
+  ],
+  "header": {
+    "navLinks": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "About Us",
+        "href": "/about-us"
+      },
+      {
+        "text": "Our Services",
+        "href": "/our-services"
+      },
+      {
+        "text": "Dental Aligners (Invisalign)",
+        "href": "/dental-aligners-invisalign"
+      },
+      {
+        "text": "Smile Makeover",
+        "href": "/smile-makeover"
+      },
+      {
+        "text": "Laser Dentistry",
+        "href": "/laser-dentistry"
+      },
+      {
+        "text": "Dental Implants",
+        "href": "/dental-implants"
+      },
+      {
+        "text": "Root Canal Treatment",
+        "href": "/root-canal-treatment"
+      },
+      {
+        "text": "Dentures / RPDs",
+        "href": "/dentures-rpds"
+      },
+      {
+        "text": "General Dentistry",
+        "href": "/general-dentistry"
+      },
+      {
+        "text": "Full Mouth Rehabilitation",
+        "href": "/full-mouth-rehabilitation"
+      },
+      {
+        "text": "TMJ And Headache Treatment",
+        "href": "/tmj-and-headache-treatment"
+      },
+      {
+        "text": "Preventive Dentistry",
+        "href": "/preventive-dentistry"
+      },
+      {
+        "text": "Fluoride Application",
+        "href": "/fluoride-application"
+      },
+      {
+        "text": "Pit & Fissure Sealants",
+        "href": "/pit-and-fissure-sealants"
+      },
+      {
+        "text": "Root Canal Treatment",
+        "href": "/kids-root-canal-treatment"
+      },
+      {
+        "text": "Dental Aligners",
+        "href": "/kids-dental-aligners"
+      },
+      {
+        "text": "Technologies",
+        "href": "/technologies"
+      },
+      {
+        "text": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "text": "Testimonial Videos",
+        "href": "/testimonial-videos"
+      },
+      {
+        "text": "Case Studies",
+        "href": "/gallery#case-studies"
+      },
+      {
+        "text": "Clinic",
+        "href": "/gallery#clinic"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      },
+      {
+        "text": "Book An Appointment",
+        "href": "/contact-us"
+      }
+    ],
+    "html": "\n    <div class=\"container\">\n      <div class=\"header-content\">\n        <div class=\"logo\">\n          <a href=\"/\">\n            <img src=\"/assets/images/smilezone-logo.png\" alt=\"Forever Smiles Logo\">\n          </a>\n        </div>\n\n        <button class=\"nav-toggle\" aria-controls=\"primary-navigation\" aria-expanded=\"false\">\n          <span class=\"sr-only\">Open menu</span>\n          <i class=\"fas fa-bars\" aria-hidden=\"true\"></i>\n        </button>\n\n        <nav class=\"nav\" id=\"primary-navigation\">\n          <button class=\"nav-close\" aria-label=\"Close menu\">\n            <span class=\"sr-only\">Close menu</span>\n            <i class=\"fas fa-times\" aria-hidden=\"true\"></i>\n          </button>\n          <ul class=\"nav-menu\">\n            <li><a href=\"/\" class=\"nav-link active\">Home</a></li>\n            <li><a href=\"/about-us\" class=\"nav-link\">About Us</a></li>\n            <li class=\"has-dropdown\">\n              <a href=\"/our-services\" class=\"nav-link\">\n                Our Services <i class=\"fas fa-chevron-down\" style=\"font-size: 0.75em; margin-left: 4px;\"></i>\n              </a>\n              <div class=\"dropdown-menu services-dropdown\">\n                <div class=\"services-dropdown-grid\">\n                  <div class=\"services-dropdown-col\">\n                    <span class=\"services-dropdown-heading\">For Adults</span>\n                    <ul class=\"services-dropdown-list\">\n                      <li><a href=\"/dental-aligners-invisalign\">Dental Aligners (Invisalign)</a></li>\n                      <li><a href=\"/smile-makeover\">Smile Makeover</a></li>\n                      <li><a href=\"/laser-dentistry\">Laser Dentistry</a></li>\n                      <li><a href=\"/dental-implants\">Dental Implants</a></li>\n                      <li><a href=\"/root-canal-treatment\">Root Canal Treatment</a></li>\n                      <li><a href=\"/dentures-rpds\">Dentures / RPDs</a></li>\n                      <li><a href=\"/general-dentistry\">General Dentistry</a></li>\n                      <li><a href=\"/full-mouth-rehabilitation\">Full Mouth Rehabilitation</a></li>\n                      <li><a href=\"/tmj-and-headache-treatment\">TMJ And Headache Treatment</a></li>\n                    </ul>\n                  </div>\n                  <div class=\"services-dropdown-col\">\n                    <span class=\"services-dropdown-heading\">For Kids</span>\n                    <ul class=\"services-dropdown-list\">\n                      <li><a href=\"/preventive-dentistry\">Preventive Dentistry</a></li>\n                      <li><a href=\"/fluoride-application\">Fluoride Application</a></li>\n                      <li><a href=\"/pit-and-fissure-sealants\">Pit &amp; Fissure Sealants</a></li>\n                      <li><a href=\"/kids-root-canal-treatment\">Root Canal Treatment</a></li>\n                      <li><a href=\"/kids-dental-aligners\">Dental Aligners</a></li>\n                    </ul>\n                  </div>\n                </div>\n              </div>\n            </li>\n\n            <li>\n              <a href=\"/technologies\" class=\"nav-link\">Technologies</a>\n            </li>\n            <li class=\"has-dropdown\">\n              <a href=\"/gallery\" class=\"nav-link\">\n                Gallery <i class=\"fas fa-chevron-down\" style=\"font-size: 0.75em; margin-left: 4px;\"></i>\n              </a>\n              <div class=\"dropdown-menu gallery-dropdown\">\n                <ul class=\"services-dropdown-list\">\n                  <li><a href=\"/testimonial-videos\">Testimonial Videos</a></li>\n                  <li><a href=\"/gallery#case-studies\">Case Studies</a></li>\n                  <li><a href=\"/gallery#clinic\">Clinic</a></li>\n                </ul>\n              </div>\n            </li>\n            <li><a href=\"/blog\" class=\"nav-link\">Blog</a></li>\n            <li>\n              <a href=\"/contact-us\" class=\"nav-link\">Contact Us</a>\n            </li>\n          </ul>\n        </nav>\n\n        <div class=\"header-cta\">\n          <a href=\"/contact-us\" class=\"btn btn-primary\">Book An Appointment</a>\n        </div>\n      </div>\n    </div>\n  "
+  },
+  "footer": {
+    "text": "Book An Appointment Home About Us Our Services Technologies Gallery Blog Contact Us +91 9888855333 +91 9996479555 dritanshu@gmail.com © 2026 Copyrights Forever Smiles",
+    "links": [
+      {
+        "text": "",
+        "href": "https://www.facebook.com/itanshugoel/"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/dr.itanshugoel"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/drshifali"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/@ForeverSmilesDentalClinicLdh"
+      },
+      {
+        "text": "Book An Appointment",
+        "href": "/contact-us"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "About Us",
+        "href": "/about-us"
+      },
+      {
+        "text": "Our Services",
+        "href": "/our-services"
+      },
+      {
+        "text": "Technologies",
+        "href": "/technologies"
+      },
+      {
+        "text": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      },
+      {
+        "text": "+91 9888855333",
+        "href": "tel:+919888855333"
+      },
+      {
+        "text": "+91 9996479555",
+        "href": "tel:+919996479555"
+      },
+      {
+        "text": "dritanshu@gmail.com",
+        "href": "mailto:dritanshu@gmail.com"
+      }
+    ],
+    "html": "\n    <img src=\"/assets/images/hero-pattern1.png\" alt=\"\" class=\"footer-decor-left\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\">\n    <img src=\"/assets/images/hero-pattern2.png\" alt=\"\" class=\"footer-decor-right\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\">\n    <img src=\"/assets/images/hero-pattern3.png\" alt=\"\" class=\"footer-decor-center\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\">\n    <div class=\"container\">\n      <div class=\"footer-top\">\n        <div class=\"footer-logo\">\n          <img src=\"/assets/images/footer-logo.webp\" alt=\"Forever Smiles\" loading=\"lazy\" decoding=\"async\">\n        </div>\n        <div class=\"footer-top-right\">\n          <div class=\"footer-social\">\n            <a target=\"_blank\" href=\"https://www.facebook.com/itanshugoel/\" class=\"footer-social-link\" aria-label=\"Facebook\"><i class=\"fab fa-facebook-f\"></i></a>\n            <a target=\"_blank\" href=\"https://www.instagram.com/dr.itanshugoel\" class=\"footer-social-link\" aria-label=\"Instagram\"><i class=\"fab fa-instagram\"></i></a>\n\n            <a target=\"_blank\" href=\"https://www.instagram.com/drshifali\" class=\"footer-social-link\" aria-label=\"Instagram\"><i class=\"fab fa-instagram\"></i></a>\n            <a target=\"_blank\" href=\"https://www.youtube.com/@ForeverSmilesDentalClinicLdh\" class=\"footer-social-link\" aria-label=\"YouTube\"><i class=\"fab fa-youtube\"></i></a>\n          </div>\n          <a href=\"/contact-us\" class=\"btn btn-primary footer-cta\">Book An Appointment</a>\n        </div>\n      </div>\n\n      <nav class=\"footer-nav\">\n        <ul class=\"footer-nav-menu\">\n          <li><a href=\"/\" class=\"footer-nav-link\">Home</a></li>\n          <li>\n            <a href=\"/about-us\" class=\"footer-nav-link\">About Us</a>\n          </li>\n          <li>\n            <a href=\"/our-services\" class=\"footer-nav-link\">Our Services</a>\n          </li>\n          <li>\n            <a href=\"/technologies\" class=\"footer-nav-link\">Technologies</a>\n          </li>\n          <li><a href=\"/gallery\" class=\"footer-nav-link\">Gallery</a></li>\n          <li><a href=\"/blog\" class=\"footer-nav-link\">Blog</a></li>\n          <li>\n            <a href=\"/contact-us\" class=\"footer-nav-link\">Contact Us</a>\n          </li>\n        </ul>\n      </nav>\n\n      <div class=\"footer-contact\">\n        <a href=\"tel:+919888855333\" class=\"footer-contact-item\">\n          <span class=\"footer-contact-icon\"><i class=\"fas fa-phone\"></i></span>\n          <span>+91 9888855333</span>\n        </a>\n        <a href=\"tel:+919996479555\" class=\"footer-contact-item\">\n          <span class=\"footer-contact-icon\"><i class=\"fas fa-phone\"></i></span>\n          <span>+91 9996479555</span>\n        </a>\n        <a href=\"mailto:dritanshu@gmail.com\" class=\"footer-contact-item\">\n          <span class=\"footer-contact-icon\"><i class=\"fas fa-envelope\"></i></span>\n          <span>dritanshu@gmail.com</span>\n        </a>\n      </div>\n\n      <div class=\"footer-bottom\">\n        <p class=\"footer-copyright\">\n          © 2026 Copyrights Forever Smiles\n        </p>\n      </div>\n    </div>\n  "
+  },
+  "robots": {
+    "status": 200,
+    "content": "User-agent: *\r\nDisallow:\r\nSitemap: https://foreversmiles.in/sitemap.xml\r\n"
+  },
+  "sitemap": {
+    "status": 200,
+    "urlCount": 15,
+    "urls": [
+      "https://foreversmiles.in/",
+      "https://foreversmiles.in/about-us",
+      "https://foreversmiles.in/our-services",
+      "https://foreversmiles.in/technologies",
+      "https://foreversmiles.in/blog",
+      "https://foreversmiles.in/contact-us",
+      "https://foreversmiles.in/gallery",
+      "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
+      "https://foreversmiles.in/tooth-decay-signs-in-young-children",
+      "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
+      "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
+      "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
+      "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
+      "https://foreversmiles.in/8-ways-to-maintain-dentures",
+      "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about"
+    ]
+  }
+}

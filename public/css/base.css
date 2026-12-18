@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+    --color-primary: #C7E738;
+    --color-primary-hover: #b3d132;
+    --color-text: #003A30;
+    --color-bg-dark: #001F1A;
+    --color-bg-medium: #314E3E;
+    --color-white: #ffffff;
+    --color-gold: #fbbf24;
+
+    --ff-heading: 'Playfair Display', serif;
+    --ff-body: 'Mulish', sans-serif;
+
+    --fs-heading: 42px;
+    --fs-subheading: 24px;
+    --fs-body: 18px;
+    --fs-small: 14px;
+
+    --section-padding: 80px;
+    --section-padding-md: 60px;
+    --section-padding-sm: 40px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--ff-body);
+    color: var(--color-text);
+    /* overflow-x: hidden; */
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #25d366;
+    color: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+    z-index: 1500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-float i {
+    font-size: 28px;
+}
+
+.whatsapp-float:hover,
+.whatsapp-float:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 768px) {
+    .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .whatsapp-float i {
+        font-size: 26px;
+    }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--ff-heading);
+}
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.heading {
+    font-family: var(--ff-heading);
+    font-size: var(--fs-heading);
+    font-weight: 400;
+    color: var(--color-text);
+    line-height: 1.2;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.heading.nomargin {
+    margin-bottom: 0;
+}
+
+.heading.nocenter {
+    text-align: left;
+}
+
+.heading.white {
+    color: #fff;
+}
+
+.para {
+    font-family: var(--ff-body);
+    color: var(--color-text);
+    font-size: var(--fs-body);
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    :root {
+        --fs-heading: 36px;
+        --fs-subheading: 22px;
+        --fs-body: 16px;
+        --section-padding: 80px;
+    }
+
+    .heading {
+        line-height: 1.2;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --fs-heading: 32px;
+        --fs-subheading: 20px;
+        --fs-body: 16px;
+        --section-padding: 60px;
+    }
+
+    .heading {
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --fs-heading: 28px;
+        --fs-subheading: 18px;
+        --fs-body: 15px;
+        --section-padding: 50px;
+    }
+}

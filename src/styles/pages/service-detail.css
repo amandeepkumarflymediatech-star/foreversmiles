@@ -1,0 +1,507 @@
+/* Sub-Service Detail Page Layout — Forever Smiles Design System */
+
+.service-detail-banner .about-banner-title {
+    max-width: 960px;
+    margin: 0 auto 14px;
+    font-size: clamp(28px, 3.6vw, 46px);
+    line-height: 1.22;
+}
+
+/* Intro Split Section */
+.sd-intro-section {
+    padding: var(--section-padding) 0;
+    background: #fff;
+}
+
+.sd-intro-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.sd-intro-media {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 58, 48, 0.12);
+    border: 1px solid rgba(0, 58, 48, 0.08);
+}
+
+.sd-intro-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.sd-intro-badge {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    background: rgba(0, 31, 26, 0.88);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(199, 231, 56, 0.45);
+}
+
+.sd-intro-badge i {
+    color: var(--color-primary);
+}
+
+.sd-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--color-bg-medium);
+    background: rgba(199, 231, 56, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+}
+
+.sd-intro-content p {
+    font-size: 16.5px;
+    line-height: 1.75;
+    color: #2c4a43;
+    margin-bottom: 16px;
+}
+
+.sd-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 26px 0 24px;
+}
+
+.sd-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-family: var(--ff-body);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-text);
+    background: transparent;
+    border: 2px solid var(--color-text);
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.sd-btn-secondary:hover {
+    background: var(--color-text);
+    color: #fff;
+}
+
+.sd-intro-note {
+    background: #F5F7F2;
+    border-left: 4px solid var(--color-primary);
+    padding: 16px 20px;
+    border-radius: 0 12px 12px 0;
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin-bottom: 0 !important;
+}
+
+/* Highlight Panel inside about-results-section */
+.sd-highlight-box {
+    background: var(--color-text);
+    color: #fff;
+    border-radius: 18px;
+    padding: 36px 32px;
+    box-shadow: 0 18px 40px rgba(0, 58, 48, 0.16);
+}
+
+.sd-highlight-box-title {
+    font-family: var(--ff-heading);
+    font-size: 26px;
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.sd-highlight-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.sd-highlight-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.sd-highlight-list li i {
+    color: var(--color-primary);
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* 3-Column Feature Cards */
+.sd-section-head {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 44px;
+}
+
+.sd-section-head .heading {
+    margin-bottom: 14px;
+}
+
+.sd-section-sub {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #3a5750;
+}
+
+.sd-cards-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.sd-card {
+    background: #fff;
+    border: 1px solid #e2e8e4;
+    border-radius: 16px;
+    padding: 30px 26px;
+    box-shadow: 0 10px 28px rgba(0, 58, 48, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.sd-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(0, 58, 48, 0.1);
+    border-color: var(--color-primary);
+}
+
+.sd-card-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    background: rgba(199, 231, 56, 0.22);
+    color: var(--color-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.sd-card-title {
+    font-family: var(--ff-heading);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 10px;
+}
+
+.sd-card-text {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: #3e5b54;
+}
+
+/* Dark Emerald Section (2-Column Cards) */
+.sd-dark-section {
+    padding: var(--section-padding) 0;
+    background: linear-gradient(135deg, var(--color-bg-dark) 0%, var(--color-text) 100%);
+    color: #fff;
+}
+
+.sd-dark-section .heading.white {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.sd-dark-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 38px;
+}
+
+.sd-dark-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(199, 231, 56, 0.25);
+    border-radius: 18px;
+    padding: 34px 30px;
+    backdrop-filter: blur(6px);
+}
+
+.sd-dark-card-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--color-primary);
+    color: var(--color-bg-dark);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.sd-dark-card h3 {
+    font-family: var(--ff-heading);
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.sd-dark-card p {
+    font-size: 15.5px;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* Step-by-Step Procedure Section */
+.sd-steps-section {
+    padding: var(--section-padding) 0;
+    background: #F5F5F5;
+}
+
+.sd-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.sd-step-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 32px 28px;
+    border: 1px solid #e2e8e4;
+    box-shadow: 0 10px 28px rgba(0, 58, 48, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.sd-step-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.sd-step-num {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--color-primary);
+    color: var(--color-text);
+    font-family: var(--ff-heading);
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sd-step-title {
+    font-family: var(--ff-heading);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.sd-step-desc {
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: #3e5b54;
+    margin-bottom: 16px;
+}
+
+.sd-step-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: auto;
+}
+
+.sd-step-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-text);
+}
+
+.sd-step-list li i {
+    color: var(--color-bg-medium);
+    background: rgba(199, 231, 56, 0.35);
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    font-size: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+/* Why Choose Grid (4x2 Symmetrical Interactive Cards) */
+.sd-why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 38px;
+}
+
+.sd-why-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sd-why-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.03) 100%);
+    border: 1px solid rgba(199, 231, 56, 0.22);
+    border-radius: 18px;
+    padding: 30px 22px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.3s ease,
+                border-color 0.3s ease,
+                background 0.3s ease;
+    cursor: default;
+}
+
+.sd-why-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sd-why-card:hover {
+    transform: translateY(-6px);
+    background: linear-gradient(145deg, rgba(199, 231, 56, 0.16) 0%, rgba(255, 255, 255, 0.06) 100%);
+    border-color: var(--color-primary);
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.28), 0 0 24px rgba(199, 231, 56, 0.16);
+}
+
+.sd-why-card:hover::before {
+    opacity: 1;
+}
+
+.sd-why-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: rgba(199, 231, 56, 0.16);
+    border: 1px solid rgba(199, 231, 56, 0.4);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sd-why-card:hover .sd-why-icon {
+    background: var(--color-primary);
+    color: var(--color-bg-dark);
+    transform: scale(1.08) rotate(-4deg);
+    box-shadow: 0 8px 20px rgba(199, 231, 56, 0.35);
+}
+
+.sd-why-title {
+    font-family: var(--ff-heading);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #fff;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.sd-why-card:hover .sd-why-title {
+    color: var(--color-primary);
+}
+
+/* Why Choose Section */
+.sd-trust-section {
+    padding: var(--section-padding) 0;
+    background: #fff;
+}
+
+@media (max-width: 992px) {
+    .sd-intro-grid,
+    .sd-dark-grid,
+    .sd-steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sd-why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sd-cards-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .sd-why-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .sd-intro-section,
+    .sd-dark-section,
+    .sd-steps-section,
+    .sd-trust-section {
+        padding: var(--section-padding-md) 0;
+    }
+
+    .sd-cta-row {
+        flex-direction: column;
+    }
+
+    .sd-cta-row .btn,
+    .sd-cta-row .sd-btn-secondary {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,0 +1,87 @@
+CREATE DATABASE IF NOT EXISTS foreversmiles
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE foreversmiles;
+
+CREATE TABLE IF NOT EXISTS inquiries (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  source VARCHAR(64) NOT NULL DEFAULT 'website',
+  name VARCHAR(150) NOT NULL,
+  email VARCHAR(255) NOT NULL,
+  phone VARCHAR(40) NOT NULL,
+  treatment VARCHAR(120) NOT NULL DEFAULT '',
+  message TEXT NOT NULL,
+  email_sent TINYINT(1) NOT NULL DEFAULT 0,
+  email_error TEXT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  KEY idx_inquiries_created_at (created_at),
+  KEY idx_inquiries_email (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS blogs (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  slug VARCHAR(255) NOT NULL,
+  title VARCHAR(500) NOT NULL,
+  excerpt TEXT NOT NULL,
+  author_name VARCHAR(150) NOT NULL DEFAULT 'Foreversmiles',
+  author_avatar VARCHAR(500) NOT NULL DEFAULT '/assets/images/user.jpg',
+  date_text VARCHAR(100) NOT NULL,
+  datetime_iso VARCHAR(64) NOT NULL,
+  hero_image VARCHAR(500) NOT NULL DEFAULT '',
+  hero_alt VARCHAR(500) NOT NULL DEFAULT '',
+  body_html LONGTEXT NOT NULL,
+  toc_json LONGTEXT NOT NULL,
+  faq_title VARCHAR(255) NOT NULL DEFAULT 'FAQ',
+  faq_subtitle VARCHAR(500) NOT NULL DEFAULT '',
+  faqs_json LONGTEXT NULL,
+  is_published TINYINT(1) NOT NULL DEFAULT 1,
+  view_count INT UNSIGNED NOT NULL DEFAULT 0,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_blogs_slug (slug),
+  KEY idx_blogs_published (is_published, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS seo_pages (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  slug VARCHAR(255) NOT NULL,
+  route VARCHAR(255) NOT NULL,
+  title VARCHAR(500) NOT NULL DEFAULT '',
+  description TEXT NOT NULL,
+  canonical VARCHAR(500) NOT NULL DEFAULT '',
+  robots VARCHAR(120) NOT NULL DEFAULT '',
+  og_title VARCHAR(500) NOT NULL DEFAULT '',
+  og_description TEXT NOT NULL,
+  og_image VARCHAR(500) NOT NULL DEFAULT '',
+  twitter_title VARCHAR(500) NOT NULL DEFAULT '',
+  twitter_description TEXT NOT NULL,
+  json_ld LONGTEXT NOT NULL,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_seo_slug (slug),
+  KEY idx_seo_route (route)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS site_settings (
+  setting_key VARCHAR(100) NOT NULL,
+  setting_value LONGTEXT NOT NULL,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (setting_key)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS pages_content (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  slug VARCHAR(255) NOT NULL,
+  route VARCHAR(255) NOT NULL,
+  page_name VARCHAR(255) NOT NULL,
+  category VARCHAR(64) NOT NULL DEFAULT 'core',
+  content_json LONGTEXT NOT NULL,
+  is_published TINYINT(1) NOT NULL DEFAULT 1,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_pages_slug (slug),
+  KEY idx_pages_category (category)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

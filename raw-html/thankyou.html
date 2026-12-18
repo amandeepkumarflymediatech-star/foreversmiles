@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PR93BQ6R');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You - Forever Smiles</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="canonical" href="https://foreversmiles.in/thankyou" />
+    <style>
+      .thankyou-wrapper {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #003a30 0%, #005647 100%);
+        padding: 20px;
+      }
+
+      .thankyou-container {
+        background: white;
+        border-radius: 20px;
+        padding: 60px 40px;
+        max-width: 600px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        animation: slideUp 0.6s ease-out;
+      }
+
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .thankyou-icon {
+        width: 100px;
+        height: 100px;
+        background: #c7e738;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 30px;
+        animation: scaleIn 0.5s ease-out 0.3s both;
+      }
+
+      @keyframes scaleIn {
+        from {
+          transform: scale(0);
+        }
+        to {
+          transform: scale(1);
+        }
+      }
+
+      .thankyou-icon i {
+        font-size: 50px;
+        color: #003a30;
+      }
+
+      .thankyou-title {
+        font-size: clamp(28px, 5vw, 36px);
+        font-weight: 700;
+        color: #003a30;
+        margin-bottom: 20px;
+      }
+
+      .thankyou-message {
+        font-size: clamp(16px, 2.5vw, 18px);
+        color: #666;
+        line-height: 1.6;
+        margin-bottom: 15px;
+      }
+
+      .thankyou-highlight {
+        background: #f8f9fa;
+        border-left: 4px solid #c7e738;
+        padding: 20px;
+        margin: 30px 0;
+        border-radius: 8px;
+        text-align: left;
+      }
+
+      .thankyou-highlight h3 {
+        color: #003a30;
+        font-size: 18px;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .thankyou-highlight p {
+        color: #666;
+        font-size: 15px;
+        line-height: 1.6;
+        margin: 8px 0;
+      }
+
+      .thankyou-highlight i {
+        color: #c7e738;
+        font-size: 20px;
+      }
+
+      .thankyou-buttons {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        padding: 14px 32px;
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+      }
+
+      .btn-primary {
+        background: #c7e738;
+        color: #003a30;
+      }
+
+      .btn-primary:hover {
+        background: #003a30;
+        color: #c7e738;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: #003a30;
+        border: 2px solid #003a30;
+      }
+
+      .btn-secondary:hover {
+        background: #003a30;
+        color: white;
+        transform: translateY(-2px);
+      }
+
+      .social-links {
+        margin-top: 40px;
+        padding-top: 30px;
+        border-top: 1px solid #eee;
+      }
+
+      .social-links p {
+        color: #666;
+        margin-bottom: 15px;
+        font-size: 14px;
+      }
+
+      .social-icons {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+      }
+
+      .social-icon {
+        width: 40px;
+        height: 40px;
+        background: #f8f9fa;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #003a30;
+        transition: all 0.3s ease;
+        text-decoration: none;
+      }
+
+      .social-icon:hover {
+        background: #c7e738;
+        transform: translateY(-3px);
+      }
+
+      @media (max-width: 600px) {
+        .thankyou-container {
+          padding: 40px 25px;
+        }
+
+        .thankyou-buttons {
+          flex-direction: column;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+          width: 100%;
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PR93BQ6R"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div class="thankyou-wrapper">
+      <div class="thankyou-container">
+        <div class="thankyou-icon">
+          <i class="fa-solid fa-check"></i>
+        </div>
+
+        <h1 class="thankyou-title">Thank You!</h1>
+
+        <p class="thankyou-message">
+          Your consultation request has been successfully submitted. We're
+          excited to help you achieve your perfect smile!
+        </p>
+        <div class="thankyou-buttons">
+          <a href="/" class="btn-primary">
+            <i class="fa-solid fa-home"></i>
+            Back to Home
+          </a>
+          <a href="tel:+919888855333" class="btn-secondary">
+            <i class="fa-solid fa-phone"></i>
+            Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+    <a
+      class="whatsapp-float"
+      href="https://api.whatsapp.com/send?phone=+919888855333&amp;text=Hi,%20I%20have%20a%20query."
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    > 
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+  </body>
+</html>

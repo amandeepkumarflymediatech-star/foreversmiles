@@ -1,0 +1,55 @@
+{
+  "url": "https://foreversmiles.in/thank-you",
+  "finalUrl": "https://foreversmiles.in/thank-you",
+  "route": "/thank-you",
+  "slug": "thank-you",
+  "status": 200,
+  "inSitemap": false,
+  "rawHtmlPath": "raw-html/thank-you.html",
+  "seo": {
+    "lang": "en",
+    "title": "Thank You - Forever Smiles",
+    "description": null,
+    "canonical": "https://foreversmiles.in/thankyou",
+    "robots": null,
+    "openGraph": {},
+    "twitter": {},
+    "metaTags": [
+      {
+        "charset": "UTF-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "./css/base.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "./css/style.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://foreversmiles.in/thankyou"
+      }
+    ],
+    "jsonLd": []
+  },
+  "content": {
+    "h1": "Thank You!",
+    "mainText": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-PR93BQ6R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> Thank You! Your consultation request has been successfully submitted. We're excited to help you achieve your perfect smile! Back to Home Call Us Now"
+  }
+}

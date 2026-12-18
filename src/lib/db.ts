@@ -83,6 +83,36 @@ export function getPool(): Pool {
   return pool;
 }
 
+export async function closePool(): Promise<void> {
+  if (globalForDb.__foreverSmilesMysqlPool) {
+    const pool = globalForDb.__foreverSmilesMysqlPool;
+    globalForDb.__foreverSmilesMysqlPool = undefined;
+    globalForDb.__foreverSmilesTablesInit = undefined;
+    await pool.end();
+  }
+}
+
+export async function ensureDatabaseIfPossible(): Promise<void> {
+  if (process.env.DATABASE_URL?.trim()) return;
+  const host = process.env.MYSQL_HOST?.trim() || "127.0.0.1";
+  const port = Number(process.env.MYSQL_PORT || 3306);
+  const user = process.env.MYSQL_USER?.trim();
+  const password = process.env.MYSQL_PASSWORD ?? "";
+  const database = process.env.MYSQL_DATABASE?.trim();
+  if (!user || !database) return;
+
+  const conn = await mysql.createConnection({ host, port, user, password }).catch(() => null);
+  if (!conn) return;
+  try {
+    const escapedDb = database.replace(/`/g, "``");
+    await conn.query(
+      `CREATE DATABASE IF NOT EXISTS \`${escapedDb}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
+    );
+  } finally {
+    await conn.end().catch(() => undefined);
+  }
+}
+
 export async function ensureTables(): Promise<void> {
   if (!globalForDb.__foreverSmilesTablesInit) {
     const pool = getPool();

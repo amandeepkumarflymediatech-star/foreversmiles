@@ -15,7 +15,7 @@ import {
 } from "@/data/corePagesDefaults";
 import { SEO_DATA } from "@/data/seoData";
 import { SERVICES_DATA, type ServicePageData } from "@/data/servicesData";
-import { ensureTables, getPool, isDatabaseConfigured } from "@/lib/db";
+import { closePool, ensureDatabaseIfPossible, ensureTables, getPool, isDatabaseConfigured } from "@/lib/db";
 import { readLocalCmsStore, writeLocalCmsStore, type LocalCmsData } from "@/lib/localCmsStore";
 
 export interface BlogListEntry {
@@ -1787,3 +1787,57 @@ export async function getDynamicSitemapEntries(): Promise<SitemapItem[]> {
 
   return Array.from(urlMap.values());
 }
+
+export async function seedLiveDatabase(): Promise<{
+  blogs: number;
+  seoPages: number;
+  pages: number;
+  siteSettings: number;
+  inquiries: number;
+}> {
+  await ensureDatabaseIfPossible();
+  await ensureTables();
+  globalForCms.__fsBlogsSeeded = undefined;
+  globalForCms.__fsSeoSeeded = undefined;
+  globalForCms.__fsPagesSeeded = undefined;
+
+  await Promise.all([seedBlogsIfEmpty(), seedSeoIfEmpty(), seedPagesIfEmpty()]);
+
+  const pool = getPool();
+  await pool.execute(
+    `INSERT IGNORE INTO site_settings (setting_key, setting_value)
+     VALUES
+       ('robots_txt', ?),
+       ('llms_mode', 'auto'),
+       ('llms_intro', ?),
+       ('llms_custom', ''),
+       ('sitemap_extra_urls', ''),
+       ('global_header_scripts', ''),
+       ('global_footer_scripts', '')`,
+    [DEFAULT_ROBOTS_TXT, DEFAULT_LLMS_INTRO]
+  );
+
+  const [
+    [blogCnt],
+    [seoCnt],
+    [pageCnt],
+    [settingCnt],
+    [inqCnt],
+  ] = await Promise.all([
+    pool.query<CountRow[]>("SELECT COUNT(*) AS cnt FROM blogs"),
+    pool.query<CountRow[]>("SELECT COUNT(*) AS cnt FROM seo_pages"),
+    pool.query<CountRow[]>("SELECT COUNT(*) AS cnt FROM pages_content"),
+    pool.query<CountRow[]>("SELECT COUNT(*) AS cnt FROM site_settings"),
+    pool.query<CountRow[]>("SELECT COUNT(*) AS cnt FROM inquiries"),
+  ]);
+
+  return {
+    blogs: Number(blogCnt[0]?.cnt || 0),
+    seoPages: Number(seoCnt[0]?.cnt || 0),
+    pages: Number(pageCnt[0]?.cnt || 0),
+    siteSettings: Number(settingCnt[0]?.cnt || 0),
+    inquiries: Number(inqCnt[0]?.cnt || 0),
+  };
+}
+
+export { closePool };

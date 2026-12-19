@@ -5,16 +5,19 @@ const SAFE_NEXT_INTERNAL_REGEX = /^\/_next\/[a-zA-Z0-9._\/-]+$/;
 
 const EXACT_SYSTEM_PATHS = new Set([
   "/favicon.ico",
+  "/favicon.png",
   "/robots.txt",
   "/sitemap.xml",
   "/llms.txt",
   "/llms.text",
 ]);
 
+const SAFE_WELL_KNOWN_PATH_REGEX = /^\/\.well-known\/[a-zA-Z0-9._\/-]+$/;
+
 // Allow normal query strings (e.g. utm_*, gclid, fbclid, _rsc, admin slug params)
-// while blocking special characters commonly used in URL tampering or injections.
-const SAFE_RAW_QUERY_REGEX = /^[a-zA-Z0-9_=&.+%-]*$/;
-const FORBIDDEN_DECODED_QUERY_REGEX = /[<>"'`;(){}[\]\\|^~!@#$*?,\x00-\x1f\x7f]/;
+// while blocking bare "?" and special characters (raw or percent-encoded) used in URL tampering.
+const SAFE_RAW_QUERY_REGEX = /^[a-zA-Z0-9_=&.+%-]+$/;
+const FORBIDDEN_DECODED_QUERY_REGEX = /[<>"'`;:(){}[\]\\|^~!@#$*?,\x00-\x1f\x7f]/;
 
 export function extractRawPathAndSearch(rawUrl: string): {
   pathname: string;
@@ -119,6 +122,13 @@ export function validateRequestPathAndQuery(
 
   if (EXACT_SYSTEM_PATHS.has(rawPathname)) {
     return { valid: true, isApi: false };
+  }
+
+  if (rawPathname.startsWith("/.well-known/")) {
+    return {
+      valid: SAFE_WELL_KNOWN_PATH_REGEX.test(rawPathname),
+      isApi: false,
+    };
   }
 
   if (rawPathname.startsWith("/_next/")) {

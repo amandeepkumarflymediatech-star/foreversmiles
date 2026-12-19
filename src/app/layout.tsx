@@ -41,10 +41,13 @@ export default async function RootLayout({
   const hdrs = await headers();
   const pathname = hdrs.get("x-pathname") || "/";
   const isAdminRoute = pathname.startsWith("/admin");
+  const isNotFoundRoute = pathname === "/404";
 
   const [scripts, headJsonLd] = await Promise.all([
     getGlobalScripts(),
-    isAdminRoute ? Promise.resolve([]) : getPageJsonLd(pathnameToSlug(pathname)),
+    isAdminRoute || isNotFoundRoute
+      ? Promise.resolve([])
+      : getPageJsonLd(pathnameToSlug(pathname)),
   ]);
 
   return (

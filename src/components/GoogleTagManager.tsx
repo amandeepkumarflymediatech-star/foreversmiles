@@ -15,7 +15,7 @@ export function GoogleTagManager() {
   useEffect(() => {
     if (window.__fsGtmLoaded) return;
 
-    let fallbackTimer: number | undefined;
+    let fallbackTimer: ReturnType<typeof globalThis.setTimeout> | undefined;
     let idleId: number | undefined;
 
     const loadGtm = () => {
@@ -37,19 +37,23 @@ export function GoogleTagManager() {
 
     const scheduleFallback = () => {
       const start = () => {
-        if ("requestIdleCallback" in window) {
+        if (typeof window.requestIdleCallback === "function") {
           idleId = window.requestIdleCallback(loadGtm, { timeout: 2500 });
         } else {
-          fallbackTimer = window.setTimeout(loadGtm, 2500);
+          fallbackTimer = globalThis.setTimeout(loadGtm, 2500);
         }
       };
 
       if (document.readyState === "complete") {
-        fallbackTimer = window.setTimeout(start, 1500);
+        fallbackTimer = globalThis.setTimeout(start, 1500);
       } else {
-        window.addEventListener("load", () => {
-          fallbackTimer = window.setTimeout(start, 1500);
-        }, { once: true });
+        window.addEventListener(
+          "load",
+          () => {
+            fallbackTimer = globalThis.setTimeout(start, 1500);
+          },
+          { once: true }
+        );
       }
     };
 
@@ -66,8 +70,11 @@ export function GoogleTagManager() {
       interactionEvents.forEach((evt) =>
         window.removeEventListener(evt, onInteraction)
       );
-      if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer);
-      if (idleId !== undefined && "cancelIdleCallback" in window) {
+      if (fallbackTimer !== undefined) globalThis.clearTimeout(fallbackTimer);
+      if (
+        idleId !== undefined &&
+        typeof window.cancelIdleCallback === "function"
+      ) {
         window.cancelIdleCallback(idleId);
       }
     };

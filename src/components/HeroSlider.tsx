@@ -32,7 +32,7 @@ export function HeroSlider({
       const preloadTimer = window.setTimeout(() => {
         const img = new Image();
         img.src = isMobile ? nextSlide.mobile : nextSlide.desktop;
-      }, 2500);
+      }, 3800);
       return () => window.clearTimeout(preloadTimer);
     }
   }, [activeSlides, currentIndex]);

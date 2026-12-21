@@ -38,10 +38,38 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
   const [turnstileSiteKey, setTurnstileSiteKey] = useState(
     () => (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "").trim()
   );
+  const [turnstileActive, setTurnstileActive] = useState(false);
   const [turnstileToken, setTurnstileToken] = useState("");
+  const formRef = useRef<HTMLFormElement>(null);
   const turnstileRef = useRef<TurnstileWidgetHandle>(null);
 
   useEffect(() => {
+    const formEl = formRef.current;
+    if (!formEl) return;
+
+    const activate = () => setTurnstileActive(true);
+
+    if (!("IntersectionObserver" in window)) {
+      activate();
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          activate();
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "300px 0px" }
+    );
+    observer.observe(formEl);
+
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!turnstileActive) return;
     let active = true;
     fetch("/api/contact", { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : null))
@@ -53,7 +81,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
     return () => {
       active = false;
     };
-  }, []);
+  }, [turnstileActive]);
 
   const resetCaptcha = () => {
     setTurnstileToken("");
@@ -106,7 +134,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
   };
 
   const renderTurnstile = (wrapperStyle?: React.CSSProperties) => {
-    if (!turnstileSiteKey) return null;
+    if (!turnstileSiteKey || !turnstileActive) return null;
     return (
       <div style={wrapperStyle}>
         <TurnstileWidget
@@ -130,7 +158,12 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
 
   if (variant === "contact") {
     return (
-      <form className="contact-connect-form" onSubmit={handleSubmit}>
+      <form
+        ref={formRef}
+        className="contact-connect-form"
+        onFocus={() => setTurnstileActive(true)}
+        onSubmit={handleSubmit}
+      >
         <input type="hidden" name="form_source" value="contact-page" />
         <div className="contact-connect-grid">
           <div className="contact-connect-field">
@@ -221,7 +254,11 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
 
   if (variant === "blog") {
     return (
-      <form onSubmit={handleSubmit}>
+      <form
+        ref={formRef}
+        onFocus={() => setTurnstileActive(true)}
+        onSubmit={handleSubmit}
+      >
         <input type="hidden" name="form_source" value="blog-details-page" />
         <label htmlFor={`${baseId}-name`} className="sr-only">
           Full Name
@@ -298,7 +335,13 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
   }
 
   return (
-    <form className="consultation-form" id={formId || "consultation-form"} onSubmit={handleSubmit}>
+    <form
+      ref={formRef}
+      className="consultation-form"
+      id={formId || "consultation-form"}
+      onFocus={() => setTurnstileActive(true)}
+      onSubmit={handleSubmit}
+    >
       <input type="hidden" name="form_source" value="homepage-consultation" />
       <label htmlFor={`${baseId}-name`} className="sr-only">
         Full Name

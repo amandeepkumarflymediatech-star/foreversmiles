@@ -1,28 +1,94 @@
 "use client";
 
-import Script from "next/script";
+import { useEffect } from "react";
 
 const GTM_ID = "GTM-PR93BQ6R";
 
+declare global {
+  interface Window {
+    dataLayer?: unknown[];
+    __fsGtmLoaded?: boolean;
+  }
+}
+
 export function GoogleTagManager() {
+  useEffect(() => {
+    if (window.__fsGtmLoaded) return;
+
+    let fallbackTimer: number | undefined;
+    let idleId: number | undefined;
+
+    const loadGtm = () => {
+      if (window.__fsGtmLoaded) return;
+      window.__fsGtmLoaded = true;
+      cleanup();
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        "gtm.start": Date.now(),
+        event: "gtm.js",
+      });
+
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+      document.head.appendChild(script);
+    };
+
+    const scheduleFallback = () => {
+      const start = () => {
+        if ("requestIdleCallback" in window) {
+          idleId = window.requestIdleCallback(loadGtm, { timeout: 2500 });
+        } else {
+          fallbackTimer = window.setTimeout(loadGtm, 2500);
+        }
+      };
+
+      if (document.readyState === "complete") {
+        fallbackTimer = window.setTimeout(start, 1500);
+      } else {
+        window.addEventListener("load", () => {
+          fallbackTimer = window.setTimeout(start, 1500);
+        }, { once: true });
+      }
+    };
+
+    const interactionEvents = [
+      "pointerdown",
+      "keydown",
+      "scroll",
+      "touchstart",
+    ] as const;
+
+    const onInteraction = () => loadGtm();
+
+    const cleanup = () => {
+      interactionEvents.forEach((evt) =>
+        window.removeEventListener(evt, onInteraction)
+      );
+      if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer);
+      if (idleId !== undefined && "cancelIdleCallback" in window) {
+        window.cancelIdleCallback(idleId);
+      }
+    };
+
+    interactionEvents.forEach((evt) =>
+      window.addEventListener(evt, onInteraction, { once: true, passive: true })
+    );
+    scheduleFallback();
+
+    return cleanup;
+  }, []);
+
   return (
-    <>
-      <Script
-        id="gtm-script"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{
-          __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`,
-        }}
+    <noscript>
+      <iframe
+        title="Google Tag Manager"
+        src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+        height="0"
+        width="0"
+        style={{ display: "none", visibility: "hidden" }}
       />
-      <noscript>
-        <iframe
-          title="Google Tag Manager"
-          src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-          height="0"
-          width="0"
-          style={{ display: "none", visibility: "hidden" }}
-        />
-      </noscript>
-    </>
+    </noscript>
   );
 }

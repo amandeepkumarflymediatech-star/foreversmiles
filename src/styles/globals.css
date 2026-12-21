@@ -3560,3 +3560,29 @@ time {
         font-size: 22px;
     }
 }
+
+/* Defer off-screen layout and paint work for below-the-fold sections */
+.sterilization,
+.consultation,
+.technologies,
+.awards,
+.why-choose,
+.smile-compare,
+.faq-section,
+.footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
+}
+
+/* Defer off-screen layout and paint work for below-the-fold sections */
+.sterilization,
+.consultation,
+.technologies,
+.awards,
+.why-choose,
+.smile-compare,
+.faq-section,
+.footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
+}

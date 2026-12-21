@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Carousel } from "@/components/Carousel";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { CheckIcon } from "@/components/Icons";
 import { DEFAULT_ABOUT_CONTENT } from "@/data/corePagesDefaults";
 import { getDynamicPageMetadata, getPageContent } from "@/lib/cms";
 
@@ -405,26 +406,26 @@ export default async function AboutUsPage() {
                   <ul className="about-doctor-points">
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       Awarded Fellow of the Academy of Oral Implantology
                     </li>
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       15+ years of experience specifically in dental implant
                       procedures
                     </li>
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       Special expertise in immediate loading implants
                     </li>
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       Advanced handling of complex implant cases
                     </li>
@@ -461,21 +462,21 @@ export default async function AboutUsPage() {
                   <ul className="about-doctor-points">
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       Specializes in endodontic retreatment (complex failed RCT
                       cases)
                     </li>
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       Expertise in microscopic dentistry for high-detail
                       precision
                     </li>
                     <li>
                       <span className="about-point-icon">
-                        <i className="fas fa-check" />
+                        <CheckIcon />
                       </span>
                       Uses advanced rotary endodontics for efficient and
                       comfortable procedures

@@ -1,6 +1,12 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import {
+  AngleLeftIcon,
+  AngleRightIcon,
+  ArrowLeftIcon,
+  ArrowRightIcon,
+} from "@/components/Icons";
 import { BEFORE_AFTER_PATIENTS } from "@/data/homeData";
 
 export function BeforeAfterCompare() {
@@ -121,8 +127,8 @@ export function BeforeAfterCompare() {
               if (e.touches[0]) updateFromClientX(e.touches[0].clientX);
             }}
           >
-            <i className="fas fa-angle-left" aria-hidden="true" />
-            <i className="fas fa-angle-right" aria-hidden="true" />
+            <AngleLeftIcon />
+            <AngleRightIcon />
           </button>
         </div>
 
@@ -149,7 +155,7 @@ export function BeforeAfterCompare() {
               )
             }
           >
-            <i className="fas fa-arrow-right" aria-hidden="true" />
+            <ArrowRightIcon />
           </button>
           <button
             type="button"
@@ -163,14 +169,14 @@ export function BeforeAfterCompare() {
               )
             }
           >
-            <i className="fas fa-arrow-left" aria-hidden="true" />
+            <ArrowLeftIcon />
           </button>
         </div>
 
         <div
           ref={thumbsRef}
           className="smile-compare-thumbs"
-          role="tablist"
+          role="group"
           aria-label="Patient images"
           onMouseDown={handleThumbMouseDown}
           onMouseMove={handleThumbMouseMove}
@@ -185,6 +191,7 @@ export function BeforeAfterCompare() {
                 idx === activeIndex ? " compare-thumb-active" : ""
               }`}
               aria-label={patient.label || `Patient ${idx + 1}`}
+              aria-pressed={idx === activeIndex}
               onClick={() => setActiveIndex(idx)}
             >
               <img

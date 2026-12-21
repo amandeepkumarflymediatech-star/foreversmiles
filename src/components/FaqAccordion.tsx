@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { MinusIcon, PlusIcon } from "@/components/Icons";
 
 export interface FaqItem {
   question: string;
@@ -26,8 +27,8 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               onClick={() => setActiveIndex(isActive ? null : idx)}
             >
               <span>{item.question}</span>
-              <span className="faq-icon">
-                <i className={`fas ${isActive ? "fa-minus" : "fa-plus"}`} />
+              <span className="faq-icon" aria-hidden="true">
+                {isActive ? <MinusIcon /> : <PlusIcon />}
               </span>
             </button>
             <div className="faq-answer">

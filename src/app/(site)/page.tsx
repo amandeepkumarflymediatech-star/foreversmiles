@@ -5,6 +5,7 @@ import { Carousel } from "@/components/Carousel";
 import { ClickableCard } from "@/components/ClickableCard";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HeroSlider } from "@/components/HeroSlider";
+import { ArrowRightIcon, StarIcon } from "@/components/Icons";
 import { InquiryForm } from "@/components/InquiryForm";
 import { RevealSection } from "@/components/RevealSection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
@@ -165,19 +166,19 @@ export default async function HomePage() {
         </p>
         <div className="adult-card-links">
           <Link href="/smile-makeover" className="adult-card-link">
-            Teeth Whitening <i className="fas fa-arrow-right" />
+            Teeth Whitening <ArrowRightIcon />
           </Link>
           <Link href="/smile-makeover" className="adult-card-link">
-            Veneers <i className="fas fa-arrow-right" />
+            Veneers <ArrowRightIcon />
           </Link>
           <Link href="/smile-makeover" className="adult-card-link">
-            Tooth Jewellery <i className="fas fa-arrow-right" />
+            Tooth Jewellery <ArrowRightIcon />
           </Link>
           <Link href="/smile-makeover" className="adult-card-link">
-            Gum Contouring <i className="fas fa-arrow-right" />
+            Gum Contouring <ArrowRightIcon />
           </Link>
           <Link href="/smile-makeover" className="adult-card-link">
-            Cosmetic Bonding <i className="fas fa-arrow-right" />
+            Cosmetic Bonding <ArrowRightIcon />
           </Link>
           <p className="adult-card-desc">
             We combine aesthetics and precision to create a naturally beautiful,
@@ -355,7 +356,7 @@ export default async function HomePage() {
   ));
 
   return (
-    <>
+    <main id="main-content">
       <HeroSlider
         slides={content.heroSlides}
         ratingText={content.heroRatingText}
@@ -363,6 +364,7 @@ export default async function HomePage() {
 
       <section className="stats">
         <div className="container">
+          <h2 className="sr-only">Clinic Statistics</h2>
           <p
             className="stats-description"
             dangerouslySetInnerHTML={{ __html: content.statsDescriptionHtml }}
@@ -374,12 +376,14 @@ export default async function HomePage() {
                   <img
                     src={stat.icon}
                     alt={stat.alt}
+                    width={50}
+                    height={50}
                     loading="lazy"
                     decoding="async"
                   />
                 </div>
                 <div className="stat-content">
-                  <h3 className="stat-number">{stat.number}</h3>
+                  <p className="stat-number">{stat.number}</p>
                   <p className="stat-label">{stat.label}</p>
                 </div>
               </div>
@@ -427,14 +431,13 @@ export default async function HomePage() {
                   </p>
                   <div className="service-links">
                     <Link href="/fluoride-application" className="service-link">
-                      Fluoride Application <i className="fas fa-arrow-right" />
+                      Fluoride Application <ArrowRightIcon />
                     </Link>
                     <Link
                       href="/pit-and-fissure-sealants"
                       className="service-link"
                     >
-                      Pit &amp; Fissure Sealants{" "}
-                      <i className="fas fa-arrow-right" />
+                      Pit &amp; Fissure Sealants <ArrowRightIcon />
                     </Link>
                   </div>
                 </div>
@@ -606,8 +609,10 @@ export default async function HomePage() {
             <article className="about-tooth-card">
               <img
                 className="teeth-img"
-                src="/assets/images/teeth-bg.png"
+                src="/assets/images/teeth-bg.webp"
                 alt=""
+                width={1600}
+                height={1407}
                 loading="lazy"
                 decoding="async"
               />
@@ -624,24 +629,26 @@ export default async function HomePage() {
                 <strong>Best Dental Clinic in Jagraon</strong>, we are committed
                 to helping you achieve a healthy, confident, and naturally
                 beautiful smile through thoughtful planning and modern dental
-                techniques.
+                techniques.{" "}
                 <Link href="/about-us" className="about-read-more">
-                  Read More
+                  Read more about Forever Smiles
                 </Link>
               </p>
               <div className="about-google-badge" aria-label="Google Rating">
                 <img
                   src="/assets/images/google.png"
                   alt="Google"
+                  width={103}
+                  height={35}
                   loading="lazy"
                   decoding="async"
                 />
-                <div className="about-google-stars">
-                  <i className="fas fa-star" />
-                  <i className="fas fa-star" />
-                  <i className="fas fa-star" />
-                  <i className="fas fa-star" />
-                  <i className="fas fa-star" />
+                <div className="about-google-stars" role="img" aria-label="5 out of 5 stars">
+                  <StarIcon />
+                  <StarIcon />
+                  <StarIcon />
+                  <StarIcon />
+                  <StarIcon />
                 </div>
                 <p>4.8 STAR</p>
                 <p>481 REVIEWS</p>
@@ -797,7 +804,7 @@ export default async function HomePage() {
 
           <div className="technologies-actions">
             <Link href="/technologies" className="technologies-btn">
-              View More
+              Explore All Technologies
             </Link>
           </div>
         </div>
@@ -866,8 +873,10 @@ export default async function HomePage() {
       <section className="why-choose" id="why-choose">
         <img
           className="why-bg-img"
-          src="/assets/images/why-choose-bg.png"
+          src="/assets/images/why-choose-bg.webp"
           alt=""
+          width={1440}
+          height={931}
           loading="lazy"
           decoding="async"
         />
@@ -1031,6 +1040,6 @@ export default async function HomePage() {
           </div>
         </section>
       )}
-    </>
+    </main>
   );
 }

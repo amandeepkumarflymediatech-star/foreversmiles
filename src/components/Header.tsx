@@ -110,7 +110,12 @@ export function Header() {
         <div className="header-content">
           <div className="logo">
             <Link href="/" onClick={closeAll}>
-              <img src="/assets/images/smilezone-logo.png" alt="Forever Smiles Logo" />
+              <img
+                src="/assets/images/smilezone-logo.webp"
+                alt="Forever Smiles Logo"
+                width={195}
+                height={50}
+              />
             </Link>
           </div>
 
@@ -139,7 +144,7 @@ export function Header() {
             onClick={closeAll}
           />
 
-          <nav className="nav" id="primary-navigation">
+          <nav className="nav" id="primary-navigation" aria-label="Primary">
             <button
               type="button"
               className="nav-close"

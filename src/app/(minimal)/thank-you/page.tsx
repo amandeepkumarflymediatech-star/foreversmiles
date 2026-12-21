@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CheckIcon, HomeIcon, PhoneIcon } from "@/components/Icons";
 import { DEFAULT_THANKYOU_CONTENT } from "@/data/corePagesDefaults";
 import { getDynamicPageMetadata, getPageContent } from "@/lib/cms";
 
@@ -16,7 +17,7 @@ export default async function ThankYouHyphenPage() {
     <div className="thankyou-wrapper">
       <div className="thankyou-container">
         <div className="thankyou-icon">
-          <i className="fa-solid fa-check" />
+          <CheckIcon />
         </div>
 
         <h1 className="thankyou-title">{content.title}</h1>
@@ -25,11 +26,11 @@ export default async function ThankYouHyphenPage() {
 
         <div className="thankyou-buttons">
           <Link href="/" className="btn-primary">
-            <i className="fa-solid fa-home" />
+            <HomeIcon />
             {content.homeLabel}
           </Link>
           <a href={content.callHref} className="btn-secondary">
-            <i className="fa-solid fa-phone" />
+            <PhoneIcon />
             {content.callLabel}
           </a>
         </div>

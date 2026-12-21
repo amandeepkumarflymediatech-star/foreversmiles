@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import React from "react";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { EnvelopeIcon, MapPinIcon, PhoneIcon } from "@/components/Icons";
 import { InquiryForm } from "@/components/InquiryForm";
 import { DEFAULT_CONTACT_CONTENT } from "@/data/corePagesDefaults";
 import { getDynamicPageMetadata, getPageContent } from "@/lib/cms";
@@ -34,7 +35,7 @@ export default async function ContactUsPage() {
             <div className="contact-connect-cards">
               <article className="contact-connect-card">
                 <span className="contact-connect-icon" aria-hidden="true">
-                  <i className="fas fa-phone" />
+                  <PhoneIcon />
                 </span>
                 <div className="contact-connect-card-body">
                   <h3 className="contact-connect-card-title">Contact No.</h3>
@@ -53,7 +54,7 @@ export default async function ContactUsPage() {
 
               <article className="contact-connect-card">
                 <span className="contact-connect-icon" aria-hidden="true">
-                  <i className="fas fa-envelope" />
+                  <EnvelopeIcon />
                 </span>
                 <div className="contact-connect-card-body">
                   <h3 className="contact-connect-card-title">Email Id</h3>
@@ -65,7 +66,7 @@ export default async function ContactUsPage() {
 
               <article className="contact-connect-card">
                 <span className="contact-connect-icon" aria-hidden="true">
-                  <i className="fas fa-map-marker-alt" />
+                  <MapPinIcon />
                 </span>
                 <div className="contact-connect-card-body">
                   <h3 className="contact-connect-card-title">Address Info.</h3>

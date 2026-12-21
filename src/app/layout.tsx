@@ -1,6 +1,4 @@
-import "@fortawesome/fontawesome-free/css/all.min.css";
 import "@/styles/globals.css";
-import "@/styles/admin.css";
 import type { Metadata } from "next";
 import { Mulish, Playfair_Display } from "next/font/google";
 import { headers } from "next/headers";
@@ -14,14 +12,12 @@ export const dynamic = "force-dynamic";
 
 const mulish = Mulish({
   subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
   variable: "--font-mulish",
   display: "swap",
 });
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
   variable: "--font-playfair",
   display: "swap",
 });

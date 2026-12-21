@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import { SearchPlusIcon, TimesIcon } from "@/components/Icons";
 import {
   BEFORE_AFTER_CASES,
   CLINIC_IMAGES,
@@ -258,7 +259,7 @@ export function GalleryClient({
                       loading="lazy"
                     />
                     <div className="gallery-overlay">
-                      <i className="fas fa-search-plus" />
+                      <SearchPlusIcon />
                     </div>
                   </div>
                 </div>
@@ -283,7 +284,7 @@ export function GalleryClient({
             aria-label="Close modal"
             onClick={() => setModalImage(null)}
           >
-            <i className="fas fa-times" />
+            <TimesIcon />
           </button>
           {modalImage && (
             <img

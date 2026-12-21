@@ -1,6 +1,7 @@
 import Link from "next/link";
 import React from "react";
 import { Carousel } from "@/components/Carousel";
+import { StarIcon } from "@/components/Icons";
 
 const TESTIMONIALS = [
   {
@@ -40,16 +41,18 @@ export function TestimonialsSection({
   const cards = TESTIMONIALS.map((t, idx) => (
     <div key={idx} className="testimonial-card" style={{ width: "100%" }}>
       <div className="testimonial-header">
-        <div className="testimonial-stars">
-          <i className="fas fa-star" />
-          <i className="fas fa-star" />
-          <i className="fas fa-star" />
-          <i className="fas fa-star" />
-          <i className="fas fa-star" />
+        <div className="testimonial-stars" role="img" aria-label="5 out of 5 stars">
+          <StarIcon />
+          <StarIcon />
+          <StarIcon />
+          <StarIcon />
+          <StarIcon />
         </div>
         <img
           src="/assets/images/google.png"
           alt="Google"
+          width={103}
+          height={35}
           className="testimonial-google-icon"
           loading="lazy"
           decoding="async"
@@ -57,7 +60,7 @@ export function TestimonialsSection({
       </div>
       <p className="testimonial-text">{t.text}</p>
       <div className="testimonial-author">
-        <span className="testimonial-avatar testimonial-avatar-initial">
+        <span className="testimonial-avatar testimonial-avatar-initial" aria-hidden="true">
           {t.initial}
         </span>
         <span className="testimonial-name">{t.name}</span>
@@ -80,16 +83,18 @@ export function TestimonialsSection({
           <img
             src="/assets/images/google.png"
             alt="Google"
+            width={103}
+            height={35}
             className="testimonials-google-logo"
             loading="lazy"
             decoding="async"
           />
-          <div className="testimonials-google-stars">
-            <i className="fas fa-star" />
-            <i className="fas fa-star" />
-            <i className="fas fa-star" />
-            <i className="fas fa-star" />
-            <i className="fas fa-star" />
+          <div className="testimonials-google-stars" role="img" aria-label="5 out of 5 stars">
+            <StarIcon />
+            <StarIcon />
+            <StarIcon />
+            <StarIcon />
+            <StarIcon />
           </div>
           <span className="testimonials-google-text">
             Based on <strong>671 reviews</strong>
@@ -112,7 +117,7 @@ export function TestimonialsSection({
       <div className="container">
         <div className="testimonials-action">
           <Link href={viewMoreHref} className="btn btn-primary testimonials-btn">
-            View More
+            Watch Patient Testimonials
           </Link>
         </div>
       </div>

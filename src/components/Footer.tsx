@@ -1,4 +1,11 @@
 import Link from "next/link";
+import {
+  EnvelopeIcon,
+  FacebookIcon,
+  InstagramIcon,
+  PhoneIcon,
+  YouTubeIcon,
+} from "@/components/Icons";
 
 export function Footer() {
   return (
@@ -6,6 +13,8 @@ export function Footer() {
       <img
         src="/assets/images/hero-pattern1.png"
         alt=""
+        width={117}
+        height={125}
         className="footer-decor-left"
         aria-hidden="true"
         loading="lazy"
@@ -14,6 +23,8 @@ export function Footer() {
       <img
         src="/assets/images/hero-pattern2.png"
         alt=""
+        width={150}
+        height={153}
         className="footer-decor-right"
         aria-hidden="true"
         loading="lazy"
@@ -22,6 +33,8 @@ export function Footer() {
       <img
         src="/assets/images/hero-pattern3.png"
         alt=""
+        width={142}
+        height={142}
         className="footer-decor-center"
         aria-hidden="true"
         loading="lazy"
@@ -33,6 +46,8 @@ export function Footer() {
             <img
               src="/assets/images/footer-logo.webp"
               alt="Forever Smiles"
+              width={233}
+              height={50}
               loading="lazy"
               decoding="async"
             />
@@ -46,7 +61,7 @@ export function Footer() {
                 className="footer-social-link"
                 aria-label="Facebook"
               >
-                <i className="fab fa-facebook-f" />
+                <FacebookIcon />
               </a>
               <a
                 target="_blank"
@@ -55,7 +70,7 @@ export function Footer() {
                 className="footer-social-link"
                 aria-label="Instagram Dr. Itanshu Goel"
               >
-                <i className="fab fa-instagram" />
+                <InstagramIcon />
               </a>
               <a
                 target="_blank"
@@ -64,7 +79,7 @@ export function Footer() {
                 className="footer-social-link"
                 aria-label="Instagram Dr. Shifali Goel"
               >
-                <i className="fab fa-instagram" />
+                <InstagramIcon />
               </a>
               <a
                 target="_blank"
@@ -73,7 +88,7 @@ export function Footer() {
                 className="footer-social-link"
                 aria-label="YouTube"
               >
-                <i className="fab fa-youtube" />
+                <YouTubeIcon />
               </a>
             </div>
             <Link href="/contact-us" className="btn btn-primary footer-cta">
@@ -82,7 +97,7 @@ export function Footer() {
           </div>
         </div>
 
-        <nav className="footer-nav">
+        <nav className="footer-nav" aria-label="Footer">
           <ul className="footer-nav-menu">
             <li>
               <Link href="/" className="footer-nav-link">
@@ -125,19 +140,19 @@ export function Footer() {
         <div className="footer-contact">
           <a href="tel:+919888855333" className="footer-contact-item">
             <span className="footer-contact-icon">
-              <i className="fas fa-phone" />
+              <PhoneIcon />
             </span>
             <span>+91 9888855333</span>
           </a>
           <a href="tel:+919996479555" className="footer-contact-item">
             <span className="footer-contact-icon">
-              <i className="fas fa-phone" />
+              <PhoneIcon />
             </span>
             <span>+91 9996479555</span>
           </a>
           <a href="mailto:dritanshu@gmail.com" className="footer-contact-item">
             <span className="footer-contact-icon">
-              <i className="fas fa-envelope" />
+              <EnvelopeIcon />
             </span>
             <span>dritanshu@gmail.com</span>
           </a>

@@ -1,6 +1,12 @@
 "use client";
 
 import React, { useCallback, useEffect, useState } from "react";
+import {
+  AngleLeftIcon,
+  AngleRightIcon,
+  ArrowLeftIcon,
+  ArrowRightIcon,
+} from "@/components/Icons";
 
 interface CarouselProps {
   items: React.ReactNode[];
@@ -68,9 +74,6 @@ export function Carousel({
   const slideWidthExpr = `calc((100% - ${(visibleCount - 1) * gap}px) / ${visibleCount})`;
   const stepWidthPx = `calc(${index} * ((100% + ${gap}px) / ${visibleCount}))`;
 
-  const prevIcon = navIconStyle === "chevron" ? "fa-chevron-left" : "fa-arrow-left";
-  const nextIcon = navIconStyle === "chevron" ? "fa-chevron-right" : "fa-arrow-right";
-
   const navButtons = (
     <div className={externalNavClassName || "fs-carousel-nav"}>
       <button
@@ -79,7 +82,7 @@ export function Carousel({
         aria-label="Previous slide"
         onClick={prev}
       >
-        <i className={`fas ${prevIcon}`} aria-hidden="true" />
+        {navIconStyle === "chevron" ? <AngleLeftIcon /> : <ArrowLeftIcon />}
       </button>
       <button
         type="button"
@@ -87,7 +90,7 @@ export function Carousel({
         aria-label="Next slide"
         onClick={next}
       >
-        <i className={`fas ${nextIcon}`} aria-hidden="true" />
+        {navIconStyle === "chevron" ? <AngleRightIcon /> : <ArrowRightIcon />}
       </button>
     </div>
   );
@@ -121,14 +124,14 @@ export function Carousel({
       {showNav && navButtons}
 
       {showDots && maxIndex > 0 && (
-        <div className="fs-carousel-dots" role="tablist" aria-label="Carousel slides">
+        <div className="fs-carousel-dots" role="group" aria-label="Carousel slides">
           {Array.from({ length: maxIndex + 1 }).map((_, dotIdx) => (
             <button
               key={dotIdx}
               type="button"
               className={`fs-carousel-dot${index === dotIdx ? " active" : ""}`}
               aria-label={`Go to slide ${dotIdx + 1}`}
-              aria-selected={index === dotIdx}
+              aria-current={index === dotIdx ? "true" : undefined}
               onClick={() => setIndex(dotIdx)}
             />
           ))}

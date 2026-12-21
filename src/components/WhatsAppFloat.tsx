@@ -1,3 +1,5 @@
+import { WhatsAppIcon } from "@/components/Icons";
+
 export function WhatsAppFloat() {
   return (
     <a
@@ -7,7 +9,7 @@ export function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
     >
-      <i className="fab fa-whatsapp" />
+      <WhatsAppIcon />
     </a>
   );
 }

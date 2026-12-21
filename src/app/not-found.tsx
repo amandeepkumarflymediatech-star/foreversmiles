@@ -1,11 +1,12 @@
 import Link from "next/link";
+import { HomeIcon, PhoneIcon, ToothIcon } from "@/components/Icons";
 
 export default function NotFound() {
   return (
     <div className="thankyou-wrapper">
       <div className="thankyou-container">
         <div className="thankyou-icon">
-          <i className="fa-solid fa-tooth" />
+          <ToothIcon />
         </div>
         <h1 className="thankyou-title">Page Not Found</h1>
         <p className="thankyou-message">
@@ -13,11 +14,11 @@ export default function NotFound() {
         </p>
         <div className="thankyou-buttons">
           <Link href="/" className="btn-primary">
-            <i className="fa-solid fa-home" />
+            <HomeIcon />
             Back to Home
           </Link>
           <Link href="/contact-us" className="btn-secondary">
-            <i className="fa-solid fa-phone" />
+            <PhoneIcon />
             Contact Us
           </Link>
         </div>

@@ -1,3 +1,4 @@
+import "@fortawesome/fontawesome-free/css/all.min.css";
 import React from "react";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HtmlContent } from "@/components/HtmlContent";

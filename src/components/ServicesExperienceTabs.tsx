@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import React, { useState } from "react";
+import { ArrowRightIcon } from "@/components/Icons";
 
 export function ServicesExperienceTabs() {
   const [activeTab, setActiveTab] = useState<"adults" | "kids">("adults");
@@ -20,6 +21,7 @@ export function ServicesExperienceTabs() {
               activeTab === "kids" ? " services-switch-btn-active" : ""
             }`}
             type="button"
+            role="tab"
             aria-selected={activeTab === "kids"}
             onClick={() => setActiveTab("kids")}
           >
@@ -30,6 +32,7 @@ export function ServicesExperienceTabs() {
               activeTab === "adults" ? " services-switch-btn-active" : ""
             }`}
             type="button"
+            role="tab"
             aria-selected={activeTab === "adults"}
             onClick={() => setActiveTab("adults")}
           >
@@ -103,20 +106,20 @@ export function ServicesExperienceTabs() {
                 <li>
                   <strong>Teeth Whitening</strong> – An advanced treatment that
                   helps brighten your teeth by removing stains and
-                  discolouration. <i className="fas fa-arrow-right" />
+                  discolouration. <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Tooth Jewellery</strong> – A stylish cosmetic dental
                   treatment that adds a small decorative jewel to your tooth. It
                   is a painless and non-invasive procedure that enhances the
                   smile and gives a natural look.{" "}
-                  <i className="fas fa-arrow-right" />
+                  <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Veneers</strong> – Custom-made, thin shells placed on
                   the front surface to improve their appearance. Veneers help
                   correct issues like discolouration, uneven shape, and gaps.{" "}
-                  <i className="fas fa-arrow-right" />
+                  <ArrowRightIcon />
                 </li>
               </ul>
               <Link href="/smile-makeover" className="services-experience-btn">
@@ -181,16 +184,16 @@ export function ServicesExperienceTabs() {
               <ul className="services-experience-points">
                 <li>
                   <strong>Implant Fixture</strong> – A small post surgically
-                  fixed in the jawbone. <i className="fas fa-arrow-right" />
+                  fixed in the jawbone. <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Abutment</strong> – A connector between the dental
                   crown and implant fixture.{" "}
-                  <i className="fas fa-arrow-right" />
+                  <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Dental Crown</strong> – Tooth-like portion to match
-                  natural teeth. <i className="fas fa-arrow-right" />
+                  natural teeth. <ArrowRightIcon />
                 </li>
               </ul>
               <Link href="/dental-implants" className="services-experience-btn">
@@ -293,28 +296,28 @@ export function ServicesExperienceTabs() {
                 <li>
                   <strong>Crowns &amp; Bridges</strong> – Dental restorations
                   used to repair damaged teeth or replace missing teeth.{" "}
-                  <i className="fas fa-arrow-right" />
+                  <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Gum Treatment</strong> – A procedure that treats gum
                   infections and inflammation for healthy gums and overall oral
-                  health. <i className="fas fa-arrow-right" />
+                  health. <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Dental Fillings</strong> – Performed to restore teeth
                   damaged by cavities by filling the affected area and
-                  preventing further decay. <i className="fas fa-arrow-right" />
+                  preventing further decay. <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Wisdom Tooth Removal</strong> – Surgical procedure to
                   remove impacted or problematic wisdom teeth to prevent pain,
-                  infection, or crowding. <i className="fas fa-arrow-right" />
+                  infection, or crowding. <ArrowRightIcon />
                 </li>
                 <li>
                   <strong>Scaling &amp; Polishing</strong> – A professional
                   cleaning procedure that removes plaque, tartar, and stains to
                   keep teeth clean and gums healthy.{" "}
-                  <i className="fas fa-arrow-right" />
+                  <ArrowRightIcon />
                 </li>
               </ul>
               <Link

@@ -2,7 +2,15 @@
 
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
+import { StarIcon } from "@/components/Icons";
 import { HERO_SLIDES, type HeroSlide } from "@/data/homeData";
+
+function normalizeSlideBreaks(html: string): string {
+  return html
+    .replace(/([^\s>])(<br\s*\/?>)/gi, "$1 $2")
+    .replace(/(<br\s*\/?>)([^\s<])/gi, "$1 $2")
+    .replace(/,\s*([A-Za-z])/g, ", $1");
+}
 
 export function HeroSlider({
   slides = HERO_SLIDES,
@@ -16,13 +24,20 @@ export function HeroSlider({
   const [fadingOut, setFadingOut] = useState(false);
 
   useEffect(() => {
-    activeSlides.slice(1).forEach((slide) => {
-      const desktopImg = new Image();
-      desktopImg.src = slide.desktop;
-      const mobileImg = new Image();
-      mobileImg.src = slide.mobile;
-    });
+    if (activeSlides.length <= 1) return;
 
+    const isMobile = window.matchMedia("(max-width: 768px)").matches;
+    const nextSlide = activeSlides[(currentIndex + 1) % activeSlides.length];
+    if (nextSlide) {
+      const preloadTimer = window.setTimeout(() => {
+        const img = new Image();
+        img.src = isMobile ? nextSlide.mobile : nextSlide.desktop;
+      }, 2500);
+      return () => window.clearTimeout(preloadTimer);
+    }
+  }, [activeSlides, currentIndex]);
+
+  useEffect(() => {
     if (activeSlides.length <= 1) return;
 
     const interval = window.setInterval(() => {
@@ -50,6 +65,8 @@ export function HeroSlider({
           className={`hero-bg-img${fadingOut ? " hero-bg-fade-out" : ""}`}
           src={currentSlide.desktop}
           alt=""
+          width={1440}
+          height={859}
           fetchPriority="high"
           decoding="async"
         />
@@ -60,11 +77,15 @@ export function HeroSlider({
             <div className="hero-text">
               <h1
                 className="hero-title"
-                dangerouslySetInnerHTML={{ __html: currentSlide.title }}
+                dangerouslySetInnerHTML={{
+                  __html: normalizeSlideBreaks(currentSlide.title),
+                }}
               />
               <p
                 className="hero-description"
-                dangerouslySetInnerHTML={{ __html: currentSlide.description }}
+                dangerouslySetInnerHTML={{
+                  __html: normalizeSlideBreaks(currentSlide.description),
+                }}
               />
               <Link href="/contact-us" className="btn btn-primary">
                 Book An Appointment
@@ -73,14 +94,19 @@ export function HeroSlider({
               <div className="google-reviews">
                 <div className="reviews-badge">
                   <div className="google-logo">
-                    <img src="/assets/images/google.png" alt="Google" />
+                    <img
+                      src="/assets/images/google.png"
+                      alt="Google"
+                      width={103}
+                      height={35}
+                    />
                   </div>
-                  <div className="stars">
-                    <i className="fas fa-star" />
-                    <i className="fas fa-star" />
-                    <i className="fas fa-star" />
-                    <i className="fas fa-star" />
-                    <i className="fas fa-star" />
+                  <div className="stars" role="img" aria-label="5 out of 5 stars">
+                    <StarIcon />
+                    <StarIcon />
+                    <StarIcon />
+                    <StarIcon />
+                    <StarIcon />
                   </div>
                   <div className="reviews-text">{ratingText}</div>
                 </div>

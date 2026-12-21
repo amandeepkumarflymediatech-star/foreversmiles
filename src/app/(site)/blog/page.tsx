@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { EnvelopeIcon, EyeIcon } from "@/components/Icons";
 import { DEFAULT_BLOG_INDEX_CONTENT } from "@/data/corePagesDefaults";
 import {
   getAllPublishedBlogs,
@@ -46,7 +47,7 @@ export default async function BlogIndexPage() {
                       className="blogs-feature-image"
                     />
                     <span className="blogs-feature-date">
-                      <i className="fas fa-envelope" /> {card.dateText}
+                      <EnvelopeIcon /> {card.dateText}
                     </span>
                   </div>
                   <div className="blogs-feature-content">
@@ -71,7 +72,7 @@ export default async function BlogIndexPage() {
                         Read More
                       </Link>
                       <span className="blogs-feature-views">
-                        <i className="fas fa-eye" aria-hidden="true" />
+                        <EyeIcon />
                         <span>
                           {`${(card.viewCount || 0).toLocaleString()} ${(card.viewCount || 0) === 1 ? "View" : "Views"}`}
                         </span>

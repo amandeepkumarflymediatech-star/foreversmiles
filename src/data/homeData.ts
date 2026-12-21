@@ -17,32 +17,32 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     "desktop": "/assets/images/homeslider/hero-bg.webp",
     "mobile": "/assets/images/homeslider/hero-bg-mobile.webp",
-    "title": "Forever Smiles<br />-Because Every Smile<br />Deserves Perfection!",
-    "description": "Caring for your smile at every stage of life.<br />Your comfort, health, and confidence are our priority."
+    "title": "Forever Smiles <br />- Because Every Smile <br />Deserves Perfection!",
+    "description": "Caring for your smile at every stage of life. <br />Your comfort, health, and confidence are our priority."
   },
   {
     "desktop": "/assets/images/homeslider/hero-2.webp",
     "mobile": "/assets/images/homeslider/hero-2-mobile.webp",
     "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
-    "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+    "description": "View that calms, Tech that transforms <br />- Your peaceful Dental Haven"
   },
   {
     "desktop": "/assets/images/homeslider/hero-6.webp",
     "mobile": "/assets/images/homeslider/hero-6-mobile.webp",
     "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
-    "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+    "description": "View that calms, Tech that transforms <br />- Your peaceful Dental Haven"
   },
   {
     "desktop": "/assets/images/homeslider/hero-4.webp",
     "mobile": "/assets/images/homeslider/hero-4-mobile.webp",
     "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
-    "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+    "description": "View that calms, Tech that transforms <br />- Your peaceful Dental Haven"
   },
   {
     "desktop": "/assets/images/homeslider/hero-3.webp",
     "mobile": "/assets/images/homeslider/hero-3-mobile.webp",
     "title": "Forever Smiles <br />- The Garden <br />Dental Clinic",
-    "description": "View that calms,Tech that transforms<br />- Your peaceful Dental Haven"
+    "description": "View that calms, Tech that transforms <br />- Your peaceful Dental Haven"
   }
 ];
 

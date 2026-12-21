@@ -1,7 +1,8 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useId, useRef, useState } from "react";
+import { ChevronDownIcon } from "@/components/Icons";
 import {
   TurnstileWidget,
   type TurnstileWidgetHandle,
@@ -31,6 +32,7 @@ interface InquiryFormProps {
 
 export function InquiryForm({ variant, formId }: InquiryFormProps) {
   const router = useRouter();
+  const baseId = useId();
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [turnstileSiteKey, setTurnstileSiteKey] = useState(
@@ -132,16 +134,54 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
         <input type="hidden" name="form_source" value="contact-page" />
         <div className="contact-connect-grid">
           <div className="contact-connect-field">
-            <input type="text" name="name" placeholder="Full Name" required />
+            <label htmlFor={`${baseId}-name`} className="sr-only">
+              Full Name
+            </label>
+            <input
+              id={`${baseId}-name`}
+              type="text"
+              name="name"
+              autoComplete="name"
+              placeholder="Full Name"
+              required
+            />
           </div>
           <div className="contact-connect-field">
-            <input type="email" name="email" placeholder="Email Id" required />
+            <label htmlFor={`${baseId}-email`} className="sr-only">
+              Email Address
+            </label>
+            <input
+              id={`${baseId}-email`}
+              type="email"
+              name="email"
+              autoComplete="email"
+              placeholder="Email Id"
+              required
+            />
           </div>
           <div className="contact-connect-field">
-            <input type="tel" name="phone" placeholder="Phone No." required />
+            <label htmlFor={`${baseId}-phone`} className="sr-only">
+              Phone Number
+            </label>
+            <input
+              id={`${baseId}-phone`}
+              type="tel"
+              name="phone"
+              autoComplete="tel"
+              placeholder="Phone No."
+              required
+            />
           </div>
           <div className="contact-connect-field contact-connect-select-field">
-            <select name="treatment" aria-label="Select Treatment" defaultValue="">
+            <label htmlFor={`${baseId}-treatment`} className="sr-only">
+              Select Treatment
+            </label>
+            <select
+              id={`${baseId}-treatment`}
+              name="treatment"
+              aria-label="Select Treatment"
+              defaultValue=""
+            >
               <option value="" disabled>
                 Select Treatment
               </option>
@@ -151,15 +191,24 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
                 </option>
               ))}
             </select>
-            <i className="fas fa-chevron-down" aria-hidden="true" />
+            <ChevronDownIcon />
           </div>
           <div className="contact-connect-field contact-connect-field-full">
-            <textarea name="message" rows={1} placeholder="Type Message" required />
+            <label htmlFor={`${baseId}-message`} className="sr-only">
+              Message
+            </label>
+            <textarea
+              id={`${baseId}-message`}
+              name="message"
+              rows={1}
+              placeholder="Type Message"
+              required
+            />
           </div>
         </div>
         {renderTurnstile({ marginTop: "18px", display: "flex", justifyContent: "center" })}
         {errorMsg && (
-          <p style={{ color: "#b91c1c", marginTop: "10px", fontSize: "14px" }}>
+          <p role="alert" style={{ color: "#b91c1c", marginTop: "10px", fontSize: "14px" }}>
             {errorMsg}
           </p>
         )}
@@ -174,10 +223,48 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
     return (
       <form onSubmit={handleSubmit}>
         <input type="hidden" name="form_source" value="blog-details-page" />
-        <input type="text" name="name" placeholder="Full Name" required />
-        <input type="email" name="email" placeholder="Email Id" required />
-        <input type="tel" name="phone" placeholder="Phone No." required />
-        <select name="treatment" defaultValue="">
+        <label htmlFor={`${baseId}-name`} className="sr-only">
+          Full Name
+        </label>
+        <input
+          id={`${baseId}-name`}
+          type="text"
+          name="name"
+          autoComplete="name"
+          placeholder="Full Name"
+          required
+        />
+        <label htmlFor={`${baseId}-email`} className="sr-only">
+          Email Address
+        </label>
+        <input
+          id={`${baseId}-email`}
+          type="email"
+          name="email"
+          autoComplete="email"
+          placeholder="Email Id"
+          required
+        />
+        <label htmlFor={`${baseId}-phone`} className="sr-only">
+          Phone Number
+        </label>
+        <input
+          id={`${baseId}-phone`}
+          type="tel"
+          name="phone"
+          autoComplete="tel"
+          placeholder="Phone No."
+          required
+        />
+        <label htmlFor={`${baseId}-treatment`} className="sr-only">
+          Select Treatment
+        </label>
+        <select
+          id={`${baseId}-treatment`}
+          name="treatment"
+          aria-label="Select Treatment"
+          defaultValue=""
+        >
           <option value="" disabled>
             Select Treatment
           </option>
@@ -187,10 +274,19 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
             </option>
           ))}
         </select>
-        <textarea name="message" rows={3} placeholder="Type Message" required />
+        <label htmlFor={`${baseId}-message`} className="sr-only">
+          Message
+        </label>
+        <textarea
+          id={`${baseId}-message`}
+          name="message"
+          rows={3}
+          placeholder="Type Message"
+          required
+        />
         {renderTurnstile({ margin: "10px 0 12px" })}
         {errorMsg && (
-          <p style={{ color: "#b91c1c", marginBottom: "10px", fontSize: "14px" }}>
+          <p role="alert" style={{ color: "#b91c1c", marginBottom: "10px", fontSize: "14px" }}>
             {errorMsg}
           </p>
         )}
@@ -204,10 +300,49 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
   return (
     <form className="consultation-form" id={formId || "consultation-form"} onSubmit={handleSubmit}>
       <input type="hidden" name="form_source" value="homepage-consultation" />
-      <input type="text" name="name" placeholder="Enter Name *" required />
-      <input type="email" name="email" placeholder="Enter Email Address *" required />
-      <input type="tel" name="mobile" placeholder="Enter Mobile No. *" required />
-      <select name="treatment" required defaultValue="">
+      <label htmlFor={`${baseId}-name`} className="sr-only">
+        Full Name
+      </label>
+      <input
+        id={`${baseId}-name`}
+        type="text"
+        name="name"
+        autoComplete="name"
+        placeholder="Enter Name *"
+        required
+      />
+      <label htmlFor={`${baseId}-email`} className="sr-only">
+        Email Address
+      </label>
+      <input
+        id={`${baseId}-email`}
+        type="email"
+        name="email"
+        autoComplete="email"
+        placeholder="Enter Email Address *"
+        required
+      />
+      <label htmlFor={`${baseId}-mobile`} className="sr-only">
+        Mobile Number
+      </label>
+      <input
+        id={`${baseId}-mobile`}
+        type="tel"
+        name="mobile"
+        autoComplete="tel"
+        placeholder="Enter Mobile No. *"
+        required
+      />
+      <label htmlFor={`${baseId}-treatment`} className="sr-only">
+        Select Treatment
+      </label>
+      <select
+        id={`${baseId}-treatment`}
+        name="treatment"
+        aria-label="Select Treatment"
+        required
+        defaultValue=""
+      >
         <option value="" disabled>
           Select Treatment
         </option>
@@ -217,10 +352,18 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
           </option>
         ))}
       </select>
-      <textarea name="message" rows={4} placeholder="Enter Message Here..." />
+      <label htmlFor={`${baseId}-message`} className="sr-only">
+        Message
+      </label>
+      <textarea
+        id={`${baseId}-message`}
+        name="message"
+        rows={4}
+        placeholder="Enter Message Here..."
+      />
       {renderTurnstile({ gridColumn: "1 / -1", marginTop: "4px" })}
       {errorMsg && (
-        <p style={{ color: "#b91c1c", gridColumn: "1 / -1", fontSize: "14px" }}>
+        <p role="alert" style={{ color: "#fecaca", gridColumn: "1 / -1", fontSize: "14px" }}>
           {errorMsg}
         </p>
       )}

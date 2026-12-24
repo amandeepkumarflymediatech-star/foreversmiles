@@ -1,3 +1,4 @@
+import "@/styles/pages/technologies.css";
 import type { Metadata } from "next";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { TestimonialsSection } from "@/components/TestimonialsSection";

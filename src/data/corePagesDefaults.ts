@@ -212,7 +212,7 @@ export const DEFAULT_HOME_CONTENT: HomePageContent = {
 export const DEFAULT_ABOUT_CONTENT: AboutPageContent = {
   type: "about",
   bannerTitle: "About Forever Smiles Dental Clinic",
-  bannerImage: "/assets/images/about-page-bg.png",
+  bannerImage: "/assets/images/about-page-bg.webp",
   numbersHeadingHtml: "Our Excellence, <br />Measured in Numbers",
   stats: [
     { icon: "/assets/images/stats1.png", alt: "Years of experience", number: "15+", label: "Years of Experience" },
@@ -319,14 +319,14 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
   bannerTitle: "Our Technologies",
   bannerDescription:
     "At Forever Smiles, we use modern dental technology and advanced equipment to make treatments more accurate, safe, and comfortable.",
-  bannerImage: "/assets/images/techbanner.png",
+  bannerImage: "/assets/images/techbanner.webp",
   cards: [
     {
       title: "CBCT 3D Imaging",
       badge: "VATECH A9",
       description:
         "Our clinic uses the advanced Vatech A9 CBCT 3D Imaging system to capture clear and detailed 3D images of your teeth, jaw, and nerves. This technology helps dentists accurately diagnose problems and plan treatments such as dental implants with precision. It also enables faster scanning at the clinic, making the treatment process safer, more convenient, and more comfortable for patients.",
-      image: "/assets/images/technologies/techonologies1.png",
+      image: "/assets/images/technologies/techonologies1.webp",
       alt: "CBCT 3D Imaging machine",
     },
     {
@@ -334,7 +334,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       badge: "DENTSPLY SIRONA",
       description:
         "At Forever Smiles, we use advanced Dentsply Sirona dental laser technology to perform minimally invasive dental procedures. This laser treatment helps reduce discomfort, swelling, and bleeding during many dental treatments. It also supports faster healing and provides a more comfortable experience compared to traditional dental methods.",
-      image: "/assets/images/technologies/techonologies2.png",
+      image: "/assets/images/technologies/techonologies2.webp",
       alt: "Dental laser treatment unit",
     },
     {
@@ -342,7 +342,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       badge: "South Korea",
       description:
         "Forever Smiles’ imported Osstem K3 Dental Chair from South Korea is designed to provide maximum comfort during dental treatments. Its advanced ergonomic design supports both the patient and the dentist, ensuring better positioning and smoother procedures. This modern dental chair helps make long treatments more relaxed and convenient for patients.",
-      image: "/assets/images/technologies/techonologies3.png",
+      image: "/assets/images/technologies/techonologies3.webp",
       alt: "Osstem K3 dental chair",
     },
     {
@@ -350,7 +350,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       badge: "SLIM MASTER CS/AT-SM",
       description:
         "Our Clinic uses Nitrous Oxide Sedation with the Slim Master AT-SM system to keep patients calm and relaxed during dental procedures. It reduces fear, anxiety, and discomfort while keeping you awake and comfortable. The effect wears off quickly after the treatment, allowing for fast recovery.",
-      image: "/assets/images/technologies/techonologies4.png",
+      image: "/assets/images/technologies/techonologies4.webp",
       alt: "Nitrous oxide sedation unit",
     },
     {
@@ -358,7 +358,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       badge: "INTRAORAL SCANNER",
       description:
         "We use the 3Shape TRIOS 3 Intraoral Scanner to capture highly accurate digital impressions of your teeth. This advanced scanner removes the need for messy traditional molds and provides a faster, more comfortable scanning experience. The detailed 3D images help dentists plan treatments more accurately and provide better-fitting restorations.",
-      image: "/assets/images/technologies/techonologies5.png",
+      image: "/assets/images/technologies/techonologies5.webp",
       alt: "3 Shape TRIOS 3 intraoral scanner",
     },
     {
@@ -369,7 +369,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       badgeExtra: "NOBEL BIOCARE IMPLANTS (SWEDEN)",
       descriptionExtra:
         "We import Nobel Biocare Implants (Sweden), a globally trusted implant system known for its strength, natural look, and long-lasting results. This scientifically proven technology supports faster healing and delivers excellent long-term success for dental implants.",
-      image: "/assets/images/technologies/techonologies6.png",
+      image: "/assets/images/technologies/techonologies6.webp",
       alt: "Dental implant component",
     },
     {
@@ -377,7 +377,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       badge: "",
       description:
         "We follow strict sterilisation protocols using advanced Melag (Germany) systems to maintain the highest standards of hygiene and patient safety. Dental instruments are thoroughly cleaned with ultrasonic methods and sterilised in medical-grade autoclaves. Each step is carefully monitored to ensure a safe, infection-free treatment environment.",
-      image: "/assets/images/technologies/techonologies7.png",
+      image: "/assets/images/technologies/techonologies7.webp",
       alt: "Sterilisation autoclave machine",
     },
   ],
@@ -430,7 +430,7 @@ export const DEFAULT_CONTACT_CONTENT: ContactPageContent = {
   bannerTitle: "Contact Forever Smiles",
   bannerDescription:
     "Have any questions or need assistance? Reach out to us, and we'll get back to you promptly.",
-  bannerImage: "/assets/images/contactbanner.png",
+  bannerImage: "/assets/images/contactbanner.webp",
   phones: ["+91 9888855333", "+91 9996479555"],
   email: "dritanshu@gmail.com",
   addressLines: [
@@ -489,7 +489,7 @@ export const DEFAULT_PRIVACY_CONTENT: PrivacyPageContent = {
   bannerTitle: "Privacy Policy",
   bannerDescription:
     "How Forever Smiles Dental Clinic & Implant Centre collects, uses, and protects your personal information.",
-  bannerImage: "/assets/images/contactbanner.png",
+  bannerImage: "/assets/images/contactbanner.webp",
   lastUpdated: "December 2026",
   bodyHtml: `
     <h2>1. Information We Collect</h2>

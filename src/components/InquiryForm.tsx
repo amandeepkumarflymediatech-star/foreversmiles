@@ -181,12 +181,12 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
         }}
         required
         style={{
-          width: "18px",
-          height: "18px",
-          minWidth: "18px",
+          width: "24px",
+          height: "24px",
+          minWidth: "24px",
           padding: 0,
           border: "none",
-          margin: "2px 0 0",
+          margin: "0",
           background: "transparent",
         }}
       />

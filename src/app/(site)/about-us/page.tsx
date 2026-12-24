@@ -1,3 +1,4 @@
+import "@/styles/pages/about.css";
 import type { Metadata } from "next";
 import { Carousel } from "@/components/Carousel";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -15,43 +16,43 @@ const ABOUT_TECH_CARDS = [
   {
     title: "CBCT 3D Imaging",
     tag: "VATECH A9",
-    image: "/assets/images/technologies/techonologies1.png",
+    image: "/assets/images/technologies/techonologies1.webp",
     alt: "CBCT 3D Imaging",
   },
   {
     title: "Dental Lasers",
     tag: "DENTSPLY SIRONA",
-    image: "/assets/images/technologies/techonologies2.png",
+    image: "/assets/images/technologies/techonologies2.webp",
     alt: "Dental Lasers",
   },
   {
     title: "Osstem K3 Dental Chair",
     tag: "SOUTH KOREA",
-    image: "/assets/images/technologies/techonologies3.png",
+    image: "/assets/images/technologies/techonologies3.webp",
     alt: "Osstem K3 Dental Chair",
   },
   {
     title: "Nitrous Oxide (Laughing Gas)",
     tag: "SLIM MASTER CS/AT-SM",
-    image: "/assets/images/technologies/techonologies4.png",
+    image: "/assets/images/technologies/techonologies4.webp",
     alt: "Nitrous oxide sedation unit",
   },
   {
     title: "3 Shape TRIOS 3",
     tag: "INTRAORAL SCANNER",
-    image: "/assets/images/technologies/techonologies5.png",
+    image: "/assets/images/technologies/techonologies5.webp",
     alt: "3 Shape TRIOS 3 intraoral scanner",
   },
   {
     title: "Internationally Trusted Implant Solutions",
     tag: "W&H PHYSIODISPENSER",
-    image: "/assets/images/technologies/techonologies6.png",
+    image: "/assets/images/technologies/techonologies6.webp",
     alt: "Dental implant component",
   },
   {
     title: "Sterilisation (Melag Germany)",
     tag: null,
-    image: "/assets/images/technologies/techonologies7.png",
+    image: "/assets/images/technologies/techonologies7.webp",
     alt: "Sterilisation autoclave machine",
   },
 ];

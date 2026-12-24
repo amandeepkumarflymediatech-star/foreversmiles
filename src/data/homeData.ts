@@ -51,63 +51,63 @@ export const BEFORE_AFTER_PATIENTS: BeforeAfterPatient[] = [
     "label": "Patient 1",
     "beforeSrc": "/assets/images/results/patient1-before.jpg",
     "afterSrc": "/assets/images/results/patient1-after.jpg",
-    "thumbSrc": "/assets/images/results/patient1.png",
+    "thumbSrc": "/assets/images/results/patient1.webp",
     "thumbAlt": "Patient thumbnail 1"
   },
   {
     "label": "Patient 2",
     "beforeSrc": "/assets/images/results/patient2-before.jpg",
     "afterSrc": "/assets/images/results/patient2-after.jpg",
-    "thumbSrc": "/assets/images/results/patient2.png",
+    "thumbSrc": "/assets/images/results/patient2.webp",
     "thumbAlt": "Patient thumbnail 2"
   },
   {
     "label": "Patient 3",
     "beforeSrc": "/assets/images/results/patient3-before.jpg",
     "afterSrc": "/assets/images/results/patient3-after.jpg",
-    "thumbSrc": "/assets/images/results/patient3.png",
+    "thumbSrc": "/assets/images/results/patient3.webp",
     "thumbAlt": "Patient thumbnail 3"
   },
   {
     "label": "Patient 4",
     "beforeSrc": "/assets/images/results/patient4-before.jpg",
     "afterSrc": "/assets/images/results/patient4-after.jpg",
-    "thumbSrc": "/assets/images/results/patient4.png",
+    "thumbSrc": "/assets/images/results/patient4.webp",
     "thumbAlt": "Patient thumbnail 4"
   },
   {
     "label": "Patient 5",
     "beforeSrc": "/assets/images/results/patient5-before.jpg",
     "afterSrc": "/assets/images/results/patient5-after.jpg",
-    "thumbSrc": "/assets/images/results/patient5.png",
+    "thumbSrc": "/assets/images/results/patient5.webp",
     "thumbAlt": "Patient thumbnail 5"
   },
   {
     "label": "Patient 6",
     "beforeSrc": "/assets/images/results/patient6-before.jpg",
     "afterSrc": "/assets/images/results/patient6-after.jpg",
-    "thumbSrc": "/assets/images/results/patient6.png",
+    "thumbSrc": "/assets/images/results/patient6.webp",
     "thumbAlt": "Patient thumbnail 6"
   },
   {
     "label": "Patient 7",
     "beforeSrc": "/assets/images/results/patient7-before.jpg",
     "afterSrc": "/assets/images/results/patient7-after.jpg",
-    "thumbSrc": "/assets/images/results/patient7.png",
+    "thumbSrc": "/assets/images/results/patient7.webp",
     "thumbAlt": "Patient thumbnail 7"
   },
   {
     "label": "Patient 8",
     "beforeSrc": "/assets/images/results/patient8-before.jpg",
     "afterSrc": "/assets/images/results/patient8-after.jpg",
-    "thumbSrc": "/assets/images/results/patient8.png",
+    "thumbSrc": "/assets/images/results/patient8.webp",
     "thumbAlt": "Patient thumbnail 8"
   },
   {
     "label": "Patient 9",
     "beforeSrc": "/assets/images/results/patient9-before.jpg",
     "afterSrc": "/assets/images/results/patient9-after.jpg",
-    "thumbSrc": "/assets/images/results/patient9.png",
+    "thumbSrc": "/assets/images/results/patient9.webp",
     "thumbAlt": "Patient thumbnail 9"
   }
 ];

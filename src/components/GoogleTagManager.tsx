@@ -38,19 +38,19 @@ export function GoogleTagManager() {
     const scheduleFallback = () => {
       const start = () => {
         if (typeof window.requestIdleCallback === "function") {
-          idleId = window.requestIdleCallback(loadGtm, { timeout: 2500 });
+          idleId = window.requestIdleCallback(loadGtm, { timeout: 3500 });
         } else {
-          fallbackTimer = globalThis.setTimeout(loadGtm, 2500);
+          fallbackTimer = globalThis.setTimeout(loadGtm, 3500);
         }
       };
 
       if (document.readyState === "complete") {
-        fallbackTimer = globalThis.setTimeout(start, 1500);
+        fallbackTimer = globalThis.setTimeout(start, 3500);
       } else {
         window.addEventListener(
           "load",
           () => {
-            fallbackTimer = globalThis.setTimeout(start, 1500);
+            fallbackTimer = globalThis.setTimeout(start, 3500);
           },
           { once: true }
         );

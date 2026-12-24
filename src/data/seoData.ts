@@ -213,7 +213,7 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "openGraph": {
       "og:title": "Contact Forever Smiles Dental Clinic & Implant Centre | Ludhiana",
       "og:description": "Contact Forever Smiles Dental Clinic in Mullanpur Dakha, Ludhiana. Book appointments with Dr. Itanshu Goel and Dr. Shifali Goel.",
-      "og:image": "https://foreversmiles.in/assets/images/contactbanner.png"
+      "og:image": "https://foreversmiles.in/assets/images/contactbanner.webp"
     },
     "twitter": {},
     "jsonLd": []
@@ -1306,7 +1306,7 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "openGraph": {
       "og:title": "Advanced Dental Technologies | Forever Smiles Ludhiana",
       "og:description": "Explore advanced dental technology at Forever Smiles Ludhiana: CBCT 3D imaging, dental lasers, 3Shape TRIOS 3 scanner, sedation & Melag sterilization.",
-      "og:image": "https://foreversmiles.in/assets/images/techbanner.png"
+      "og:image": "https://foreversmiles.in/assets/images/techbanner.webp"
     },
     "twitter": {},
     "jsonLd": []

@@ -1,3 +1,4 @@
+import "@/styles/pages/blog-details.css";
 import type { Metadata } from "next";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HtmlContent } from "@/components/HtmlContent";

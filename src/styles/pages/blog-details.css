@@ -96,6 +96,28 @@
     color: #1f4a41;
     font-size: 21px;
     line-height: 1.5;
+    min-width: 0;
+}
+
+.blog-detail-body img,
+.blog-detail-body iframe,
+.blog-detail-body video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.blog-detail-body table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+}
+
+.blog-detail-body th,
+.blog-detail-body td {
+    border: 1px solid #d5e0db;
+    padding: 8px 12px;
 }
 
 time {
@@ -109,6 +131,7 @@ time {
     font-size: var(--fs-body);
     line-height: 1.5;
     color: var(--color-text);
+    overflow-wrap: break-word;
 }
 
 

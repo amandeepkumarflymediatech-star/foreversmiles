@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { preload } from "react-dom";
 import { BeforeAfterCompare } from "@/components/BeforeAfterCompare";
 import { Carousel } from "@/components/Carousel";
 import { ClickableCard } from "@/components/ClickableCard";
@@ -20,49 +21,49 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const HOME_TECH_CARDS = [
   {
-    image: "/assets/images/technologies/techonologies1.png",
+    image: "/assets/images/technologies/techonologies1.webp",
     alt: "CBCT 3D Imaging Vatech A9",
     badge: "Vatech A9",
     name: "CBCT 3D Imaging",
     desc: "Captures high-resolution 3D scans of teeth, jawbone, and nerves for safer, faster, and more accurate implant planning.",
   },
   {
-    image: "/assets/images/technologies/techonologies2.png",
+    image: "/assets/images/technologies/techonologies2.webp",
     alt: "Dental Lasers Dentsply Sirona",
     badge: "Dentsply Sirona",
     name: "Dental Lasers",
     desc: "Minimally invasive laser procedures that reduce pain, swelling, and bleeding while promoting faster healing.",
   },
   {
-    image: "/assets/images/technologies/techonologies3.png",
+    image: "/assets/images/technologies/techonologies3.webp",
     alt: "Osstem K3 Dental Chair",
     badge: "South Korea",
     name: "Osstem K3 Dental Chair",
     desc: "Imported ergonomic dental chair engineered for maximum patient comfort and smooth positioning during treatments.",
   },
   {
-    image: "/assets/images/technologies/techonologies4.png",
+    image: "/assets/images/technologies/techonologies4.webp",
     alt: "Nitrous Oxide Laughing Gas Sedation",
     badge: "Slim Master CS/AT-SM",
     name: "Nitrous Oxide (Laughing Gas)",
     desc: "Gentle conscious sedation that keeps anxious patients calm and relaxed while wearing off quickly after treatment.",
   },
   {
-    image: "/assets/images/technologies/techonologies5.png",
+    image: "/assets/images/technologies/techonologies5.webp",
     alt: "3Shape TRIOS 3 Intraoral Scanner",
     badge: "Intraoral Scanner",
     name: "3Shape TRIOS 3",
     desc: "Captures precise 3D digital tooth impressions without messy molds for faster, better-fitting crowns and aligners.",
   },
   {
-    image: "/assets/images/technologies/techonologies6.png",
+    image: "/assets/images/technologies/techonologies6.webp",
     alt: "W&H Physiodispenser and Nobel Biocare Implants",
     badge: "W&H + Nobel Biocare",
     name: "Trusted Implant Solutions",
     desc: "Precision W&H physiodispenser paired with globally proven Nobel Biocare (Sweden) implants for lasting results.",
   },
   {
-    image: "/assets/images/technologies/techonologies7.png",
+    image: "/assets/images/technologies/techonologies7.webp",
     alt: "Melag Germany Sterilisation Autoclave",
     badge: "Melag Germany",
     name: "Medical-Grade Sterilisation",
@@ -115,6 +116,19 @@ const HOME_FAQS = [
 
 export default async function HomePage() {
   const content = await getPageContent("index", DEFAULT_HOME_CONTENT);
+  const firstHeroSlide = content.heroSlides?.[0];
+  if (firstHeroSlide) {
+    preload(firstHeroSlide.mobile, {
+      as: "image",
+      media: "(max-width: 768px)",
+      fetchPriority: "high",
+    });
+    preload(firstHeroSlide.desktop, {
+      as: "image",
+      media: "(min-width: 769px)",
+      fetchPriority: "high",
+    });
+  }
 
   const adultCards = [
     <ClickableCard
@@ -127,6 +141,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult1.webp"
           alt="Dental Aligners (Invisalign)"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -153,6 +169,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult2.webp"
           alt="Smile Makeover"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -198,6 +216,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult3.webp"
           alt="Laser Dentistry"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -224,6 +244,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult4.webp"
           alt="Dental Implants"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -248,6 +270,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult5.webp"
           alt="Root Canal Treatment"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -272,6 +296,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult6.webp"
           alt="Dentures / RPDs"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -296,6 +322,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult7.webp"
           alt="General Dentistry"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -321,6 +349,8 @@ export default async function HomePage() {
         <img
           src="/assets/images/adult8.webp"
           alt="Full Mouth Rehabilitation"
+          width={312}
+          height={350}
           className="adult-card-image"
           loading="lazy"
           decoding="async"
@@ -342,6 +372,8 @@ export default async function HomePage() {
         <img
           src={card.image}
           alt={card.alt}
+          width={388}
+          height={320}
           className="home-tech-img"
           loading="lazy"
           decoding="async"
@@ -415,6 +447,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/careicon1.png"
                     alt="Preventive Dentistry Icon"
+                    width={53}
+                    height={50}
                     loading="lazy"
                     decoding="async"
                   />
@@ -446,6 +480,8 @@ export default async function HomePage() {
                 <img
                   src="/assets/images/care1.webp"
                   alt="Preventive Dentistry"
+                  width={640}
+                  height={420}
                   loading="lazy"
                   decoding="async"
                 />
@@ -461,6 +497,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/careicon2.png"
                     alt="Root Canal Icon"
+                    width={61}
+                    height={40}
                     loading="lazy"
                     decoding="async"
                   />
@@ -478,6 +516,8 @@ export default async function HomePage() {
                 <img
                   src="/assets/images/care2.webp"
                   alt="Root Canal Treatment"
+                  width={640}
+                  height={420}
                   loading="lazy"
                   decoding="async"
                 />
@@ -490,6 +530,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/careicon3.png"
                     alt="Dental Aligners Icon"
+                    width={49}
+                    height={60}
                     loading="lazy"
                     decoding="async"
                   />
@@ -507,6 +549,8 @@ export default async function HomePage() {
                 <img
                   src="/assets/images/care3.webp"
                   alt="Dental Aligners"
+                  width={640}
+                  height={420}
                   loading="lazy"
                   decoding="async"
                 />
@@ -554,6 +598,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/dritanshu.webp"
                 alt="Dr. Itanshu Goel"
+                width={640}
+                height={420}
                 className="expert-image"
                 loading="lazy"
                 decoding="async"
@@ -575,6 +621,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/drshifali.webp"
                 alt="Dr. Shifali Goel"
+                width={640}
+                height={420}
                 className="expert-image"
                 loading="lazy"
                 decoding="async"
@@ -598,6 +646,8 @@ export default async function HomePage() {
           className="about-bg"
           src="/assets/images/about-bg.webp"
           alt=""
+          width={1440}
+          height={711}
           loading="lazy"
           decoding="async"
         />
@@ -681,6 +731,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/standard1.webp"
                 alt="Tier 1"
+                width={290}
+                height={184}
                 className="sterile-card-image"
                 loading="lazy"
                 decoding="async"
@@ -695,6 +747,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/standard2.webp"
                 alt="Tier 2"
+                width={290}
+                height={184}
                 className="sterile-card-image"
                 loading="lazy"
                 decoding="async"
@@ -710,6 +764,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/standard3.webp"
                 alt="Tier 3"
+                width={290}
+                height={184}
                 className="sterile-card-image"
                 loading="lazy"
                 decoding="async"
@@ -725,6 +781,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/standard4.webp"
                 alt="Tier 4"
+                width={290}
+                height={184}
                 className="sterile-card-image"
                 loading="lazy"
                 decoding="async"
@@ -744,6 +802,8 @@ export default async function HomePage() {
           className="formPattern1"
           src="/assets/images/hero-pattern2.png"
           alt=""
+          width={150}
+          height={153}
           loading="lazy"
           decoding="async"
         />
@@ -751,6 +811,8 @@ export default async function HomePage() {
           className="formPattern2"
           src="/assets/images/hero-pattern1.png"
           alt=""
+          width={117}
+          height={125}
           loading="lazy"
           decoding="async"
         />
@@ -825,6 +887,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/award1.webp"
                 alt="Award Ceremony"
+                width={620}
+                height={480}
                 className="award-image"
                 loading="lazy"
                 decoding="async"
@@ -834,6 +898,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/award2.webp"
                 alt="Certificate 1"
+                width={320}
+                height={230}
                 className="award-image"
                 loading="lazy"
                 decoding="async"
@@ -843,6 +909,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/award3.webp"
                 alt="Certificate 2"
+                width={320}
+                height={230}
                 className="award-image"
                 loading="lazy"
                 decoding="async"
@@ -852,6 +920,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/award4.webp"
                 alt="Certificate 3"
+                width={320}
+                height={230}
                 className="award-image"
                 loading="lazy"
                 decoding="async"
@@ -861,6 +931,8 @@ export default async function HomePage() {
               <img
                 src="/assets/images/award5.webp"
                 alt="Certificate 4"
+                width={320}
+                height={230}
                 className="award-image"
                 loading="lazy"
                 decoding="async"
@@ -895,6 +967,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/why-icon.png"
                     alt="Why Choose Icon"
+                    width={53}
+                    height={50}
                     className="why-choose-icon"
                     loading="lazy"
                     decoding="async"
@@ -915,6 +989,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/why-icon.png"
                     alt="Why Choose Icon"
+                    width={53}
+                    height={50}
                     className="why-choose-icon"
                     loading="lazy"
                     decoding="async"
@@ -935,6 +1011,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/why-icon.png"
                     alt="Why Choose Icon"
+                    width={53}
+                    height={50}
                     className="why-choose-icon"
                     loading="lazy"
                     decoding="async"
@@ -955,6 +1033,8 @@ export default async function HomePage() {
                   <img
                     src="/assets/images/why-icon.png"
                     alt="Why Choose Icon"
+                    width={53}
+                    height={50}
                     className="why-choose-icon"
                     loading="lazy"
                     decoding="async"

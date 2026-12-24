@@ -1,3 +1,4 @@
+import "@/styles/pages/contact.css";
 import type { Metadata } from "next";
 import React from "react";
 import { FaqAccordion } from "@/components/FaqAccordion";

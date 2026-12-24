@@ -89,6 +89,8 @@ export function BeforeAfterCompare() {
         <img
           src={activePatient.afterSrc}
           alt={`${activePatient.label || "Patient"} after treatment`}
+          width={700}
+          height={400}
           className="before-after-image before-after-after"
           draggable={false}
           loading="lazy"
@@ -102,6 +104,8 @@ export function BeforeAfterCompare() {
           <img
             src={activePatient.beforeSrc}
             alt={`${activePatient.label || "Patient"} before treatment`}
+            width={700}
+            height={400}
             className="before-after-image"
             draggable={false}
             loading="lazy"
@@ -197,6 +201,8 @@ export function BeforeAfterCompare() {
               <img
                 src={patient.thumbSrc}
                 alt={patient.thumbAlt || `Patient thumbnail ${idx + 1}`}
+                width={120}
+                height={120}
                 draggable={false}
                 loading="lazy"
                 decoding="async"

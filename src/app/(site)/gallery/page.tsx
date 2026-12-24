@@ -1,3 +1,4 @@
+import "@/styles/pages/gallery.css";
 import type { Metadata } from "next";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { GalleryClient } from "@/components/GalleryClient";

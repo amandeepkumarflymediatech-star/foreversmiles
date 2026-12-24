@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import {
   AngleLeftIcon,
   AngleRightIcon,
@@ -38,6 +38,21 @@ export function Carousel({
   const [visibleCount, setVisibleCount] = useState(itemsDesktop);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [inView, setInView] = useState(true);
+  const wrapRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = wrapRef.current;
+    if (!el || !("IntersectionObserver" in window)) return;
+    const obs = new IntersectionObserver(
+      (entries) => {
+        setInView(entries.some((entry) => entry.isIntersecting));
+      },
+      { rootMargin: "100px 0px" }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
 
   useEffect(() => {
     const updateCount = () => {
@@ -66,10 +81,10 @@ export function Carousel({
   }, [index, maxIndex]);
 
   useEffect(() => {
-    if (!autoplayMs || paused || maxIndex === 0) return;
+    if (!autoplayMs || paused || !inView || maxIndex === 0) return;
     const timer = window.setInterval(next, autoplayMs);
     return () => window.clearInterval(timer);
-  }, [autoplayMs, paused, maxIndex, next]);
+  }, [autoplayMs, paused, inView, maxIndex, next]);
 
   const slideWidthExpr = `calc((100% - ${(visibleCount - 1) * gap}px) / ${visibleCount})`;
   const stepWidthPx = `calc(${index} * ((100% + ${gap}px) / ${visibleCount}))`;
@@ -97,6 +112,7 @@ export function Carousel({
 
   return (
     <div
+      ref={wrapRef}
       className={`fs-carousel-wrap ${className}`}
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}

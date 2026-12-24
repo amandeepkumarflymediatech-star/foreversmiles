@@ -320,7 +320,7 @@ export function AdminDashboardClient({ username }: { username: string }) {
         type: "custom",
         bannerTitle: "New Page Title",
         bannerDescription: "",
-        bannerImage: "/assets/images/about-page-bg.png",
+        bannerImage: "/assets/images/about-page-bg.webp",
         bodyHtml: "<p>Write your custom page content here...</p>",
         faqs: [],
       },

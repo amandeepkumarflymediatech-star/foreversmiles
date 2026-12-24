@@ -1334,7 +1334,7 @@ export async function getCustomPageBySlug(slug: string): Promise<{
       type: "custom",
       bannerTitle: c.bannerTitle || rec.pageName,
       bannerDescription: c.bannerDescription || "",
-      bannerImage: c.bannerImage || "/assets/images/about-page-bg.png",
+      bannerImage: c.bannerImage || "/assets/images/about-page-bg.webp",
       bodyHtml: c.bodyHtml || "",
       faqTitle: c.faqTitle,
       faqSubtitle: c.faqSubtitle,

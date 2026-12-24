@@ -1,3 +1,4 @@
+import "@/styles/pages/thankyou.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckIcon, HomeIcon, PhoneIcon } from "@/components/Icons";

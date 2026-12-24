@@ -1,3 +1,4 @@
+import "@/styles/pages/blog-details.css";
 import Link from "next/link";
 import React from "react";
 import { BlogShareButton } from "@/components/BlogShareButton";

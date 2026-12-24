@@ -1,4 +1,6 @@
 import "@fortawesome/fontawesome-free/css/all.min.css";
+import "@/styles/pages/about.css";
+import "@/styles/pages/blog-details.css";
 import React from "react";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HtmlContent } from "@/components/HtmlContent";
@@ -18,7 +20,7 @@ export function CustomCmsPage({
 
       <section className="about-banner">
         <img
-          src={content.bannerImage || "/assets/images/about-page-bg.png"}
+          src={content.bannerImage || "/assets/images/about-page-bg.webp"}
           alt={content.bannerTitle}
           className="about-banner-img"
         />

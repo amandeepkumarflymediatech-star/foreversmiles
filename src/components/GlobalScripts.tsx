@@ -17,6 +17,12 @@ export function GlobalScripts({
     const trimmed = html.trim();
     if (!trimmed) return;
 
+    // Head scripts are SSR-rendered directly inside <head> via GlobalHeadScripts.
+    // Only inject via DOM fallback if SSR did not render them (e.g. SPA transition from /admin).
+    if (target === "head" && document.head.querySelector("[data-fs-global-head]")) {
+      return;
+    }
+
     const attrName = `data-fs-global-${target}`;
     const container = target === "head" ? document.head : document.body;
 

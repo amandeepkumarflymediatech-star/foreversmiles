@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Mulish, Playfair_Display } from "next/font/google";
 import { headers } from "next/headers";
 import React from "react";
+import { GlobalHeadScripts } from "@/components/GlobalHeadScripts";
 import { GlobalScripts } from "@/components/GlobalScripts";
 import { GoogleTagManager } from "@/components/GoogleTagManager";
 import { JsonLd } from "@/components/JsonLd";
@@ -55,11 +56,16 @@ export default async function RootLayout({
       : getPageHtmlLang(pageSlug),
   ]);
 
+  const hasHeadContent =
+    !isAdminRoute &&
+    (headJsonLd.length > 0 || Boolean(scripts.headerScripts.trim()));
+
   return (
     <html lang={htmlLang} className={`${mulish.variable} ${playfair.variable}`}>
-      {!isAdminRoute && headJsonLd.length > 0 && (
+      {hasHeadContent && (
         <head>
-          <JsonLd schemas={headJsonLd} />
+          {headJsonLd.length > 0 && <JsonLd schemas={headJsonLd} />}
+          <GlobalHeadScripts html={scripts.headerScripts} />
         </head>
       )}
       <body>

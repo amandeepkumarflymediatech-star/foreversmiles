@@ -52,6 +52,86 @@ const nextConfig: NextConfig = {
         destination: "/blog",
         permanent: true,
       },
+      {
+        source: "/services.php",
+        destination: "/our-services",
+        permanent: true,
+      },
+      {
+        source: "/kids-pit-fissure-sealants.php",
+        destination: "/pit-and-fissure-sealants",
+        permanent: true,
+      },
+      {
+        source: "/general-dentistry.php",
+        destination: "/general-dentistry",
+        permanent: true,
+      },
+      {
+        source: "/pediatric-dentistry.php",
+        destination: "/preventive-dentistry",
+        permanent: true,
+      },
+      {
+        source: "/index.php",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/about.html",
+        destination: "/about-us",
+        permanent: true,
+      },
+      {
+        source: "/5-dental-treatments-to-get-the-perfect-smile",
+        destination: "/smile-makeover",
+        permanent: true,
+      },
+      {
+        source: "/know-about-the-amazing-benefits-of-permanent-fixed-teeth",
+        destination: "/dental-implants",
+        permanent: true,
+      },
+      {
+        source: "/what-to-do-during-a-dental-emergency",
+        destination: "/contact-us",
+        permanent: true,
+      },
+      {
+        source: "/tag/dental-crown-in-india",
+        destination: "/understanding-the-difference-between-crowns-vs-veneers",
+        permanent: true,
+      },
+      {
+        source: "/tag/oral-cancer",
+        destination: "/why-do-dentists-recommend-wisdom-tooth-removal",
+        permanent: true,
+      },
+      {
+        source: "/tag/tooth-removal",
+        destination: "/why-do-dentists-recommend-wisdom-tooth-removal",
+        permanent: true,
+      },
+      {
+        source: "/tag/tooth-care",
+        destination: "/general-dentistry",
+        permanent: true,
+      },
+      {
+        source: "/tag/best-dental-clinic-in-sudhar",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/tag/:path*",
+        destination: "/blog",
+        permanent: true,
+      },
+      {
+        source: "/category/:path*",
+        destination: "/blog",
+        permanent: true,
+      },
     ];
   },
   async headers() {

@@ -42,7 +42,7 @@ export function isValidSlugSegment(slug: string): boolean {
   return SAFE_PAGE_SEGMENT_REGEX.test(slug);
 }
 
-function hasInvalidPathEncodingOrSlashes(rawPathname: string): boolean {
+export function hasInvalidPathEncodingOrSlashes(rawPathname: string): boolean {
   if (!rawPathname || !rawPathname.startsWith("/")) {
     return true;
   }

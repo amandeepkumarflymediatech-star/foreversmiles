@@ -26,9 +26,9 @@ const DONE_ITEMS: AuditItem[] = [
     id: "priority-1",
     priority: "Priority 1",
     area: "SEO",
-    title: "308 Permanent Redirects for 6 Legacy 404 URLs",
+    title: "308 Permanent Redirects for Legacy & Search Console 404 URLs (20+ Mapped)",
     details:
-      "Redirected /best-dental-clinic-in-ludhiana/ → /, /best-dental-clinic-in-raikot/ → /, /dental-aligners/ → /dental-aligners-invisalign, /book-appointment/ → /contact-us, /a-guide-to-teeth-cleaning-equipment/ → /general-dentistry, and /category/smile/ → /blog.",
+      "Redirected /best-dental-clinic-in-ludhiana/ → /, /best-dental-clinic-in-raikot/ → /, /dental-aligners/ → /dental-aligners-invisalign, /book-appointment/ → /contact-us, /a-guide-to-teeth-cleaning-equipment/ → /general-dentistry, /category/smile/ → /blog, plus all Google Search Console 404s (.php/.html legacy pages, old articles, and /tag/* archives).",
   },
   {
     id: "priority-3-figures",
@@ -191,14 +191,14 @@ const PENDING_ITEMS: AuditItem[] = [
     id: "pending-gsc",
     priority: "Priority 1 Follow-up",
     area: "SEO",
-    title: "Review Google Search Console Pages Report for Any Additional 404s",
+    title: "Verify Search Console Validation & Check Remaining 16th URL",
     details:
-      "Check Google Search Console's Not Found (404) report to see if any older URLs besides the 6 fixed URLs need permanent redirects.",
+      "Re-run URL Inspection / Validate Fix in Google Search Console for the 15 reported 404s (now permanently redirected) and confirm the remaining item out of 16 on page 2.",
   },
 ];
 
 const SEO_CHECKLIST = [
-  { label: "6 old search-result 404 URLs redirected (308)", status: "Done" },
+  { label: "Audit & Search Console 404 URLs redirected (308)", status: "Done" },
   { label: "Homepage title (56 chars) & meta description (140 chars) trimmed", status: "Done" },
   { label: "/technologies meta description added", status: "Done" },
   { label: "2026 Tech Trends post duplicated description replaced", status: "Done" },

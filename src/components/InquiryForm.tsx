@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import React, { useEffect, useId, useRef, useState } from "react";
 import { ChevronDownIcon } from "@/components/Icons";
@@ -9,20 +10,20 @@ import {
 } from "@/components/TurnstileWidget";
 
 const TREATMENTS = [
-  { value: "dental-aligners-invisalign-adult", label: "Dental Aligners (Invisalign)-adult" },
-  { value: "smile-makeover-adult", label: "Smile Makeover-adult" },
-  { value: "laser-dentistry-adult", label: "Laser Dentistry-adult" },
-  { value: "dental-implants-adult", label: "Dental Implants-adult" },
-  { value: "root-canal-treatment-adult", label: "Root Canal Treatment-adult" },
-  { value: "dentures-rpds-adult", label: "Dentures / RPDs-adult" },
-  { value: "general-dentistry-adult", label: "General Dentistry-adult" },
-  { value: "full-mouth-rehabilitation-adult", label: "Full Mouth Rehabilitation-adult" },
-  { value: "tmj-and-headache-treatment-adult", label: "TMJ And Headache Treatment-adult" },
-  { value: "preventive-dentistry-kids", label: "Preventive Dentistry-kids" },
-  { value: "fluoride-application-kids", label: "Fluoride Application-kids" },
-  { value: "pit-fissure-sealants-kids", label: "Pit & Fissure Sealants-kids" },
-  { value: "root-canal-treatment-kids", label: "Root Canal Treatment-kids" },
-  { value: "dental-aligners-kids", label: "Dental Aligners-kids" },
+  { value: "dental-aligners-invisalign-adult", label: "Dental Aligners (Invisalign) — Adults" },
+  { value: "smile-makeover-adult", label: "Smile Makeover — Adults" },
+  { value: "laser-dentistry-adult", label: "Laser Dentistry — Adults" },
+  { value: "dental-implants-adult", label: "Dental Implants — Adults" },
+  { value: "root-canal-treatment-adult", label: "Root Canal Treatment — Adults" },
+  { value: "dentures-rpds-adult", label: "Dentures / RPDs — Adults" },
+  { value: "general-dentistry-adult", label: "General Dentistry — Adults" },
+  { value: "full-mouth-rehabilitation-adult", label: "Full Mouth Rehabilitation — Adults" },
+  { value: "tmj-and-headache-treatment-adult", label: "TMJ & Headache Treatment — Adults" },
+  { value: "preventive-dentistry-kids", label: "Preventive Dentistry — Kids" },
+  { value: "fluoride-application-kids", label: "Fluoride Application — Kids" },
+  { value: "pit-fissure-sealants-kids", label: "Pit & Fissure Sealants — Kids" },
+  { value: "root-canal-treatment-kids", label: "Root Canal Treatment — Kids" },
+  { value: "dental-aligners-kids", label: "Dental Aligners — Kids" },
 ];
 
 interface InquiryFormProps {
@@ -40,6 +41,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
   );
   const [turnstileActive, setTurnstileActive] = useState(false);
   const [turnstileToken, setTurnstileToken] = useState("");
+  const [consentChecked, setConsentChecked] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
   const turnstileRef = useRef<TurnstileWidgetHandle>(null);
 
@@ -92,6 +94,11 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
     e.preventDefault();
     setErrorMsg(null);
 
+    if (!consentChecked) {
+      setErrorMsg("Please agree to our Privacy Policy to submit your enquiry.");
+      return;
+    }
+
     if (turnstileSiteKey && !turnstileToken) {
       setErrorMsg("Please complete the security verification below.");
       return;
@@ -111,6 +118,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
           phone: formData.get("phone") || formData.get("mobile"),
           treatment: formData.get("treatment"),
           message: formData.get("message"),
+          consent: consentChecked,
           turnstileToken,
         }),
       });
@@ -155,6 +163,40 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
       </div>
     );
   };
+
+  const renderConsent = (tone: "light" | "dark", extraStyle?: React.CSSProperties) => (
+    <label
+      htmlFor={`${baseId}-consent`}
+      className={`fs-form-consent fs-form-consent-${tone}`}
+      style={extraStyle}
+    >
+      <input
+        id={`${baseId}-consent`}
+        type="checkbox"
+        name="consent"
+        checked={consentChecked}
+        onChange={(e) => {
+          setConsentChecked(e.target.checked);
+          if (e.target.checked) setErrorMsg(null);
+        }}
+        required
+        style={{
+          width: "18px",
+          height: "18px",
+          minWidth: "18px",
+          padding: 0,
+          border: "none",
+          margin: "2px 0 0",
+          background: "transparent",
+        }}
+      />
+      <span>
+        I consent to Forever Smiles collecting my name, phone, email, and treatment
+        interest to respond to my enquiry per the{" "}
+        <Link href="/privacy-policy">Privacy Policy</Link>.
+      </span>
+    </label>
+  );
 
   if (variant === "contact") {
     return (
@@ -239,6 +281,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
             />
           </div>
         </div>
+        {renderConsent("light")}
         {renderTurnstile({ marginTop: "18px", display: "flex", justifyContent: "center" })}
         {errorMsg && (
           <p role="alert" style={{ color: "#b91c1c", marginTop: "10px", fontSize: "14px" }}>
@@ -321,6 +364,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
           placeholder="Type Message"
           required
         />
+        {renderConsent("dark", { marginTop: "4px" })}
         {renderTurnstile({ margin: "10px 0 12px" })}
         {errorMsg && (
           <p role="alert" style={{ color: "#b91c1c", marginBottom: "10px", fontSize: "14px" }}>
@@ -404,6 +448,7 @@ export function InquiryForm({ variant, formId }: InquiryFormProps) {
         rows={4}
         placeholder="Enter Message Here..."
       />
+      {renderConsent("dark", { gridColumn: "1 / -1", marginTop: "4px" })}
       {renderTurnstile({ gridColumn: "1 / -1", marginTop: "4px" })}
       {errorMsg && (
         <p role="alert" style={{ color: "#fecaca", gridColumn: "1 / -1", fontSize: "14px" }}>

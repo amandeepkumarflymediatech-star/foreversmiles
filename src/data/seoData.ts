@@ -19,10 +19,15 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "slug": "2026-dental-technology-trends-patients-should-know-about",
     "inSitemap": true,
     "title": "2026 Dental Technology Trends Patients Should Know About - Forever Smiles",
-    "description": "Discover the top 5 benefits of single sitting root canal treatment, including reduced pain, faster recovery, and improved dental health. Learn more today!",
+    "description": "Discover 2026 dental technology trends: 3D printing, CAD/CAM restorations, guided implant surgery, AI diagnostics, intraoral scanners, lasers & teledentistry.",
     "canonical": "https://foreversmiles.in/2026-dental-technology-trends-patients-should-know-about",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "2026 Dental Technology Trends Patients Should Know About - Forever Smiles",
+      "og:description": "Discover 2026 dental technology trends: 3D printing, CAD/CAM restorations, guided implant surgery, AI diagnostics, intraoral scanners, lasers & teledentistry.",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/2026-dental-technology.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -34,7 +39,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "Discover the top 5 benefits of single sitting root canal treatment, including reduced pain, faster recovery, and improved dental health. Learn more today!",
     "canonical": "https://foreversmiles.in/5-reasons-to-undergo-single-sitting-root-canal-treatment",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "5 Benefits of Single Sitting Root Canal Treatment - Forever Smiles",
+      "og:description": "Discover the top 5 benefits of single sitting root canal treatment, including reduced pain, faster recovery, and improved dental health. Learn more today!",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/5-reasons-to-undergo-single-sitting-root-canal-treatment.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -46,7 +56,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "Bleeding gums, bad breath, swollen gums, receding gums, loose teeth — these are the 5 gum disease symptoms people dismiss every single day. Here's what each one actually means.",
     "canonical": "https://foreversmiles.in/5-signs-of-gum-disease-most-people-ignore",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "5 Signs of Gum Disease Most People Ignore (Until It's Too Late) - Forever Smiles",
+      "og:description": "Bleeding gums, bad breath, swollen gums, receding gums, loose teeth — these are the 5 gum disease symptoms people dismiss every single day. Here's what each one actually means.",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/5-signs-of-gum-disease-most-people-ignore.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -58,7 +73,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "Discover essential tips for maintaining your dentures. Our guide covers 8 key practices to ensure your denture care is effective and long-lasting.",
     "canonical": "https://foreversmiles.in/8-ways-to-maintain-dentures",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "Mastering Denture Care: 8 Key Maintenance Tips - Forever Smiles",
+      "og:description": "Discover essential tips for maintaining your dentures. Our guide covers 8 key practices to ensure your denture care is effective and long-lasting.",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/8-ways-to-maintain-dentures.webp"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -72,7 +92,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "About Forever Smiles Dental Clinic | Dr. Itanshu Goel & Dr. Shifali Goel",
-      "og:description": "Learn about Forever Smiles Dental Clinic & Implant Centre in Mullanpur Dakha, Ludhiana led by MDS specialists Dr. Itanshu Goel and Dr. Shifali Goel."
+      "og:description": "Learn about Forever Smiles Dental Clinic & Implant Centre in Mullanpur Dakha, Ludhiana led by MDS specialists Dr. Itanshu Goel and Dr. Shifali Goel.",
+      "og:image": "https://foreversmiles.in/assets/images/about-bg.webp"
     },
     "twitter": {},
     "jsonLd": [
@@ -156,7 +177,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "क्या आप मसूड़ों से खून और दर्द की समस्या से परेशान हैं? जानें इसके पीछे के कारण और विशेषज्ञ डॉक्टर से प्रभावी घरेलू व चिकित्सीय उपचार के तरीके।",
     "canonical": "https://foreversmiles.in/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "मसूड़ों से खून और दर्द का इलाज – जानें विशेषज्ञ से उपाय - Forever Smiles",
+      "og:description": "क्या आप मसूड़ों से खून और दर्द की समस्या से परेशान हैं? जानें इसके पीछे के कारण और विशेषज्ञ डॉक्टर से प्रभावी घरेलू व चिकित्सीय उपचार के तरीके।",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -170,7 +196,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": null,
     "openGraph": {
       "og:title": "Dental Health Blog | Forever Smiles Dental Clinic Ludhiana",
-      "og:description": "Expert articles on dental implants, root canal care, aligners, and oral hygiene by Dr. Itanshu Goel and Dr. Shifali Goel."
+      "og:description": "Expert articles on dental implants, root canal care, aligners, and oral hygiene by Dr. Itanshu Goel and Dr. Shifali Goel.",
+      "og:image": "https://foreversmiles.in/assets/images/blogbanner.webp"
     },
     "twitter": {},
     "jsonLd": []
@@ -185,7 +212,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": null,
     "openGraph": {
       "og:title": "Contact Forever Smiles Dental Clinic & Implant Centre | Ludhiana",
-      "og:description": "Contact Forever Smiles Dental Clinic in Mullanpur Dakha, Ludhiana. Book appointments with Dr. Itanshu Goel and Dr. Shifali Goel."
+      "og:description": "Contact Forever Smiles Dental Clinic in Mullanpur Dakha, Ludhiana. Book appointments with Dr. Itanshu Goel and Dr. Shifali Goel.",
+      "og:image": "https://foreversmiles.in/assets/images/contactbanner.png"
     },
     "twitter": {},
     "jsonLd": []
@@ -200,7 +228,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Clear Dental Aligners & Invisalign | Forever Smiles Ludhiana",
-      "og:description": "Virtually invisible, removable clear aligners to fix gaps, crowding, and bite alignment without metal braces."
+      "og:description": "Virtually invisible, removable clear aligners to fix gaps, crowding, and bite alignment without metal braces.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/dental-aligners-invisalign.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -254,7 +283,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Dental Implants & Fixed Teeth in 72 Hours | Forever Smiles Ludhiana",
-      "og:description": "Permanent fixed teeth in 72 hours using Swiss basal and computer-guided dental implants by Dr. Itanshu Goel in Ludhiana."
+      "og:description": "Permanent fixed teeth in 72 hours using Swiss basal and computer-guided dental implants by Dr. Itanshu Goel in Ludhiana.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/dental-implants.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -308,7 +338,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Dentures & RPDs in Ludhiana | Forever Smiles Dental Clinic",
-      "og:description": "Custom-engineered complete and removable partial dentures with natural aesthetics and comfortable chewing."
+      "og:description": "Custom-engineered complete and removable partial dentures with natural aesthetics and comfortable chewing.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/dentures-rpds.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -362,7 +393,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Fluoride Application for Kids | Forever Smiles Dental Clinic Ludhiana",
-      "og:description": "Safe, painless topical fluoride varnish application for children in Ludhiana. Strengthens tooth enamel and reduces childhood cavities."
+      "og:description": "Safe, painless topical fluoride varnish application for children in Ludhiana. Strengthens tooth enamel and reduces childhood cavities.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/fluoride-application.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -432,7 +464,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Full Mouth Rehabilitation | Forever Smiles Ludhiana",
-      "og:description": "Complete functional and aesthetic restoration of worn, damaged, or missing teeth using implants and ceramics."
+      "og:description": "Complete functional and aesthetic restoration of worn, damaged, or missing teeth using implants and ceramics.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/full-mouth-rehabilitation.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -502,7 +535,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": null,
     "openGraph": {
       "og:title": "Smile Transformations Gallery | Forever Smiles Ludhiana",
-      "og:description": "View real before-and-after dental implant, veneer, and smile makeover cases treated at Forever Smiles."
+      "og:description": "View real before-and-after dental implant, veneer, and smile makeover cases treated at Forever Smiles.",
+      "og:image": "https://foreversmiles.in/assets/images/blogbanner.webp"
     },
     "twitter": {},
     "jsonLd": []
@@ -517,7 +551,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "General & Preventive Dentistry | Forever Smiles Ludhiana",
-      "og:description": "Routine checkups, ultrasonic scaling, tooth-colored fillings, and preventive dental care for the whole family."
+      "og:description": "Routine checkups, ultrasonic scaling, tooth-colored fillings, and preventive dental care for the whole family.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/general-dentistry.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -573,18 +608,22 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "route": "/",
     "slug": "index",
     "inSitemap": true,
-    "title": "Forever Smiles : Best Dental Clinic in Ludhiana | Best Dental Clinic in Mullanpur, Jagraon, Punjab",
-    "description": "Looking for the best dentist in Mullanpur? Forever Smiles offers expert dental care, advanced treatments, and personalized solutions for every patient. Trusted by patients seeking the best dental clinic in Mullanpur, Ludhiana, Punjab, we are committed to providing comfortable, quality dental care for healthy and confident smiles.",
+    "title": "Forever Smiles Dental Clinic | Mullanpur Dakha, Ludhiana",
+    "description": "Forever Smiles Dental Clinic in Mullanpur Dakha, Ludhiana. Implants, root canals, clear aligners, and gentle family care by MDS specialists.",
     "canonical": "https://foreversmiles.in/",
     "robots": "index, follow",
-    "openGraph": {},
+    "openGraph": {
+      "og:title": "Forever Smiles Dental Clinic | Mullanpur Dakha, Ludhiana",
+      "og:description": "Forever Smiles Dental Clinic in Mullanpur Dakha, Ludhiana. Implants, root canals, clear aligners, and gentle family care by MDS specialists.",
+      "og:image": "https://foreversmiles.in/assets/images/homeslider/hero-bg.webp"
+    },
     "twitter": {},
     "jsonLd": [
       {
         "@context": "https://schema.org",
         "@type": "MedicalOrganization",
-        "name": "Forever Smile Dental Clinic & Implant Centre",
-        "alternateName": "Forever Smile",
+        "name": "Forever Smiles Dental Clinic & Implant Centre",
+        "alternateName": "Forever Smiles",
         "url": "https://foreversmiles.in/",
         "logo": "https://foreversmiles.in/assets/images/logo.png",
         "contactPoint": [
@@ -613,29 +652,30 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
         ],
         "sameAs": [
           "https://www.facebook.com/itanshugoel/",
-          "https://www.instagram.com/itanshu_foreversmiles?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+          "https://www.instagram.com/dr.itanshugoel",
+          "https://www.instagram.com/drshifali",
           "https://www.youtube.com/@ForeverSmilesDentalClinicLdh"
         ]
       },
       {
         "@context": "https://schema.org",
         "@type": "Dentist",
-        "name": "Forever Smile Dental Clinic & Implant Centre",
+        "name": "Forever Smiles Dental Clinic & Implant Centre",
         "image": "https://foreversmiles.in/assets/images/logo.png",
         "@id": "https://foreversmiles.in/",
         "url": "https://foreversmiles.in/",
-        "telephone": "+919888855333, +919996479555",
+        "telephone": "+919888855333",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "GTB National College Dakha, road, adjacent Bsnl tower, near pandta da dhaba,",
-          "addressLocality": "Mullanpur Dakha,  Ludhiana, Punjab",
+          "streetAddress": "College Road, Near Pandta Da Dhaba, VPO",
+          "addressLocality": "Mullanpur Dakha, Ludhiana, Punjab",
           "postalCode": "141101",
           "addressCountry": "IN"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 30.8563121,
-          "longitude": 75.68317139999999
+          "latitude": 30.8495303,
+          "longitude": 75.6823554
         },
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
@@ -653,13 +693,14 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
         "sameAs": [
           "https://www.facebook.com/itanshugoel/",
           "https://www.youtube.com/@ForeverSmilesDentalClinicLdh",
-          "https://www.instagram.com/itanshu_foreversmiles?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+          "https://www.instagram.com/dr.itanshugoel",
+          "https://www.instagram.com/drshifali"
         ],
         "department": {
           "@type": "LocalBusiness",
-          "name": "Forever Smile Dental Clinic & Implant Centre",
+          "name": "Forever Smiles Dental Clinic & Implant Centre",
           "image": "https://foreversmiles.in/assets/images/logo.png",
-          "telephone": "+919888855333, +919996479555"
+          "telephone": "+919888855333"
         }
       },
       {
@@ -708,7 +749,7 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
           },
           {
             "@type": "Question",
-            "name": "What dental services does Forever Smile offer?",
+            "name": "What dental services does Forever Smiles offer?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "We provide complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience."
@@ -716,7 +757,7 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
           },
           {
             "@type": "Question",
-            "name": "Is treatment at Forever Smile safe and hygienic?",
+            "name": "Is treatment at Forever Smiles safe and hygienic?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes, we follow strict international standard sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at every stage of treatment."
@@ -729,24 +770,6 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
               "@type": "Answer",
               "text": "We use modern technology like laser dentistry and advanced clinical tools to ensure precise, minimally invasive, and comfortable treatments for every patient."
             }
-          }
-        ]
-      },
-      {
-        "@context": "https://schema.org/",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://foreversmiles.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "About Us",
-            "item": "https://foreversmiles.in/about-us"
           }
         ]
       }
@@ -762,7 +785,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Kids Dental Aligners & Early Orthodontics | Forever Smiles Ludhiana",
-      "og:description": "Gentle, removable clear dental aligners for kids and teens in Ludhiana without metal braces."
+      "og:description": "Gentle, removable clear dental aligners for kids and teens in Ludhiana without metal braces.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/kids-dental-aligners.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -816,7 +840,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Kids Root Canal Treatment (Pulpectomy) | Forever Smiles Ludhiana",
-      "og:description": "Painless single-sitting root canal treatment (pulpectomy) for baby teeth in Ludhiana by Gold Medalist Endodontist Dr. Shifali Goel."
+      "og:description": "Painless single-sitting root canal treatment (pulpectomy) for baby teeth in Ludhiana by Gold Medalist Endodontist Dr. Shifali Goel.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/kids-root-canal-treatment.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -870,7 +895,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Laser Dentistry in Ludhiana | Forever Smiles Dental Clinic",
-      "og:description": "Modern, painless soft-tissue laser treatments for gum sculpting, ulcer relief, and rapid healing with zero bleeding."
+      "og:description": "Modern, painless soft-tissue laser treatments for gum sculpting, ulcer relief, and rapid healing with zero bleeding.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/laser-dentistry.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -940,7 +966,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": null,
     "openGraph": {
       "og:title": "Dental Treatments & Services | Forever Smiles Ludhiana",
-      "og:description": "Explore advanced dental implants, microscopic root canal, clear aligners, smile makeover, laser dentistry, and pediatric care in Ludhiana."
+      "og:description": "Explore advanced dental implants, microscopic root canal, clear aligners, smile makeover, laser dentistry, and pediatric care in Ludhiana.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/our-services.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -1026,7 +1053,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Pit & Fissure Sealants for Kids | Forever Smiles Dental Clinic Ludhiana",
-      "og:description": "Painless pit and fissure dental sealants for children in Ludhiana. Seals deep grooves of back molars to block cavities without drilling."
+      "og:description": "Painless pit and fissure dental sealants for children in Ludhiana. Seals deep grooves of back molars to block cavities without drilling.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/pit-and-fissure-sealants.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -1096,7 +1124,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Preventive Dentistry for Kids | Forever Smiles Dental Clinic Ludhiana",
-      "og:description": "Gentle preventive dentistry for children in Mullanpur Dakha, Ludhiana. Routine dental checkups, cleanings, and cavity prevention."
+      "og:description": "Gentle preventive dentistry for children in Mullanpur Dakha, Ludhiana. Routine dental checkups, cleanings, and cavity prevention.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/preventive-dentistry.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -1140,6 +1169,22 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
       }
     ]
   },
+  "privacy-policy": {
+    "route": "/privacy-policy",
+    "slug": "privacy-policy",
+    "inSitemap": true,
+    "title": "Privacy Policy | Forever Smiles Dental Clinic Ludhiana",
+    "description": "Read how Forever Smiles Dental Clinic & Implant Centre collects, uses, protects, and handles your personal and appointment enquiry data.",
+    "canonical": "https://foreversmiles.in/privacy-policy",
+    "robots": "index, follow",
+    "openGraph": {
+      "og:title": "Privacy Policy | Forever Smiles Dental Clinic Ludhiana",
+      "og:description": "Read how Forever Smiles Dental Clinic & Implant Centre collects, uses, protects, and handles your personal and appointment enquiry data.",
+      "og:image": "https://foreversmiles.in/assets/images/homeslider/hero-bg.webp"
+    },
+    "twitter": {},
+    "jsonLd": []
+  },
   "root-canal-treatment": {
     "route": "/root-canal-treatment",
     "slug": "root-canal-treatment",
@@ -1150,7 +1195,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Painless Single-Sitting Root Canal Treatment | Forever Smiles Ludhiana",
-      "og:description": "Single-sitting painless root canal therapy under high-powered surgical microscopes by Gold Medalist Endodontist Dr. Shifali Goel."
+      "og:description": "Single-sitting painless root canal therapy under high-powered surgical microscopes by Gold Medalist Endodontist Dr. Shifali Goel.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/root-canal-treatment.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -1204,7 +1250,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "Smile Makeover & Veneers | Forever Smiles Ludhiana",
-      "og:description": "Artistic aesthetic smile transformations with ultra-thin E-Max porcelain veneers and Digital Smile Designing."
+      "og:description": "Artistic aesthetic smile transformations with ultra-thin E-Max porcelain veneers and Digital Smile Designing.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/smile-makeover.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -1252,11 +1299,15 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "route": "/technologies",
     "slug": "technologies",
     "inSitemap": true,
-    "title": "Technologies - Forever Smiles",
-    "description": "",
+    "title": "Advanced Dental Technologies | Forever Smiles Ludhiana",
+    "description": "Explore advanced dental technology at Forever Smiles Ludhiana: CBCT 3D imaging, dental lasers, 3Shape TRIOS 3 scanner, sedation & Melag sterilization.",
     "canonical": "https://foreversmiles.in/technologies",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:title": "Advanced Dental Technologies | Forever Smiles Ludhiana",
+      "og:description": "Explore advanced dental technology at Forever Smiles Ludhiana: CBCT 3D imaging, dental lasers, 3Shape TRIOS 3 scanner, sedation & Melag sterilization.",
+      "og:image": "https://foreversmiles.in/assets/images/techbanner.png"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -1270,7 +1321,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": null,
     "openGraph": {
       "og:title": "Testimonial Videos | Forever Smiles Dental Clinic",
-      "og:description": "Watch real patient testimonial videos and smile transformation stories at Forever Smiles Dental Clinic, Mullanpur Dakha, Ludhiana."
+      "og:description": "Watch real patient testimonial videos and smile transformation stories at Forever Smiles Dental Clinic, Mullanpur Dakha, Ludhiana.",
+      "og:image": "https://foreversmiles.in/assets/images/blogbanner.webp"
     },
     "twitter": {},
     "jsonLd": []
@@ -1309,7 +1361,8 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "robots": "index, follow",
     "openGraph": {
       "og:title": "TMJ & Headache Treatment | Forever Smiles Ludhiana",
-      "og:description": "Specialized diagnosis and relief for TMJ disorders, jaw clicking, bruxism, and chronic dental headaches."
+      "og:description": "Specialized diagnosis and relief for TMJ disorders, jaw clicking, bruxism, and chronic dental headaches.",
+      "og:image": "https://foreversmiles.in/assets/images/banners/tmj-and-headache-treatment.jpg"
     },
     "twitter": {},
     "jsonLd": [
@@ -1361,7 +1414,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "Discover essential signs of tooth decay in young children. Learn how to spot early symptoms and ensure your child's dental health is prioritized.",
     "canonical": "https://foreversmiles.in/tooth-decay-signs-in-young-children",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "How to Identify Tooth Decay Signs in Young Children - Forever Smiles",
+      "og:description": "Discover essential signs of tooth decay in young children. Learn how to spot early symptoms and ensure your child's dental health is prioritized.",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/tooth-decay-signs-in-young-children.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -1373,7 +1431,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "Wondering whether you need a crown or a veneer? Learn how these two popular dental treatments differ in purpose, material, durability, and aesthetic results and which option is right for your smile.",
     "canonical": "https://foreversmiles.in/understanding-the-difference-between-crowns-vs-veneers",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "Crowns vs. Veneers: Key Differences, Benefits & Best Use Cases - Forever Smiles",
+      "og:description": "Wondering whether you need a crown or a veneer? Learn how these two popular dental treatments differ in purpose, material, durability, and aesthetic results and which option is right for your smile.",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/understanding-the-difference-between-crowns-vs-veneers.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   },
@@ -1385,7 +1448,12 @@ export const SEO_DATA: Record<string, PageSeoEntry> = {
     "description": "Discover the benefits of wisdom tooth removal. Learn how it can prevent pain, overcrowding, and future dental issues for a healthier smile.",
     "canonical": "https://foreversmiles.in/why-do-dentists-recommend-wisdom-tooth-removal",
     "robots": null,
-    "openGraph": {},
+    "openGraph": {
+      "og:type": "article",
+      "og:title": "Why Should You Consider Wisdom Tooth Removal? - Forever Smiles",
+      "og:description": "Discover the benefits of wisdom tooth removal. Learn how it can prevent pain, overcrowding, and future dental issues for a healthier smile.",
+      "og:image": "https://foreversmiles.in/assets/images/blogs/why-do-dentists-recommend-wisdom-tooth-removal.jpg"
+    },
     "twitter": {},
     "jsonLd": []
   }

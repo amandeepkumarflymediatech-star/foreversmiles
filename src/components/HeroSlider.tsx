@@ -14,7 +14,7 @@ function normalizeSlideBreaks(html: string): string {
 
 export function HeroSlider({
   slides = HERO_SLIDES,
-  ratingText = "4.8 STAR | 481 REVIEWS",
+  ratingText = "4.8 STAR | 671 REVIEWS",
 }: {
   slides?: HeroSlide[];
   ratingText?: string;

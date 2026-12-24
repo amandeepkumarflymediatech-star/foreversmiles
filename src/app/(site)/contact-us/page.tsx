@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import React from "react";
 import { FaqAccordion } from "@/components/FaqAccordion";
-import { EnvelopeIcon, MapPinIcon, PhoneIcon } from "@/components/Icons";
+import {
+  ClockIcon,
+  EnvelopeIcon,
+  MapPinIcon,
+  PhoneIcon,
+} from "@/components/Icons";
 import { InquiryForm } from "@/components/InquiryForm";
 import { DEFAULT_CONTACT_CONTENT } from "@/data/corePagesDefaults";
 import { getDynamicPageMetadata, getPageContent } from "@/lib/cms";
@@ -75,6 +80,30 @@ export default async function ContactUsPage() {
                       <React.Fragment key={idx}>
                         {line}
                         {idx < content.addressLines.length - 1 && <br />}
+                      </React.Fragment>
+                    ))}
+                  </p>
+                </div>
+              </article>
+
+              <article className="contact-connect-card">
+                <span className="contact-connect-icon" aria-hidden="true">
+                  <ClockIcon />
+                </span>
+                <div className="contact-connect-card-body">
+                  <h3 className="contact-connect-card-title">Opening Hours</h3>
+                  <p className="contact-connect-card-text">
+                    {(
+                      content.hoursLines && content.hoursLines.length > 0
+                        ? content.hoursLines
+                        : [
+                            "Monday – Saturday: 10:00 AM – 6:00 PM",
+                            "Sunday: Closed",
+                          ]
+                    ).map((line, idx, arr) => (
+                      <React.Fragment key={idx}>
+                        {line}
+                        {idx < arr.length - 1 && <br />}
                       </React.Fragment>
                     ))}
                   </p>

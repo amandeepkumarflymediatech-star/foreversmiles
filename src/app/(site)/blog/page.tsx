@@ -42,7 +42,7 @@ export default async function BlogIndexPage() {
                 <article key={card.slug} className="blogs-feature-card">
                   <div className="blogs-feature-image-wrap">
                     <img
-                      src={card.heroImage || "/assets/images/blogbanner.png"}
+                      src={card.heroImage || "/assets/images/blogbanner.webp"}
                       alt={card.heroAlt || card.title}
                       className="blogs-feature-image"
                     />

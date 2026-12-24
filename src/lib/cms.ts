@@ -8,6 +8,7 @@ import {
   DEFAULT_GALLERY_CONTENT,
   DEFAULT_HOME_CONTENT,
   DEFAULT_OUR_SERVICES_CONTENT,
+  DEFAULT_PRIVACY_CONTENT,
   DEFAULT_TECHNOLOGIES_CONTENT,
   DEFAULT_TESTIMONIAL_VIDEOS_CONTENT,
   DEFAULT_THANKYOU_CONTENT,
@@ -449,7 +450,7 @@ export async function getBlogPostBySlug(slug: string): Promise<BlogPostData | nu
     .slice(0, 3)
     .map((b) => ({
       title: b.title,
-      image: b.heroImage || "/assets/images/blogbanner.png",
+      image: b.heroImage || "/assets/images/blogbanner.webp",
       imageAlt: b.heroAlt || b.title,
       href: `/${b.slug}`,
     }));
@@ -754,12 +755,41 @@ export async function getSeoRecordBySlug(slug: string): Promise<SeoPageRecord | 
   );
 }
 
+const DEFAULT_OG_IMAGE = "https://foreversmiles.in/assets/images/homeslider/hero-bg.webp";
+const DEVANAGARI_REGEX = /[\u0900-\u097F]/;
+
+function toAbsoluteUrl(urlOrPath: string): string {
+  const clean = urlOrPath.trim();
+  if (!clean) return DEFAULT_OG_IMAGE;
+  if (/^https?:\/\//i.test(clean)) return clean;
+  return `${SITE_ORIGIN}${clean.startsWith("/") ? clean : `/${clean}`}`;
+}
+
+export async function getPageHtmlLang(slug: string): Promise<"en" | "hi"> {
+  const normalized = slug.trim().replace(/^\/+|\/+$/g, "") || "index";
+  if (
+    normalized ===
+    "are-you-troubled-by-the-problem-of-bleeding-and-pain-in-gums-know-the-ways-to-get-rid-of-it-from-the-doctor"
+  ) {
+    return "hi";
+  }
+  const [seo, blog] = await Promise.all([
+    getSeoRecordBySlug(normalized),
+    getBlogPostBySlug(normalized),
+  ]);
+  const sampleText = `${seo?.title || ""} ${seo?.description || ""} ${blog?.title || ""}`;
+  return DEVANAGARI_REGEX.test(sampleText) ? "hi" : "en";
+}
+
 export async function getDynamicPageMetadata(slug: string): Promise<Metadata> {
-  const record = await getSeoRecordBySlug(slug);
+  const [record, blog] = await Promise.all([
+    getSeoRecordBySlug(slug),
+    getBlogPostBySlug(slug),
+  ]);
+
   if (!record) {
-    // Check if it's a dynamic blog without a separate seo_pages row
-    const blog = await getBlogPostBySlug(slug);
     if (blog) {
+      const blogOgImage = toAbsoluteUrl(blog.heroImage || "/assets/images/blogbanner.webp");
       return {
         title: `${blog.title} - Forever Smiles`,
         description: stripHtml(blog.bodyHtml).slice(0, 160),
@@ -768,7 +798,7 @@ export async function getDynamicPageMetadata(slug: string): Promise<Metadata> {
           title: blog.title,
           url: `https://foreversmiles.in/${blog.slug}`,
           type: "article",
-          ...(blog.heroImage ? { images: [{ url: blog.heroImage }] } : {}),
+          images: [{ url: blogOgImage }],
         },
       };
     }
@@ -778,6 +808,8 @@ export async function getDynamicPageMetadata(slug: string): Promise<Metadata> {
   const ogTitle = record.ogTitle || record.title;
   const ogDescription = record.ogDescription || record.description;
   const ogUrl = record.canonical || `https://foreversmiles.in${record.route === "/" ? "/" : record.route}`;
+  const fallbackImg = blog?.heroImage || SEO_DATA[slug]?.openGraph?.["og:image"] || DEFAULT_OG_IMAGE;
+  const ogImage = toAbsoluteUrl(record.ogImage || fallbackImg);
 
   return {
     title: record.title || "Forever Smiles Dental Clinic",
@@ -788,8 +820,8 @@ export async function getDynamicPageMetadata(slug: string): Promise<Metadata> {
       title: ogTitle,
       description: ogDescription || undefined,
       url: ogUrl,
-      type: "website",
-      ...(record.ogImage ? { images: [{ url: record.ogImage }] } : {}),
+      type: blog ? "article" : "website",
+      images: [{ url: ogImage }],
     },
     ...(record.twitterTitle || record.twitterDescription
       ? {
@@ -849,11 +881,69 @@ export async function getPageJsonLd(slug: string): Promise<unknown[]> {
     rawFaqs = matchedBlog.faqs;
   }
 
-  if (rawFaqs === null) {
-    return baseSchemas;
+  let schemas = [...baseSchemas];
+
+  if (matchedBlog) {
+    const hasArticleSchema = schemas.some((item) => {
+      if (!item || typeof item !== "object") return false;
+      const t = (item as { "@type"?: unknown })["@type"];
+      const types = Array.isArray(t) ? t : [t];
+      return types.some(
+        (v) => v === "Article" || v === "BlogPosting" || v === "NewsArticle"
+      );
+    });
+
+    if (!hasArticleSchema) {
+      const rawAuthor = (matchedBlog.authorName || "").trim();
+      const authorName =
+        !rawAuthor || /^foreversmiles?$/i.test(rawAuthor)
+          ? "Dr. Itanshu Goel (BDS, MDS)"
+          : rawAuthor;
+      const blogUrl = `${SITE_ORIGIN}/${matchedBlog.slug}`;
+      const isHindi =
+        DEVANAGARI_REGEX.test(`${matchedBlog.title} ${matchedBlog.excerpt || ""}`);
+
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        headline: matchedBlog.title,
+        description:
+          record?.description ||
+          matchedBlog.excerpt ||
+          stripHtml(matchedBlog.bodyHtml).slice(0, 160),
+        image: toAbsoluteUrl(
+          matchedBlog.heroImage || "/assets/images/blogbanner.webp"
+        ),
+        datePublished: matchedBlog.datetime || undefined,
+        dateModified:
+          matchedBlog.updatedAt || matchedBlog.datetime || undefined,
+        inLanguage: isHindi ? "hi" : "en",
+        author: {
+          "@type": "Person",
+          name: authorName,
+          url: `${SITE_ORIGIN}/about-us`,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "Forever Smiles Dental Clinic & Implant Centre",
+          logo: {
+            "@type": "ImageObject",
+            url: `${SITE_ORIGIN}/assets/images/logo.png`,
+          },
+        },
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": blogUrl,
+        },
+      });
+    }
   }
 
-  const nonFaqSchemas = baseSchemas.filter((item) => {
+  if (rawFaqs === null) {
+    return schemas;
+  }
+
+  const nonFaqSchemas = schemas.filter((item) => {
     if (!item || typeof item !== "object") return true;
     const t = (item as { "@type"?: unknown })["@type"];
     if (Array.isArray(t)) return !t.includes("FAQPage");
@@ -1121,6 +1211,7 @@ function buildDefaultManagedPages(): Array<{
     { slug: "gallery", route: "/gallery", pageName: "Gallery", category: "core", content: DEFAULT_GALLERY_CONTENT as unknown as Record<string, unknown> },
     { slug: "testimonial-videos", route: "/testimonial-videos", pageName: "Testimonial Videos", category: "core", content: DEFAULT_TESTIMONIAL_VIDEOS_CONTENT as unknown as Record<string, unknown> },
     { slug: "blog", route: "/blog", pageName: "Blog Index", category: "core", content: DEFAULT_BLOG_INDEX_CONTENT as unknown as Record<string, unknown> },
+    { slug: "privacy-policy", route: "/privacy-policy", pageName: "Privacy Policy", category: "core", content: DEFAULT_PRIVACY_CONTENT as unknown as Record<string, unknown> },
     { slug: "thankyou", route: "/thankyou", pageName: "Thank You Page", category: "system", content: DEFAULT_THANKYOU_CONTENT as unknown as Record<string, unknown> },
     { slug: "thank-you", route: "/thank-you", pageName: "Thank You Page (Alias)", category: "system", content: DEFAULT_THANKYOU_CONTENT as unknown as Record<string, unknown> },
   ];
@@ -1788,7 +1879,9 @@ export async function getDynamicSitemapEntries(): Promise<SitemapItem[]> {
   return Array.from(urlMap.values());
 }
 
-export async function seedLiveDatabase(): Promise<{
+export async function seedLiveDatabase(options?: {
+  syncAudit?: boolean;
+}): Promise<{
   blogs: number;
   seoPages: number;
   pages: number;
@@ -1804,6 +1897,126 @@ export async function seedLiveDatabase(): Promise<{
   await Promise.all([seedBlogsIfEmpty(), seedSeoIfEmpty(), seedPagesIfEmpty()]);
 
   const pool = getPool();
+
+  // Ensure any newly introduced default SEO entries or managed pages (e.g. /privacy-policy) exist
+  for (const entry of Object.values(SEO_DATA)) {
+    if (options?.syncAudit) {
+      await pool.execute(
+        `INSERT INTO seo_pages
+          (slug, route, title, description, canonical, robots, og_title, og_description, og_image, twitter_title, twitter_description, json_ld)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+         ON DUPLICATE KEY UPDATE
+           route = VALUES(route),
+           title = VALUES(title),
+           description = VALUES(description),
+           canonical = VALUES(canonical),
+           og_title = VALUES(og_title),
+           og_description = VALUES(og_description),
+           og_image = VALUES(og_image),
+           json_ld = VALUES(json_ld)`,
+        [
+          entry.slug,
+          entry.route,
+          entry.title || "",
+          entry.description || "",
+          entry.canonical || "",
+          entry.robots || "",
+          entry.openGraph["og:title"] || "",
+          entry.openGraph["og:description"] || "",
+          entry.openGraph["og:image"] || "",
+          entry.twitter["twitter:title"] || "",
+          entry.twitter["twitter:description"] || "",
+          JSON.stringify(entry.jsonLd || [], null, 2),
+        ]
+      );
+    } else {
+      await pool.execute(
+        `INSERT IGNORE INTO seo_pages
+          (slug, route, title, description, canonical, robots, og_title, og_description, og_image, twitter_title, twitter_description, json_ld)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        [
+          entry.slug,
+          entry.route,
+          entry.title || "",
+          entry.description || "",
+          entry.canonical || "",
+          entry.robots || "",
+          entry.openGraph["og:title"] || "",
+          entry.openGraph["og:description"] || "",
+          entry.openGraph["og:image"] || "",
+          entry.twitter["twitter:title"] || "",
+          entry.twitter["twitter:description"] || "",
+          JSON.stringify(entry.jsonLd || [], null, 2),
+        ]
+      );
+    }
+  }
+
+  for (const page of buildDefaultManagedPages()) {
+    if (options?.syncAudit) {
+      await pool.execute(
+        `INSERT INTO pages_content
+          (slug, route, page_name, category, content_json, is_published)
+         VALUES (?, ?, ?, ?, ?, 1)
+         ON DUPLICATE KEY UPDATE
+           route = VALUES(route),
+           page_name = VALUES(page_name),
+           category = VALUES(category),
+           content_json = VALUES(content_json)`,
+        [
+          page.slug,
+          page.route,
+          page.pageName,
+          page.category,
+          JSON.stringify(page.content),
+        ]
+      );
+    } else {
+      await pool.execute(
+        `INSERT IGNORE INTO pages_content
+          (slug, route, page_name, category, content_json, is_published)
+         VALUES (?, ?, ?, ?, ?, 1)`,
+        [
+          page.slug,
+          page.route,
+          page.pageName,
+          page.category,
+          JSON.stringify(page.content),
+        ]
+      );
+    }
+  }
+
+  if (options?.syncAudit) {
+    for (const post of Object.values(BLOGS_DATA)) {
+      const seoDesc = SEO_DATA[post.slug]?.description || "";
+      const excerpt = seoDesc || stripHtml(post.bodyHtml).slice(0, 200);
+      await pool.execute(
+        `INSERT INTO blogs
+          (slug, title, excerpt, author_name, author_avatar, date_text, datetime_iso, hero_image, hero_alt, body_html, toc_json, is_published)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
+         ON DUPLICATE KEY UPDATE
+           excerpt = VALUES(excerpt),
+           author_name = VALUES(author_name),
+           hero_image = VALUES(hero_image),
+           body_html = VALUES(body_html)`,
+        [
+          post.slug,
+          post.title,
+          excerpt,
+          post.authorName,
+          post.authorAvatar,
+          post.dateText,
+          post.datetime,
+          post.heroImage,
+          post.heroAlt,
+          post.bodyHtml,
+          JSON.stringify(post.toc),
+        ]
+      );
+    }
+  }
+
   await pool.execute(
     `INSERT IGNORE INTO site_settings (setting_key, setting_value)
      VALUES

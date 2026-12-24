@@ -159,7 +159,15 @@ export function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p className="footer-copyright">© 2026 Copyrights Forever Smiles</p>
+          <p className="footer-copyright">
+            © 2026 Copyrights Forever Smiles &nbsp;|&nbsp;{" "}
+            <Link
+              href="/privacy-policy"
+              style={{ color: "inherit", textDecoration: "underline" }}
+            >
+              Privacy Policy
+            </Link>
+          </p>
         </div>
       </div>
     </footer>

@@ -79,7 +79,7 @@ const HOME_FAQS = [
   {
     question: "Are dental treatments painful?",
     answerHtml:
-      "<p>At the <strong>best Clinic in Jalandhar</strong>, the Most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures.</p>",
+      "<p>At <strong>Forever Smiles in Mullanpur Dakha, Ludhiana</strong>, most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures.</p>",
   },
   {
     question: "How long does teeth whitening last?",
@@ -97,12 +97,12 @@ const HOME_FAQS = [
       "<p>Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs.</p>",
   },
   {
-    question: "What dental services does Forever Smile offer?",
+    question: "What dental services does Forever Smiles offer?",
     answerHtml:
       "<p>Our <strong>Best Dentist in Mullanpur</strong> provides complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience.</p>",
   },
   {
-    question: "Is treatment at Forever Smile safe and hygienic?",
+    question: "Is treatment at Forever Smiles safe and hygienic?",
     answerHtml:
       "<p>Yes, we follow strict international sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at <strong>Best Clinic in Punjab</strong> at every stage of treatment.</p>",
   },
@@ -522,7 +522,7 @@ export default async function HomePage() {
             <h2 className="adult-care-title">Dental Care for Adults</h2>
             <p className="adult-care-text">
               From routine checkups to advanced treatments, we help you address
-              all your dental concerns with confidence. At Forever Smile, we
+              all your dental concerns with confidence. At Forever Smiles, we
               focus on building a strong, healthy oral care routine tailored to
               your needs. Patients searching for the{" "}
               <strong>Best Dental Clinic in Punjab</strong> and the{" "}
@@ -618,7 +618,7 @@ export default async function HomePage() {
               />
               <h2 className="about-title">About Forever Smiles</h2>
               <p className="about-text">
-                At Forever Smile, we understand that every smile is different
+                At Forever Smiles, we understand that every smile is different
                 and requires personalized care. Our approach focuses on creating
                 treatment plans that match your individual needs, dental
                 condition, and aesthetic goals. From preventive check-ups and
@@ -651,7 +651,7 @@ export default async function HomePage() {
                   <StarIcon />
                 </div>
                 <p>4.8 STAR</p>
-                <p>481 REVIEWS</p>
+                <p>671 REVIEWS</p>
               </div>
             </article>
           </div>
@@ -1004,7 +1004,7 @@ export default async function HomePage() {
             </h2>
             <p className="smile-compare-text">
               Enhance the appearance of your smile with advanced cosmetic dental
-              treatments at Forever Smile. From whitening and veneers to
+              treatments at Forever Smiles. From whitening and veneers to
               complete smile makeovers, we provide customized dental treatments
               to improve brightness, symmetry, and overall aesthetics for a
               confident and radiant smile

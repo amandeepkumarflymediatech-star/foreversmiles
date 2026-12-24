@@ -68,8 +68,8 @@ export function ServicesExperienceTabs() {
               <p className="services-experience-card-text">
                 Clean, removable, and comfortable, the Dental aligners offer a
                 practical solution that removes the struggle with gaps between
-                teeth. Be it crowding, bite issues, or Invisaligners, fix all
-                that for you. With easier cleaning, fewer dental visits, and no
+                teeth. Be it crowding, bite issues, or Invisalign clear aligners,
+                we fix all that for you. With easier cleaning, fewer dental visits, and no
                 added food restrictions, aligners offer faster results than
                 traditional braces.
               </p>

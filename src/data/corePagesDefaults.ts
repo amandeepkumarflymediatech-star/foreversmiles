@@ -78,6 +78,7 @@ export interface ContactPageContent {
   phones: string[];
   email: string;
   addressLines: string[];
+  hoursLines?: string[];
   formHeading: string;
   formDescription: string;
   mapEmbedUrl: string;
@@ -126,6 +127,18 @@ export interface ThankYouPageContent {
   callHref: string;
 }
 
+export interface PrivacyPageContent {
+  type: "privacy-policy";
+  bannerTitle: string;
+  bannerDescription: string;
+  bannerImage: string;
+  lastUpdated: string;
+  bodyHtml: string;
+  faqTitle?: string;
+  faqSubtitle?: string;
+  faqs?: FaqDataItem[];
+}
+
 export interface CustomPageContent {
   type: "custom";
   bannerTitle: string;
@@ -140,18 +153,18 @@ export interface CustomPageContent {
 export const DEFAULT_HOME_CONTENT: HomePageContent = {
   type: "home",
   heroSlides: HERO_SLIDES,
-  heroRatingText: "4.8 STAR | 481 REVIEWS",
+  heroRatingText: "4.8 STAR | 671 REVIEWS",
   statsDescriptionHtml:
-    "Forever Smile is committed to providing advanced, patient-focused dental care for children and adults. Recognised by many patients as the <strong>best dental clinic in Ludhiana</strong>, we focus on providing safe, comfortable and personalised dental treatments using modern technology and expert care.",
+    "Forever Smiles is committed to providing advanced, patient-focused dental care for children and adults. Recognised by many patients as the <strong>best dental clinic in Ludhiana</strong>, we focus on providing safe, comfortable and personalised dental treatments using modern technology and expert care.",
   stats: [
     { icon: "/assets/images/stats1.png", alt: "Surgeries", number: "1,100+", label: "PERFORMED SURGERIES" },
     { icon: "/assets/images/stats2.png", alt: "Experience", number: "15+", label: "YEARS EXPERIENCE" },
     { icon: "/assets/images/stats3.png", alt: "Staff", number: "6+", label: "STAFF MEMBERS" },
-    { icon: "/assets/images/stats4.png", alt: "Reviews", number: "481+", label: "POSITIVE REVIEWS" },
+    { icon: "/assets/images/stats4.png", alt: "Reviews", number: "671+", label: "POSITIVE REVIEWS" },
   ],
   consultationTitleHtml: "Book Your <br />Consultation!",
   consultationTextHtml:
-    "Scheduling your visit to Forever Smile is simple and convenient. Whether you need a routine check-up or specialized treatment, our easy booking system helps you choose a time that works best for you. Book your appointment today and take the first step toward a healthier, brighter smile at the <strong>best Dental Clinic in Ludhiana</strong>.",
+    "Scheduling your visit to Forever Smiles is simple and convenient. Whether you need a routine check-up or specialized treatment, our easy booking system helps you choose a time that works best for you. Book your appointment today and take the first step toward a healthier, brighter smile at the <strong>best Dental Clinic in Ludhiana</strong>.",
   faqs: [
     {
       question: "How often should I visit the dentist?",
@@ -161,7 +174,7 @@ export const DEFAULT_HOME_CONTENT: HomePageContent = {
     {
       question: "Are dental treatments painful?",
       answerHtml:
-        "<p>At the <strong>best Clinic in Jalandhar</strong>, the Most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures.</p>",
+        "<p>At <strong>Forever Smiles in Mullanpur Dakha, Ludhiana</strong>, most modern dental treatments are comfortable and performed with proper anaesthesia. Our focus is to ensure minimal discomfort during procedures.</p>",
     },
     {
       question: "How long does teeth whitening last?",
@@ -179,12 +192,12 @@ export const DEFAULT_HOME_CONTENT: HomePageContent = {
         "<p>Aligners are clear and removable, making them more discreet and convenient. The right option depends on your dental condition and treatment needs.</p>",
     },
     {
-      question: "What dental services does Forever Smile offer?",
+      question: "What dental services does Forever Smiles offer?",
       answerHtml:
         "<p>Our <strong>Best Dentist in Mullanpur</strong> provides complete dental care for kids and adults, including preventive dentistry, root canals, aligners, implants, smile makeovers, and general treatments. All services are available under one roof for your convenience.</p>",
     },
     {
-      question: "Is treatment at Forever Smile safe and hygienic?",
+      question: "Is treatment at Forever Smiles safe and hygienic?",
       answerHtml:
         "<p>Yes, we follow strict international sterilization protocols aligned with ADA and OSHA guidelines. Your safety, comfort, and hygiene are our top priorities at <strong>Best Clinic in Punjab</strong> at every stage of treatment.</p>",
     },
@@ -202,7 +215,7 @@ export const DEFAULT_ABOUT_CONTENT: AboutPageContent = {
   bannerImage: "/assets/images/about-page-bg.png",
   numbersHeadingHtml: "Our Excellence, <br />Measured in Numbers",
   stats: [
-    { icon: "/assets/images/stats1.png", alt: "Years of experience", number: "25+", label: "Years of Experience" },
+    { icon: "/assets/images/stats1.png", alt: "Years of experience", number: "15+", label: "Years of Experience" },
     { icon: "/assets/images/stats2.png", alt: "Performed surgeries", number: "1,100+", label: "Performed Surgeries" },
     { icon: "/assets/images/stats3.png", alt: "Staff members", number: "6+", label: "Staff Members" },
     { icon: "/assets/images/stats4.png", alt: "Positive reviews", number: "671+", label: "Positive Reviews" },
@@ -328,7 +341,7 @@ export const DEFAULT_TECHNOLOGIES_CONTENT: TechnologiesPageContent = {
       title: "Osstem K3 Dental Chair",
       badge: "South Korea",
       description:
-        "Forever Smile’s imported Osstem K3 Dental Chair from South Korea is designed to provide maximum comfort during dental treatments. Its advanced ergonomic design supports both the patient and the dentist, ensuring better positioning and smoother procedures. This modern dental chair helps make long treatments more relaxed and convenient for patients.",
+        "Forever Smiles’ imported Osstem K3 Dental Chair from South Korea is designed to provide maximum comfort during dental treatments. Its advanced ergonomic design supports both the patient and the dentist, ensuring better positioning and smoother procedures. This modern dental chair helps make long treatments more relaxed and convenient for patients.",
       image: "/assets/images/technologies/techonologies3.png",
       alt: "Osstem K3 dental chair",
     },
@@ -425,6 +438,10 @@ export const DEFAULT_CONTACT_CONTENT: ContactPageContent = {
     "College Road, Near Pandta Da Dhaba,",
     "VPO, Mullanpur Dakha, Punjab – 141101.",
   ],
+  hoursLines: [
+    "Monday – Saturday: 10:00 AM – 6:00 PM",
+    "Sunday: Closed",
+  ],
   formHeading: "Contact Us for Expert Dental Solutions",
   formDescription:
     "Have questions or are ready to schedule your visit? At Forever Smiles, we’re here to assist you with all your dental needs. Whether you want to book an appointment, discuss your treatment options, or need more information about our services, our friendly team is just a call or click away. Reach out to us today and let us help you take the next step toward a healthier, more radiant smile.",
@@ -438,7 +455,7 @@ export const DEFAULT_CONTACT_CONTENT: ContactPageContent = {
 export const DEFAULT_GALLERY_CONTENT: GalleryPageContent = {
   type: "gallery",
   bannerTitle: "Real Patient Smile Transformations",
-  bannerImage: "/assets/images/blogbanner.png",
+  bannerImage: "/assets/images/blogbanner.webp",
   beforeAfterCases: BEFORE_AFTER_CASES,
   clinicImages: CLINIC_IMAGES,
   faqTitle: "FAQ",
@@ -451,7 +468,7 @@ export const DEFAULT_TESTIMONIAL_VIDEOS_CONTENT: TestimonialVideosPageContent = 
   bannerTitle: "Testimonial Videos",
   bannerDescription:
     "Real patient experiences and smile transformation stories from Forever Smiles Dental Clinic.",
-  bannerImage: "/assets/images/blogbanner.png",
+  bannerImage: "/assets/images/blogbanner.webp",
   videos: TESTIMONIAL_VIDEOS,
   faqTitle: "FAQ",
   faqSubtitle: "",
@@ -461,7 +478,58 @@ export const DEFAULT_TESTIMONIAL_VIDEOS_CONTENT: TestimonialVideosPageContent = 
 export const DEFAULT_BLOG_INDEX_CONTENT: BlogIndexPageContent = {
   type: "blog-index",
   bannerTitle: "Dental Health Insights & Clinical Guides",
-  bannerImage: "/assets/images/blogbanner.png",
+  bannerImage: "/assets/images/blogbanner.webp",
+  faqTitle: "FAQ",
+  faqSubtitle: "",
+  faqs: [],
+};
+
+export const DEFAULT_PRIVACY_CONTENT: PrivacyPageContent = {
+  type: "privacy-policy",
+  bannerTitle: "Privacy Policy",
+  bannerDescription:
+    "How Forever Smiles Dental Clinic & Implant Centre collects, uses, and protects your personal information.",
+  bannerImage: "/assets/images/contactbanner.png",
+  lastUpdated: "December 2026",
+  bodyHtml: `
+    <h2>1. Information We Collect</h2>
+    <p>When you submit an appointment request or consultation enquiry on <strong>foreversmiles.in</strong>, we collect only the details you provide directly through our forms:</p>
+    <ul>
+      <li>Full Name</li>
+      <li>Email Address</li>
+      <li>Mobile / Phone Number</li>
+      <li>Selected Dental Treatment Interest</li>
+      <li>Your Enquiry Message</li>
+    </ul>
+    <p>We also use Cloudflare Turnstile to verify that form submissions come from genuine visitors rather than automated bots, and store anonymous view counts on our educational blog articles.</p>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>Your personal information is used strictly for the purpose for which you shared it:</p>
+    <ul>
+      <li>Scheduling dental appointments and clinical consultations</li>
+      <li>Responding to your treatment questions by phone, WhatsApp, or email</li>
+      <li>Providing clinic location details, timings, and follow-up assistance</li>
+    </ul>
+    <p>We do <strong>not</strong> sell, rent, or trade your personal information to third-party marketers or data brokers.</p>
+
+    <h2>3. Consent &amp; Your Rights</h2>
+    <p>In line with India’s Digital Personal Data Protection (DPDP) framework, you submit your enquiry with explicit consent via the notice on our forms. You may request access to, correction of, or deletion of your enquiry details, or withdraw consent for follow-up communication at any time by contacting our clinic.</p>
+
+    <h2>4. Data Security &amp; Retention</h2>
+    <p>Enquiry records are stored securely on access-restricted clinic systems and transmitted over encrypted HTTPS connections. We retain enquiry records only for as long as needed to coordinate your care and maintain legally required clinic records.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>Our website may embed third-party services such as Google Maps (for clinic directions), Cloudflare Turnstile (for spam protection), and Google Tag Manager (for aggregated site analytics). These providers process technical metadata according to their respective privacy policies.</p>
+
+    <h2>6. Contact Us Regarding Privacy</h2>
+    <p>If you have questions about this Privacy Policy or wish to update or erase your contact details, please reach us at:</p>
+    <ul>
+      <li><strong>Clinic:</strong> Forever Smiles Dental Clinic &amp; Implant Centre</li>
+      <li><strong>Address:</strong> College Road, Near Pandta Da Dhaba, VPO, Mullanpur Dakha, Ludhiana, Punjab – 141101</li>
+      <li><strong>Phone:</strong> <a href="tel:+919888855333">+91 9888855333</a>, <a href="tel:+919996479555">+91 9996479555</a></li>
+      <li><strong>Email:</strong> <a href="mailto:dritanshu@gmail.com">dritanshu@gmail.com</a></li>
+    </ul>
+  `,
   faqTitle: "FAQ",
   faqSubtitle: "",
   faqs: [],

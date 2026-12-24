@@ -6,7 +6,12 @@ import React from "react";
 import { GlobalScripts } from "@/components/GlobalScripts";
 import { GoogleTagManager } from "@/components/GoogleTagManager";
 import { JsonLd } from "@/components/JsonLd";
-import { getGlobalScripts, getPageJsonLd, pathnameToSlug } from "@/lib/cms";
+import {
+  getGlobalScripts,
+  getPageHtmlLang,
+  getPageJsonLd,
+  pathnameToSlug,
+} from "@/lib/cms";
 
 export const dynamic = "force-dynamic";
 
@@ -38,16 +43,20 @@ export default async function RootLayout({
   const pathname = hdrs.get("x-pathname") || "/";
   const isAdminRoute = pathname.startsWith("/admin");
   const isNotFoundRoute = pathname === "/404";
+  const pageSlug = pathnameToSlug(pathname);
 
-  const [scripts, headJsonLd] = await Promise.all([
+  const [scripts, headJsonLd, htmlLang] = await Promise.all([
     getGlobalScripts(),
     isAdminRoute || isNotFoundRoute
       ? Promise.resolve([])
-      : getPageJsonLd(pathnameToSlug(pathname)),
+      : getPageJsonLd(pageSlug),
+    isAdminRoute || isNotFoundRoute
+      ? Promise.resolve<"en" | "hi">("en")
+      : getPageHtmlLang(pageSlug),
   ]);
 
   return (
-    <html lang="en" className={`${mulish.variable} ${playfair.variable}`}>
+    <html lang={htmlLang} className={`${mulish.variable} ${playfair.variable}`}>
       {!isAdminRoute && headJsonLd.length > 0 && (
         <head>
           <JsonLd schemas={headJsonLd} />

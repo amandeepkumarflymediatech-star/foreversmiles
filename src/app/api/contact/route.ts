@@ -38,6 +38,17 @@ export async function POST(request: Request) {
       });
     }
 
+    const consentVal = (payload as Record<string, unknown>).consent;
+    if (consentVal === false || consentVal === "false" || consentVal === "0") {
+      return NextResponse.json(
+        {
+          success: false,
+          message: "Please agree to the Privacy Policy before submitting.",
+        },
+        { status: 400 }
+      );
+    }
+
     const name = (payload.name || "").trim();
     const email = (payload.email || "").trim();
     const phone = (payload.phone || payload.mobile || "").trim();

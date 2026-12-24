@@ -66,10 +66,15 @@ async function main() {
     return;
   }
 
+  const syncAudit = process.argv.includes("--sync-audit");
   const { seedLiveDatabase, closePool } = require(path.join(ROOT, "src/lib/cms.ts"));
-  console.log("Connecting to MySQL and seeding Forever Smiles CMS tables...");
+  console.log(
+    syncAudit
+      ? "Connecting to MySQL and syncing Forever Smiles audit updates..."
+      : "Connecting to MySQL and seeding Forever Smiles CMS tables..."
+  );
   try {
-    const counts = await seedLiveDatabase();
+    const counts = await seedLiveDatabase({ syncAudit });
     console.log("Live seed completed successfully:");
     console.log(`  blogs:         ${counts.blogs}`);
     console.log(`  seo_pages:     ${counts.seoPages}`);

@@ -107,6 +107,17 @@
     border-radius: 10px;
 }
 
+.blog-detail-body figure {
+    margin: 0;
+    max-width: 100%;
+}
+
+.blog-detail-body figure.image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .blog-detail-body table {
     display: block;
     max-width: 100%;

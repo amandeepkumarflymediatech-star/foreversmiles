@@ -46,6 +46,7 @@ export async function POST(request: Request) {
       .toLowerCase()
       .replace(/[^a-z0-9-_]/g, "-")
       .replace(/-+/g, "-")
+      .replace(/^-+|-+$/g, "")
       .slice(0, 60);
     const filename = `${safeBase || "image"}-${Date.now()}${ext}`;
 
